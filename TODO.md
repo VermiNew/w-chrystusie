@@ -55,7 +55,7 @@
 - [x] Wyszukiwarka (łącznie z Biblią) działa offline
 - [x] Logo Wikiźródeł zapisane lokalnie (`public/sources/wikisource.svg`, jednokolorowe z Simple Icons) — działa offline
 - [x] Obraz majowy w WebP (335 KB zamiast 2,9 MB); do zapisu offline trafiają tylko obrazki używane w kodzie
-- [ ] Usunąć nieużywany oryginał `public/pictures/NMP_PIC_MAJ_0.png` (2,9 MB), jeśli nie jest potrzebny jako źródło
+- [x] Oryginał `public/pictures/NMP_PIC_MAJ_0.png` (2,9 MB) jest używany: kliknięcie obrazu majowego albo link „Pobierz w pełnej jakości” otwiera go na żądanie; nie trafia do zapisu offline
 
 ## Do zrobienia — listy modlitw i pieśni
 
@@ -91,14 +91,14 @@
 
 ## Do zrobienia — ogłoszenia
 
-- [ ] Brak paginacji / lazy load — przy rosnącej liczbie ogłoszeń lista ładuje wszystko naraz
+- [x] Paginacja listy ogłoszeń — po 20 pozycji, przycisk „Pokaż starsze (N)”; zmiana filtra wraca do pierwszej strony
 - [x] `AnnouncementCard` robi `announcements.find()` po każdym renderze zamiast dostać gotowy obiekt jako prop
 - [x] Brak filtrowania po kategorii/tagu ogłoszeń
 - [x] Brak licznika nieprzeczytanych widocznego na liście (tylko badge w nav)
 
 ## Do zrobienia — ustawienia / powiadomienia (RemindersModal)
 
-- [ ] Brak ustawień globalnych poza przypomnieniami — motyw, czcionka, język mogłyby być tu
+- [x] Ustawienia globalne w oknie ustawień: motyw (jak w telefonie / jasny / ciemny / sepia) i wielkość tekstu modlitw — wspólna z przyciskiem „Aa” na stronach czytania
 - [ ] Brak eksportu/importu ustawień przypomnień (np. JSON)
 - [x] Po zamknięciu i ponownym otwarciu modalu `testStatus` nie jest czyszczony — widać stary wynik testu
 - [x] Diagnostyka powiadomień jest zawsze widoczna — mogłaby być schowana za "Pokaż szczegóły"
@@ -196,7 +196,7 @@
 ### Typografia i spacing
 - [x] `font-reading` (Literata) używana w widokach treści — sprawdzić czy załadowana dla wszystkich widoków szczegółowych (modlitwy, pieśni, koronka)
 - [x] Brak `font-display: swap` w imporcie Google Fonts — może powodować FOUT przy wolnym połączeniu
-- [ ] Rozmiary czcionek niespójne między sekcjami (np. `.prayer-text` vs `.chaplet-prayer` vs `.song-text`)
+- [x] Rozmiary czcionek spójne między sekcjami — `.prayer-text`, `.song-text` i `.chaplet-prayer` mają 1.1rem i tę samą skalę rozmiaru
 
 ### Animacje i interakcje
 - [x] Staggered delay listy (`list-item-in`) hardcoded do 10 elementów — przy 224 modlitwach elementy po 10. nie mają animacji wejścia
@@ -230,7 +230,7 @@
 
 ### Mobile — komfort modlitwy
 - [x] Brak "keep screen awake" (`WakeLock API`) — ekran gaśnie w trakcie modlitwy różańcowej; użytkownik musi dotykać ekranu żeby go obudzić, co przerywa skupienie
-- [ ] Czcionka treści modlitwy na mobile — rozważyć `font-size: 1.1rem` zamiast domyślnego `1rem`; modlitwy czyta się trzymając telefon z odległości
+- [x] Czcionka treści modlitwy na mobile — `1.1rem` (wspólna zmienna `--content-reading-font-size`, regulowana suwakiem)
 - [x] Brak haptic feedback przy przejściu do następnego kroku różańca/koronki (`navigator.vibrate(10)`) — subtelna odpowiedź dotykowa
 - [x] Po wejściu w modlitwę/pieśń header nie przysłania tekstu (sprawdzone na 375px); prawdziwy problem był inny — pasek narzędzi zajmował 3 rzędy nad tytułem, teraz na telefonie to jeden rząd kafelków
 - [x] Tryb skupienia na telefonie — pływające przyciski zawijały się do 2 rzędów i zasłaniały tytuł; teraz jeden pełnej szerokości rząd
@@ -262,9 +262,15 @@
 - [x] Dostosować manifest, service worker i ścieżki ikon do adresu bazowego oraz objąć zasoby buildu wersjonowanym cache offline
 - [x] Zastąpić przekierowanie GitHub Pages w `404.html` prawdziwą stroną błędu z `noindex`, zachowując poprawny HTTP 404 dla nieznanych adresów
 - [ ] Dodać automatyczne wdrożenie, które publikuje kompletne `dist/` razem ze statycznymi wejściami tras
+- [ ] Własna domena `w-chrystusie.pl` — instrukcja krok po kroku w `docs/DOMENA.md` (zakup, Cloudflare, `VITE_SITE_URL`, przekierowanie 301, Search Console)
 - [ ] Po wdrożeniu zweryfikować statusy HTTP bezpośrednich adresów, canonical i Open Graph na publicznej domenie
 - [ ] Zgłosić `sitemap.xml` w Google Search Console i Bing Webmaster Tools oraz monitorować błędy indeksowania
-- [ ] Dodać automatyczną kontrolę niedziałających linków wewnętrznych i zewnętrznych przed publikacją
+- [x] Automatyczna kontrola linków wewnętrznych przed publikacją (`npm run check:links`, krok w CI): sitemap, HTML, pliki offline, linki w treściach
+- [x] Raport linków zewnętrznych: `npm run check:external` (ręcznie, nie blokuje publikacji; `--strict` daje kod błędu)
+- [ ] Linki źródeł do poprawienia (raport z 5.12.2026 — strony zostały przeniesione albo usunięte):
+  - `Litania do Wszystkich Świętych.md` → brewiarz.pl/czytelnia/litania_swietych.php3 (404)
+  - `Nowenna do Matki Bożej rozwiązującej węzły.md` → dolinamodlitwy.pl/…rozwiązujacej-wezly/ (404)
+  - `Litania do Męczenników i Świętych z katakumb św. Kaliksta.md` → apostol.pl (503, sprawdzić ponownie)
 - [x] Katalog z fragmentami tekstów poza głównym pakietem: `SeoMetadata` ładuje go tylko na podstronach modlitw/pieśni, strona główna używa `content-index.json` (same tytuły), okno „O projekcie” — `content-counts.json`. Główny pakiet: 87 → 20 KB gzip
 - [x] Podzielić dane treści na fragmenty ładowane per sekcja — każda księga Biblii to osobny plik (rozdział: 4,8 MB → ok. 0,66 MB), różaniec, strona główna i nabożeństwo majowe nie ładują już całych zbiorów
 - [x] Odchudzenie list modlitw i pieśni — lista z katalogu, każdy tekst to osobny mały plik (`src/data/contentLoaders.ts`, `assets/content/`); pełne teksty dopiero przy wyszukiwaniu w treści. Otwarcie modlitwy: 1845 → 769 KB JS

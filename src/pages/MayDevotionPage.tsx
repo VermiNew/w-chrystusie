@@ -5,6 +5,9 @@ import { parseMarkdown } from '../data/markdown'
 // Only this one song is needed here — importing the whole songbook would add ~290 KB to the page.
 import songRaw from '../data/songs/Najpiękniejszy Miesiąc Maj.md?raw'
 
+// Full-quality original of the May picture, for printing or saving
+const MAY_IMAGE_FULL = '/pictures/NMP_PIC_MAJ_0.png'
+
 const SONG_ID = 'Najpiękniejszy Miesiąc Maj'
 const song = parseMarkdown(SONG_ID, songRaw)
 
@@ -70,13 +73,19 @@ export default function MayDevotionPage() {
       )}
 
       <figure className="devotion-image">
-        <img
-          src="/pictures/NMP_PIC_MAJ_0.webp"
-          alt="Najświętsza Maryja Panna — maj"
-          loading="lazy"
-        />
+        {/* The page shows the light WebP; the original PNG opens only on request (not cached offline) */}
+        <a href={MAY_IMAGE_FULL} target="_blank" rel="noopener" aria-label="Otwórz obraz w pełnej jakości">
+          <img
+            src="/pictures/NMP_PIC_MAJ_0.webp"
+            alt="Najświętsza Maryja Panna — maj"
+            loading="lazy"
+          />
+        </a>
         <figcaption>
           <FaHeart aria-hidden="true" /> Maryjo, Matko nasza — módl się za nami.
+          <a href={MAY_IMAGE_FULL} target="_blank" rel="noopener" download className="devotion-image-full">
+            Pobierz w pełnej jakości (PNG, 2,9 MB)
+          </a>
         </figcaption>
       </figure>
     </div>

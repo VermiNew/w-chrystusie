@@ -92,8 +92,12 @@ function AnnouncementCard({ announcement }: { announcement: Announcement }) {
   )
 }
 
+// The list grows every month (announcements are scheduled far ahead), so it is shown in pages
+const PAGE_SIZE = 20
+
 function AnnouncementList() {
   const [selectedCategory, setSelectedCategory] = useState('Wszystkie')
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
   const unreadCount = useUnreadCount(announcements.map((announcement) => announcement.id))
   const categories = [...new Set(announcements.map((announcement) => announcement.category))]
     .sort((a, b) => a.localeCompare(b, 'pl'))
@@ -102,6 +106,9 @@ function AnnouncementList() {
     if (!a.pinned && b.pinned) return 1
     return new Date(b.date).getTime() - new Date(a.date).getTime()
   })
+  const filtered = sorted
+    .filter((announcement) => selectedCategory === 'Wszystkie' || announcement.category === selectedCategory)
+  const hiddenCount = filtered.length - visibleCount
 
   return (
     <div className="page">
@@ -114,19 +121,26 @@ function AnnouncementList() {
         <select
           id="announcement-category"
           value={selectedCategory}
-          onChange={(event) => setSelectedCategory(event.target.value)}
+          onChange={(event) => { setSelectedCategory(event.target.value); setVisibleCount(PAGE_SIZE) }}
         >
           <option>Wszystkie</option>
           {categories.map((category) => <option key={category}>{category}</option>)}
         </select>
       </div>
       <div className="announcement-list">
-        {sorted
-          .filter((announcement) => selectedCategory === 'Wszystkie' || announcement.category === selectedCategory)
-          .map((a) => (
-            <AnnouncementCard key={a.id} announcement={a} />
-          ))}
+        {filtered.slice(0, visibleCount).map((a) => (
+          <AnnouncementCard key={a.id} announcement={a} />
+        ))}
       </div>
+      {hiddenCount > 0 && (
+        <button
+          type="button"
+          className="announcement-more"
+          onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
+        >
+          Pokaż starsze ({hiddenCount})
+        </button>
+      )}
     </div>
   )
 }

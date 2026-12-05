@@ -392,7 +392,10 @@ const builtCode = (await Promise.all(
 )).join('\n')
 const imagePaths = (await Promise.all(
   offlineImageDirectories.map((directory) => collectAssetPaths(path.join(distDirectory, directory), `/${directory}`)),
-)).flat().filter((imagePath) => builtCode.includes(imagePath))
+)).flat()
+  .filter((imagePath) => builtCode.includes(imagePath))
+  // A full-quality original next to its WebP (download link only) is never precached
+  .filter((imagePath, _, all) => !(/\.png$/i.test(imagePath) && all.includes(imagePath.replace(/\.png$/i, '.webp'))))
 const assetPaths = [...buildAssetPaths, ...imagePaths].sort()
 
 await Promise.all([

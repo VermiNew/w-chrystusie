@@ -186,7 +186,8 @@
 
 .about-tabs {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  /* auto tracks share the spare width but let the longest label stay on one line */
+  grid-template-columns: repeat(3, auto);
   gap: 0.25rem;
   margin: 0 0 1.1rem;
   padding: 0.25rem;
@@ -205,6 +206,7 @@
   font: inherit;
   font-size: 0.82rem;
   font-weight: 600;
+  white-space: nowrap;
   color: var(--color-text-muted);
   background: transparent;
   border: none;
@@ -226,6 +228,11 @@
 .about-tab:focus-visible {
   outline: 3px solid rgba(var(--color-primary-rgb), 0.28);
   outline-offset: 1px;
+}
+
+/* On the narrowest phones the decorative icons make room for the labels. */
+@media (max-width: 360px) {
+  .about-tab svg { display: none; }
 }
 
 .about-tab-panel {
