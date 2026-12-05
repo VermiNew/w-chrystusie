@@ -98,7 +98,7 @@
 
 ## Do zrobienia — ustawienia / powiadomienia (RemindersModal)
 
-- [ ] Brak ustawień globalnych poza przypomnieniami — motyw, czcionka, język mogłyby być tu
+- [x] Ustawienia globalne w oknie ustawień: motyw (jak w telefonie / jasny / ciemny / sepia) i wielkość tekstu modlitw — wspólna z przyciskiem „Aa” na stronach czytania
 - [ ] Brak eksportu/importu ustawień przypomnień (np. JSON)
 - [x] Po zamknięciu i ponownym otwarciu modalu `testStatus` nie jest czyszczony — widać stary wynik testu
 - [x] Diagnostyka powiadomień jest zawsze widoczna — mogłaby być schowana za "Pokaż szczegóły"

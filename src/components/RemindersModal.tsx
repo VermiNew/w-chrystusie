@@ -18,6 +18,7 @@ import {
   type BrowserNotificationStatus,
 } from '../data/useReminders'
 import { useFocusTrap } from '../hooks/useFocusTrap'
+import AppearanceSettings from './AppearanceSettings'
 import { useSwipeToClose } from '../hooks/useSwipeToClose'
 
 interface Props {
@@ -208,12 +209,15 @@ export default function RemindersModal({ open, onClose }: Props) {
     >
       <div className="reminders-dialog-inner">
         <header className="reminders-dialog-header">
-          <h2 id={titleId} className="reminders-dialog-title"><FaBell /> Przypomnienia o modlitwie</h2>
+          <h2 id={titleId} className="reminders-dialog-title"><FaBell /> Ustawienia i przypomnienia</h2>
           <button ref={closeButtonRef} className="reminders-dialog-close" onClick={handleClose} aria-label="Zamknij">
             <FaXmark />
           </button>
         </header>
 
+        <AppearanceSettings />
+
+        <h3 className="appearance-settings-title">Przypomnienia</h3>
         <p className="reminders-dialog-desc">
           Włącz przypomnienia, które pojawią się na ekranie gdy aplikacja jest otwarta.
         </p>
