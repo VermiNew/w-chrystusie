@@ -52,9 +52,12 @@ Sprawdzanie kodu:
 npm run lint
 npm run playwright:smoke
 npm run build && npm run test:prod   # testy na wersji produkcyjnej
+npm run check:links                  # linki wewnętrzne w zbudowanym dist/
 ```
 
 `test:prod` (`tests/prod/`) sprawdza tryb offline po jednej wizycie, metadane rozdziałów Biblii, strony 404, Esc w różańcu, zachowanie frazy wyszukiwania i działanie przy zablokowanej pamięci przeglądarki. Wszystko to uruchamia też CI (GitHub Actions) przy każdym pushu.
+
+Adres strony ustawia jedna zmienna `VITE_SITE_URL` w `.env.production`. Przeniesienie na własną domenę `w-chrystusie.pl` krok po kroku: [`docs/DOMENA.md`](docs/DOMENA.md).
 
 ## Offline
 
