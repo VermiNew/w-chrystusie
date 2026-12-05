@@ -144,11 +144,11 @@
 - [ ] (dalej, opcjonalnie) Przed podpięciem Whisper: `SpeechSynthesisUtterance.onboundary` daje eventy słowo-po-słowie (`charIndex`, `charLength`) — wystarczy do podświetlania słów przy TTS bez żadnego modelu
 
 ### Faza 2 — tryb skupienia (3 linie)
-- [ ] Wymaga rozbicia treści na **jednostki** (zdania lub wersy) — Markdown renderuje do bloków, więc trzeba parsować `body` przed renderowaniem
-- [ ] Podział: split po `\n` dla wersów litanijnych, split po `. ` / `! ` / `? ` dla ciągłego tekstu — dwie różne heurystyki zależnie od `category` modlitwy
-- [ ] Wyświetlanie: poprzednie zdanie (zielone + fade-out), aktualne (pełny kolor, większa czcionka), następne (szare + fade-in)
-- [ ] CSS: `transition: color 0.4s, opacity 0.4s` na każdym segmencie; `scroll-snap` lub `scrollIntoView` żeby aktualne zdanie było zawsze w centrum ekranu
-- [ ] **Problem z Markdown renderem:** `react-markdown` oddaje gotowy HTML — nie da się łatwo owinąć słów w `<span>`. Rozwiązanie: w trybie skupienia **wyłączyć** `react-markdown` i renderować własną listę segmentów jako `<p>` z podświetleniem; poza trybem skupienia Markdown zostaje bez zmian
+- [x] Przycisk „Skupienie” przy modlitwach, pieśniach, psalmach i rozdziałach Pisma: pełny ekran z jednym fragmentem naraz — poprzedni (zielony, przygaszony) nad nim, następny (szary) pod nim, pasek postępu i licznik „5 / 88” (`src/components/FocusMode.tsx`)
+- [x] Fragmenty to te same kawałki, które czyta „Czytaj” (`splitForSpeech`: wersy litanijne po liniach, ciągły tekst po zdaniach) — jedna heurystyka zamiast dwóch zależnych od kategorii; Markdown na zwykłej stronie bez zmian
+- [x] Sterowanie: strzałki, spacja, PageUp/PageDown, Home/End, przesunięcie palcem, przyciski; Esc kończy i wraca fokusem do przycisku
+- [x] „Czytaj” w trybie skupienia czyta od bieżącego fragmentu i przesuwa widok razem z głosem; ręczna zmiana fragmentu zatrzymuje czytanie
+- [x] Ekran nie gaśnie w trybie skupienia; wielkość tekstu z ustawień obowiązuje; bez animacji przy `prefers-reduced-motion`
 
 ### Faza 3 — rozpoznawanie mowy (Whisper / Web Speech API STT)
 - [ ] Wariant A (prostszy): `window.SpeechRecognition` z `interimResults: true` — działa w Chrome/Edge, słabe wsparcie dla polskiego, zero kosztów
@@ -158,8 +158,8 @@
 - [ ] Zielone podświetlenie: `<mark class="word--spoken">` z `background: rgba(34,197,94,0.25)` i `transition: background 0.6s` — efekt fading przez zmianę opacity
 
 ### Uwagi architektoniczne
-- [ ] Tryb skupienia i TTS to osobny `mode` w stanie widoku (`'normal' | 'focus' | 'reading'`) — nie mieszać z głównym layoutem
-- [ ] Na mobile: tryb skupienia powinien ukrywać header i back-button (fullscreen feel) z przyciskiem wyjścia
+- [x] Tryb skupienia to osobna warstwa (portal do `<body>`), nie zmienia głównego layoutu
+- [x] Tryb skupienia przykrywa nagłówek strony (pełny ekran) i ma własny przycisk wyjścia
 - [x] `speechSynthesis` jest globalny — trzeba `cancel()` przy odmontowaniu komponentu i przy nawigacji
 - [ ] Faza 1 jest warta zrobienia samodzielnie (małe nakłady, duża wartość); Faza 3 Wariant B to osobny projekt
 
