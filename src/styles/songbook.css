@@ -645,7 +645,8 @@
   :root:not([data-reading-mode='true']) .content-reading-controls {
     position: relative;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(3.5rem, 1fr));
+    /* Six tools (with Skupienie): two even rows of three, so labels keep whole words. */
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: stretch;
     width: 100%;
     gap: 0.4rem;
