@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
-import { FaArrowRotateLeft, FaCompress, FaExpand, FaPause, FaPlay, FaRegStar, FaShareNodes, FaStar, FaStop, FaVolumeHigh } from 'react-icons/fa6'
+import { FaArrowRotateLeft, FaBullseye, FaCompress, FaExpand, FaPause, FaPlay, FaRegStar, FaShareNodes, FaStar, FaStop, FaVolumeHigh } from 'react-icons/fa6'
 import { useScreenWakeLock } from '../hooks/useScreenWakeLock'
 import { useReadingPosition } from '../hooks/useReadingPosition'
 import { useSpeechSynthesis } from '../hooks/useSpeechSynthesis'
 import ContentFontSizeControl from './ContentFontSizeControl'
+import FocusMode from './FocusMode'
 import { isPageShortcutBlocked } from '../data/keyboard'
 import { createSpeechHighlighter, type SpeechHighlighter } from '../data/speechHighlight'
 
@@ -36,6 +37,8 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
   const [speedIndex, setSpeedIndex] = useState(1)
   const [shareStatus, setShareStatus] = useState('')
   const [resumeStatusHiddenFor, setResumeStatusHiddenFor] = useState('')
+  // Text shown in focus mode (one fragment at a time); null = focus mode closed.
+  const [focusText, setFocusText] = useState<string | null>(null)
   const animationFrameRef = useRef<number | null>(null)
   const stepStartedAtRef = useRef<number | null>(null)
   const pendingReadingProgressRef = useRef<number | null>(null)
@@ -191,6 +194,24 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
     }
   }
 
+  const readingContent = () => controlsRef.current
+    ?.closest('.content-detail-page')
+    ?.querySelector<HTMLElement>('.prayer-text, .song-text, .psalm-verses')
+
+  const openFocusMode = () => {
+    const content = readingContent()
+    if (!content) return
+    speech.stop()
+    highlighterRef.current?.clear()
+    setAutoScrollActive(false)
+    setFocusText(getReadableText(content))
+  }
+
+  const closeFocusMode = () => {
+    speech.stop()
+    setFocusText(null)
+  }
+
   const toggleSpeech = () => {
     if (speech.status === 'speaking') {
       speech.pause()
@@ -201,9 +222,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
       return
     }
 
-    const content = controlsRef.current
-      ?.closest('.content-detail-page')
-      ?.querySelector<HTMLElement>('.prayer-text, .song-text, .psalm-verses')
+    const content = readingContent()
     highlighterRef.current?.clear()
     highlighterRef.current = content ? createSpeechHighlighter(content) : null
     speech.start(content ? getReadableText(content) : '', (chunk) => highlighterRef.current?.show(chunk))
@@ -220,6 +239,16 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
       >
         {isActive ? <FaCompress aria-hidden="true" /> : <FaExpand aria-hidden="true" />}
         <span>{isActive ? 'Zakończ tryb' : 'Duża czcionka'}</span>
+      </button>
+
+      <button
+        className="content-reading-toggle content-reading-toggle--secondary content-reading-toggle--focus"
+        type="button"
+        title="Jeden fragment naraz, w środku ekranu"
+        onClick={openFocusMode}
+      >
+        <FaBullseye aria-hidden="true" />
+        <span>Skupienie</span>
       </button>
 
       <button
@@ -283,6 +312,10 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
           <span>{autoScrollActive ? 'Pauza' : 'Przewijaj'}</span>
           <small>{speedIndex + 1}x</small>
         </button>
+      )}
+
+      {focusText !== null && (
+        <FocusMode title={contentTitle} text={focusText} speech={speech} onClose={closeFocusMode} />
       )}
 
       {wasRestored && resumeStatusHiddenFor !== contentKey && !isActive && (
