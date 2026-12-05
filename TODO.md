@@ -266,7 +266,11 @@
 - [ ] Po wdrożeniu zweryfikować statusy HTTP bezpośrednich adresów, canonical i Open Graph na publicznej domenie
 - [ ] Zgłosić `sitemap.xml` w Google Search Console i Bing Webmaster Tools oraz monitorować błędy indeksowania
 - [x] Automatyczna kontrola linków wewnętrznych przed publikacją (`npm run check:links`, krok w CI): sitemap, HTML, pliki offline, linki w treściach
-- [ ] Kontrola linków zewnętrznych (osobno, nie blokuje publikacji — zewnętrzne strony bywają chwilowo niedostępne)
+- [x] Raport linków zewnętrznych: `npm run check:external` (ręcznie, nie blokuje publikacji; `--strict` daje kod błędu)
+- [ ] Linki źródeł do poprawienia (raport z 5.12.2026 — strony zostały przeniesione albo usunięte):
+  - `Litania do Wszystkich Świętych.md` → brewiarz.pl/czytelnia/litania_swietych.php3 (404)
+  - `Nowenna do Matki Bożej rozwiązującej węzły.md` → dolinamodlitwy.pl/…rozwiązujacej-wezly/ (404)
+  - `Litania do Męczenników i Świętych z katakumb św. Kaliksta.md` → apostol.pl (503, sprawdzić ponownie)
 - [x] Katalog z fragmentami tekstów poza głównym pakietem: `SeoMetadata` ładuje go tylko na podstronach modlitw/pieśni, strona główna używa `content-index.json` (same tytuły), okno „O projekcie” — `content-counts.json`. Główny pakiet: 87 → 20 KB gzip
 - [x] Podzielić dane treści na fragmenty ładowane per sekcja — każda księga Biblii to osobny plik (rozdział: 4,8 MB → ok. 0,66 MB), różaniec, strona główna i nabożeństwo majowe nie ładują już całych zbiorów
 - [x] Odchudzenie list modlitw i pieśni — lista z katalogu, każdy tekst to osobny mały plik (`src/data/contentLoaders.ts`, `assets/content/`); pełne teksty dopiero przy wyszukiwaniu w treści. Otwarcie modlitwy: 1845 → 769 KB JS
