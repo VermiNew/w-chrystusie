@@ -218,3 +218,23 @@
   font-style: italic;
 }
 
+
+/* "Show older" button under the paged announcement list */
+.announcement-more {
+  display: block;
+  min-height: 44px;
+  margin: 1.25rem auto 0;
+  padding: 0.6rem 1.25rem;
+  font: inherit;
+  color: var(--color-primary);
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.announcement-more:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-hover-bg);
+}
