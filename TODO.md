@@ -99,7 +99,7 @@
 ## Do zrobienia — ustawienia / powiadomienia (RemindersModal)
 
 - [x] Ustawienia globalne w oknie ustawień: motyw (jak w telefonie / jasny / ciemny / sepia) i wielkość tekstu modlitw — wspólna z przyciskiem „Aa” na stronach czytania
-- [ ] Brak eksportu/importu ustawień przypomnień (np. JSON)
+- [x] Eksport/import ustawień przypomnień — obejmuje je „Kopia zapasowa” (plik JSON z ulubionymi, postępami, przypomnieniami, motywem i wielkością tekstu)
 - [x] Po zamknięciu i ponownym otwarciu modalu `testStatus` nie jest czyszczony — widać stary wynik testu
 - [x] Diagnostyka powiadomień jest zawsze widoczna — mogłaby być schowana za "Pokaż szczegóły"
 - [ ] Brak Web Push — powiadomienia działają tylko gdy aplikacja jest otwarta (info jest w stopce, ale brak planu implementacji)
@@ -291,7 +291,7 @@
 - [ ] Przed importem zapisać podstawę wykorzystania treści: domena publiczna, licencja, zgoda autora/wydawcy albo dozwolony krótki cytat
 - [ ] Przeprowadzić przegląd praw autorskich istniejącego śpiewnika; współczesnych tekstów pieśni nie publikować bez licencji lub zgody
 - [ ] Dodać datę weryfikacji i opcjonalną informację o autorze/redakcji do frontmatter plików Markdown
-- [ ] Wykrywać duplikaty po znormalizowanym tytule i adresie źródłowym przed dodaniem treści
+- [x] Wykrywać duplikaty po znormalizowanym tytule i adresie źródłowym przed dodaniem treści — `npm run content:audit` (ten sam tytuł w kolekcji to błąd, wspólny adres źródła to podpowiedź do sprawdzenia)
 - [ ] Dodać panel lub raport brakujących źródeł, błędnych adresów i niekompletnych metadanych
 
 ## Do zrobienia — polecane materiały innych twórców
