@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react'
-import { readStorage, writeStorage } from './storage'
+import { readStorage, removeStorage, writeStorage } from './storage'
 
 const STORAGE_KEY = 'theme'
 export type Theme = 'light' | 'dark' | 'sepia'
@@ -85,4 +85,31 @@ export function toggleTheme() {
 
 export function useTheme(): Theme {
   return useSyncExternalStore(subscribe, getSnapshot)
+}
+
+/** A chosen theme, or 'system' when the app follows the device (no saved choice). */
+export type ThemePreference = Theme | 'system'
+
+const getPreferenceSnapshot = (): ThemePreference => {
+  const stored = readStorage(STORAGE_KEY)
+  return stored === 'dark' || stored === 'light' || stored === 'sepia' ? stored : 'system'
+}
+
+/** Sets a theme explicitly, or 'system' to forget the choice and follow the device again. */
+export function setThemePreference(preference: ThemePreference) {
+  if (preference === 'system') {
+    removeStorage(STORAGE_KEY)
+    snapshot = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  } else {
+    writeStorage(STORAGE_KEY, preference)
+    snapshot = preference
+  }
+  applyThemeWithTransition(snapshot)
+  notify()
+}
+
+export function useThemePreference(): ThemePreference {
+  // Re-read on every theme notification (the preference lives in storage)
+  useSyncExternalStore(subscribe, getSnapshot)
+  return getPreferenceSnapshot()
 }

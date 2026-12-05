@@ -1,45 +1,26 @@
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react'
 import { FaArrowRotateLeft, FaMinus, FaPlus } from 'react-icons/fa6'
-import { readStorage, writeStorage } from '../data/storage'
-
-const FONT_SIZE_KEY = 'content-font-size'
-const DEFAULT_FONT_SIZE = 100
-const MIN_FONT_SIZE = 90
-const MAX_FONT_SIZE = 160
-const FONT_SIZE_STEP = 10
-
-const readFontSize = () => {
-  const stored = Number.parseInt(readStorage(FONT_SIZE_KEY) ?? '', 10)
-  return Number.isFinite(stored) && stored >= MIN_FONT_SIZE && stored <= MAX_FONT_SIZE
-    ? stored
-    : DEFAULT_FONT_SIZE
-}
+import {
+  DEFAULT_FONT_SIZE,
+  FONT_SIZE_STEP,
+  MAX_FONT_SIZE,
+  MIN_FONT_SIZE,
+  setContentFontSize,
+  useContentFontSize,
+} from '../data/useContentFontSize'
 
 interface Props {
   className?: string
 }
 
 export default function ContentFontSizeControl({ className = '' }: Props) {
-  const [fontSize, setFontSize] = useState(readFontSize)
+  const fontSize = useContentFontSize()
+  const setFontSize = (update: (size: number) => number) => setContentFontSize(update(fontSize))
   const [open, setOpen] = useState(false)
   const controlRef = useRef<HTMLDivElement>(null)
   const triggerRef = useRef<HTMLButtonElement>(null)
   const panelId = useId()
   const titleId = useId()
-
-  useEffect(() => {
-    const scale = fontSize / 100
-    writeStorage(FONT_SIZE_KEY, String(fontSize))
-    document.documentElement.style.setProperty('--content-reading-scale', String(scale))
-    document.documentElement.style.setProperty('--content-reading-font-size', `${1.1 * scale}rem`)
-    document.documentElement.style.setProperty('--content-focus-font-size', `${1.8 * scale}rem`)
-
-    return () => {
-      document.documentElement.style.removeProperty('--content-reading-scale')
-      document.documentElement.style.removeProperty('--content-reading-font-size')
-      document.documentElement.style.removeProperty('--content-focus-font-size')
-    }
-  }, [fontSize])
 
   useEffect(() => {
     if (!open) return
@@ -121,7 +102,7 @@ export default function ContentFontSizeControl({ className = '' }: Props) {
               value={fontSize}
               style={{ '--range-progress': `${((fontSize - MIN_FONT_SIZE) / (MAX_FONT_SIZE - MIN_FONT_SIZE)) * 100}%` } as CSSProperties}
               aria-label="Wielkość tekstu"
-              onChange={(event) => setFontSize(Number(event.target.value))}
+              onChange={(event) => setContentFontSize(Number(event.target.value))}
             />
           </label>
           <div className="content-font-size-footer">
@@ -130,7 +111,7 @@ export default function ContentFontSizeControl({ className = '' }: Props) {
               className="content-font-size-reset"
               type="button"
               disabled={fontSize === DEFAULT_FONT_SIZE}
-              onClick={() => setFontSize(DEFAULT_FONT_SIZE)}
+              onClick={() => setContentFontSize(DEFAULT_FONT_SIZE)}
             >
               <FaArrowRotateLeft aria-hidden="true" />
               Przywróć 100%

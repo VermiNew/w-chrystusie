@@ -157,7 +157,8 @@ export default function Header() {
             <button
               className={`nav-reminders-btn${hasReminders ? ' nav-reminders-btn--active' : ''}`}
               onClick={openReminders}
-              title="Przypomnienia o modlitwie"
+              title="Ustawienia i przypomnienia"
+              aria-label="Ustawienia i przypomnienia"
             >
               <span className="nav-reminders-icon-wrap">
                 <FaBell />
