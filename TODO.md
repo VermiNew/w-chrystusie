@@ -55,7 +55,7 @@
 - [x] Wyszukiwarka (łącznie z Biblią) działa offline
 - [x] Logo Wikiźródeł zapisane lokalnie (`public/sources/wikisource.svg`, jednokolorowe z Simple Icons) — działa offline
 - [x] Obraz majowy w WebP (335 KB zamiast 2,9 MB); do zapisu offline trafiają tylko obrazki używane w kodzie
-- [ ] Usunąć nieużywany oryginał `public/pictures/NMP_PIC_MAJ_0.png` (2,9 MB), jeśli nie jest potrzebny jako źródło
+- [x] Oryginał `public/pictures/NMP_PIC_MAJ_0.png` (2,9 MB) jest używany: kliknięcie obrazu majowego albo link „Pobierz w pełnej jakości” otwiera go na żądanie; nie trafia do zapisu offline
 
 ## Do zrobienia — listy modlitw i pieśni
 
