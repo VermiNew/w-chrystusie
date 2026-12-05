@@ -77,8 +77,15 @@
   box-shadow: 0 6px 20px rgba(var(--color-shadow-rgb), 0.18);
 }
 
+.devotion-image > a {
+  display: inline-block;
+  border-radius: 12px;
+}
+
 .devotion-image figcaption {
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
   gap: 0.4rem;
   margin-top: 0.85rem;
@@ -86,6 +93,14 @@
   font-style: italic;
   color: var(--color-text-muted);
   font-size: 0.95rem;
+}
+
+.devotion-image-full {
+  flex-basis: 100%;
+  font-family: var(--font-ui);
+  font-style: normal;
+  font-size: 0.85rem;
+  color: var(--color-primary);
 }
 
 @keyframes devotion-image-fade {
