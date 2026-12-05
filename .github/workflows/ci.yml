@@ -25,6 +25,8 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run build
+      - name: Internal links
+        run: npm run check:links
 
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium
