@@ -158,6 +158,7 @@ export default function Header() {
               className={`nav-reminders-btn${hasReminders ? ' nav-reminders-btn--active' : ''}`}
               onClick={openReminders}
               title="Ustawienia i przypomnienia"
+              aria-label="Ustawienia i przypomnienia"
             >
               <span className="nav-reminders-icon-wrap">
                 <FaBell />
