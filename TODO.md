@@ -332,4 +332,4 @@
 - [ ] Zapisać przy każdym czytaniu źródło, siglum, tłumaczenie, licencję i adres oryginalnej publikacji
 - [ ] Dodać cache ostatnich i najbliższych dni oraz czytelny stan awarii źródła z możliwością ponowienia
 - [ ] Zapewnić działanie offline dla wcześniej pobranych danych bez pokazywania nieaktualnych czytań jako bieżących
-- [ ] Połączyć obchody z pasującymi modlitwami, pieśniami i psalmami z lokalnej biblioteki
+- [x] Połączyć obchody z pasującymi modlitwami i pieśniami z lokalnej biblioteki — `src/data/dayTexts.ts`: uroczystość (maryjne, św. Józef, Michał Archanioł, patroni Polski, Serce Jezusa, Boże Ciało, Zesłanie Ducha, zmarli), okres (Droga Krzyżowa w piątki i Gorzkie żale w niedziele Wielkiego Postu, Regina Caeli w okresie wielkanocnym, kolędy, pieśni adwentowe) i miesiąc (marzec, maj, czerwiec, październik, listopad); w kalendarzu sekcja „Do modlitwy i śpiewu w tym dniu”, pieśni zmieniają się codziennie. Psalmy: do dodania razem ze źródłem czytań
