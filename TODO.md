@@ -323,7 +323,7 @@
 - [x] Własny kalendarz zamiast Romcal (bez nowej zależności): `src/data/liturgicalCalendar.ts`, działa offline
 - [x] Warstwa kalendarza niezależna od interfejsu: okres, tydzień, kolor, ranga, uroczystości i święta (ogólne i polskie), przenoszenie uroczystości
 - [ ] Wspomnienia świętych (obowiązkowe i dowolne) — wymagają sprawdzonego źródła danych
-- [ ] Zweryfikować z kalendarzem KEP: uroczystości polskie przypadające w niedzielę wielkanocną (np. 3 maja 2026 — teraz przeniesione na poniedziałek wg norm ogólnych) oraz szczególne decyzje Stolicy Apostolskiej (np. Narodzenie św. Jana Chrzciciela w 2022)
+- [x] Zweryfikowane z decyzjami KEP i Stolicy Apostolskiej: NMP Królowej Polski w niedzielę wielkanocną przypada dzień wcześniej, 2 maja (tak było w 2020 i 2026, nie w poniedziałek); Narodzenie św. Jana Chrzciciela zbiegające się z Sercem Jezusowym — 23 czerwca (2022, ponownie 2033)
 - [x] Ruchome uroczystości i lata przestępne (sprawdzone dla lat 2024–2040); dzień liczony wg lokalnego czasu urządzenia
 - [x] Widok „Dzisiaj w liturgii” na stronie głównej
 - [x] Pełny kalendarz z nawigacją po dniach — `/kalendarz` (`CalendarPage`): siatka miesiąca, dzień w adresie `?d=RRRR-MM-DD`, link z „Dzisiaj w liturgii” i z menu
