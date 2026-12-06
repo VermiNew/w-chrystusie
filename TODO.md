@@ -141,7 +141,7 @@
 - [x] Przyciski: Start / Pause / Stop; synchronizacja ze stanem komponentu
 - [x] Czytanie krótkimi fragmentami (zdania/wersy) — Chrome urywa długie wypowiedzi; numery wersetów nie są czytane
 - [x] Podświetlanie przy TTS — aktualnie czytany fragment (zdanie/wers) zaznaczony przez CSS Custom Highlight API (`::highlight(speech-current)`), bez opakowywania Markdownu w `<span>`; strona przewija się za czytaniem (`src/data/speechHighlight.ts`)
-- [ ] (dalej, opcjonalnie) Przed podpięciem Whisper: `SpeechSynthesisUtterance.onboundary` daje eventy słowo-po-słowie (`charIndex`, `charLength`) — wystarczy do podświetlania słów przy TTS bez żadnego modelu
+- [x] Podświetlanie słowo po słowie przy „Czytaj”: `onboundary` (`charIndex`, `charLength`) zaznacza czytane słowo w podświetlonym fragmencie (`::highlight(speech-word)`); głosy bez tych zdarzeń zostają przy podświetlaniu fragmentów
 
 ### Faza 2 — tryb skupienia (3 linie)
 - [x] Przycisk „Skupienie” przy modlitwach, pieśniach, psalmach i rozdziałach Pisma: pełny ekran z jednym fragmentem naraz — poprzedni (zielony, przygaszony) nad nim, następny (szary) pod nim, pasek postępu i licznik „5 / 88” (`src/components/FocusMode.tsx`)
@@ -274,7 +274,7 @@
 - [x] Katalog z fragmentami tekstów poza głównym pakietem: `SeoMetadata` ładuje go tylko na podstronach modlitw/pieśni, strona główna używa `content-index.json` (same tytuły), okno „O projekcie” — `content-counts.json`. Główny pakiet: 87 → 20 KB gzip
 - [x] Podzielić dane treści na fragmenty ładowane per sekcja — każda księga Biblii to osobny plik (rozdział: 4,8 MB → ok. 0,66 MB), różaniec, strona główna i nabożeństwo majowe nie ładują już całych zbiorów
 - [x] Odchudzenie list modlitw i pieśni — lista z katalogu, każdy tekst to osobny mały plik (`src/data/contentLoaders.ts`, `assets/content/`); pełne teksty dopiero przy wyszukiwaniu w treści. Otwarcie modlitwy: 1845 → 769 KB JS
-- [ ] Katalog z fragmentami (`content-catalog.json`, ~270 KB) jest w głównym pakiecie przez `SeoMetadata` — rozważyć meta-opisy ustawiane przez samą stronę treści
+- [x] Katalog z fragmentami (`content-catalog.json`) nie jest w głównym pakiecie: `SeoMetadata` doczytuje go osobnym kawałkiem tylko na stronach modlitw i pieśni (sprawdzone w buildzie 6.12.2026)
 - [x] Zaktualizować zależności produkcyjne i deweloperskie; `npm audit` oraz `npm audit --omit=dev` zwracają 0 podatności (ponownie `npm audit fix` 09.2026)
 - [x] CI (GitHub Actions): lint, build i test smoke przy każdym pushu
 - [x] Tytuły, metadane i statyczne wejścia HTML dla wszystkich ksiąg i rozdziałów Pisma Świętego (wcześniej „Nie znaleziono strony” i brak w sitemap)
