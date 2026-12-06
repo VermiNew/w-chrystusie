@@ -32,6 +32,14 @@ export interface RecommendedMaterial {
   imageAlt: string
   purchaseUrl: string
   retailer: string
+  /**
+   * Set when the last check found the product gone. Leave out while it is on sale.
+   * 'out-of-print' = nakład wyczerpany, 'unavailable' = chwilowo niedostępny.
+   */
+  availability?: 'out-of-print' | 'unavailable'
+  /** Somewhere else to find it (another shop, an antiquarian bookshop) when it is not available. */
+  alternativeUrl?: string
+  alternativeRetailer?: string
   verifiedAt: string
   isAffiliate: false
   imageRightsStatus: 'verification-required'

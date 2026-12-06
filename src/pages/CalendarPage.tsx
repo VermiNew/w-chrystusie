@@ -6,9 +6,12 @@
  * The selected day lives in the URL (`?d=2026-11-13`), so a day can be shared
  * and the back button returns to the previously viewed day.
  */
-import { useSearchParams } from 'react-router-dom'
-import { FaChevronLeft, FaChevronRight, FaCalendarDay } from 'react-icons/fa6'
+import { useEffect, useState } from 'react'
+import { Link, useSearchParams } from 'react-router-dom'
+import { FaChevronLeft, FaChevronRight, FaCalendarDay, FaBookOpen, FaMusic } from 'react-icons/fa6'
 import { colorNames, getLiturgicalDay, type LiturgicalDay } from '../data/liturgicalCalendar'
+import type { ContentCatalogEntry } from '../data/contentCatalog'
+import { textsForDay } from '../data/dayTexts'
 
 const WEEKDAY_LABELS = ['Pn', 'Wt', 'Śr', 'Cz', 'Pt', 'So', 'Nd']
 
@@ -61,6 +64,21 @@ function buildMonth(date: Date): { leadingBlanks: number; cells: CalendarCell[] 
   return { leadingBlanks: (first.getDay() + 6) % 7, cells }
 }
 
+type Catalogs = { prayers: readonly ContentCatalogEntry[]; songs: readonly ContentCatalogEntry[] }
+
+// The catalog of prayers and songs is a separate chunk: loaded once, after the calendar shows.
+function useCatalogs() {
+  const [catalogs, setCatalogs] = useState<Catalogs | null>(null)
+  useEffect(() => {
+    let cancelled = false
+    import('../data/contentCatalog').then(({ prayerCatalog, songCatalog }) => {
+      if (!cancelled) setCatalogs({ prayers: prayerCatalog, songs: songCatalog })
+    }, () => undefined)
+    return () => { cancelled = true }
+  }, [])
+  return catalogs
+}
+
 export default function CalendarPage() {
   const [searchParams, setSearchParams] = useSearchParams()
   const selected = parseParam(searchParams.get('d'))
@@ -69,6 +87,8 @@ export default function CalendarPage() {
   // ~31 calendar lookups per render — cheap enough without memoization.
   const month = buildMonth(selected)
   const selectedDay = getLiturgicalDay(selected)
+  const catalogs = useCatalogs()
+  const dayTexts = catalogs ? textsForDay(selectedDay, selected, catalogs.prayers, catalogs.songs) : []
   const celebrations = month.cells.filter(({ day }) => day.rank === 'solemnity' || day.rank === 'feast')
 
   const select = (date: Date) => {
@@ -119,6 +139,25 @@ export default function CalendarPage() {
           </button>
         )}
       </section>
+
+      {dayTexts.length > 0 && (
+        <section className="calendar-day-texts" aria-labelledby="calendar-day-texts-title">
+          <h2 id="calendar-day-texts-title">Do modlitwy i śpiewu w tym dniu</h2>
+          <ul>
+            {dayTexts.map((text) => (
+              <li key={`${text.kind}-${text.id}`}>
+                <Link to={`/${text.kind === 'prayer' ? 'modlitwy' : 'spiewnik'}/${encodeURIComponent(text.id)}`}>
+                  {text.kind === 'prayer'
+                    ? <FaBookOpen aria-hidden="true" />
+                    : <FaMusic aria-hidden="true" />}
+                  <span className="calendar-day-text-title">{text.title}</span>
+                  <span className="calendar-day-text-reason">{text.kind === 'prayer' ? 'modlitwa' : 'pieśń'} · {text.reason}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="calendar-month" aria-labelledby="calendar-month-title">
         <div className="calendar-month-header">

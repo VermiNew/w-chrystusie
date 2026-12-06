@@ -270,3 +270,63 @@
     gap: 0.15rem;
   }
 }
+
+/* Prayers and songs that fit the selected day (src/data/dayTexts.ts). */
+.calendar-day-texts {
+  margin-top: 1rem;
+  padding: 1rem 1.15rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.calendar-day-texts h2 {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+}
+
+.calendar-day-texts ul {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.calendar-day-texts a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 0.65rem;
+  align-items: center;
+  min-height: 48px;
+  padding: 0.45rem 0.6rem;
+  color: var(--color-text);
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.calendar-day-texts a svg {
+  grid-row: span 2;
+  color: var(--color-primary);
+}
+
+.calendar-day-text-title {
+  font-weight: 600;
+}
+
+.calendar-day-text-reason {
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+}
+
+@media (hover: hover) {
+  .calendar-day-texts a:hover {
+    background: var(--color-hover-bg);
+  }
+}
+
+.calendar-day-texts a:focus-visible {
+  outline: 3px solid rgba(var(--color-primary-rgb), 0.28);
+  outline-offset: 1px;
+}
