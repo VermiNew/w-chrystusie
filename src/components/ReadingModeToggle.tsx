@@ -225,7 +225,11 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
     const content = readingContent()
     highlighterRef.current?.clear()
     highlighterRef.current = content ? createSpeechHighlighter(content) : null
-    speech.start(content ? getReadableText(content) : '', (chunk) => highlighterRef.current?.show(chunk))
+    speech.start(
+      content ? getReadableText(content) : '',
+      (chunk) => highlighterRef.current?.show(chunk),
+      (chunk, charIndex, charLength) => highlighterRef.current?.showWord(chunk, charIndex, charLength),
+    )
   }
 
   return (

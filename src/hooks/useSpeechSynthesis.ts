@@ -45,8 +45,16 @@ export function useSpeechSynthesis() {
     setStatus('idle')
   }, [supported])
 
-  /** `onChunkStart` is called when each piece of `text` starts being spoken (e.g. to highlight it). */
-  const start = useCallback((text: string, onChunkStart?: (chunk: string) => void) => {
+  /**
+   * `onChunkStart` is called when each piece of `text` starts being spoken (e.g. to highlight it);
+   * `onWord` with the position of each spoken word inside that piece, where the voice reports it
+   * (`boundary` events: most local voices do, some online voices do not).
+   */
+  const start = useCallback((
+    text: string,
+    onChunkStart?: (chunk: string) => void,
+    onWord?: (chunk: string, charIndex: number, charLength: number) => void,
+  ) => {
     if (!supported) return
     const chunks = splitForSpeech(text)
     if (chunks.length === 0) return
@@ -70,6 +78,14 @@ export function useSpeechSynthesis() {
       utterance.onerror = finish
       utterance.onstart = () => {
         if (sessionRef.current === session) onChunkStart?.(chunk)
+      }
+      if (onWord) {
+        utterance.onboundary = (event) => {
+          if (sessionRef.current !== session || event.name !== 'word') return
+          // charLength is missing in some browsers: take the word up to the next space or punctuation.
+          const length = event.charLength || (chunk.slice(event.charIndex).match(/^[^\s.,;:!?…—–-]+/)?.[0].length ?? 0)
+          if (length > 0) onWord(chunk, event.charIndex, length)
+        }
       }
       if (index === chunks.length - 1) utterance.onend = finish
       window.speechSynthesis.speak(utterance)
