@@ -183,7 +183,7 @@
 - [x] `touch-action: manipulation` globalnie dla linków, przycisków i pól formularzy (`index.css`)
 - [x] Brak `user-select: none` na przyciskach nawigacyjnych — przypadkowe zaznaczanie tekstu podczas szybkiego tapowania
 - [x] Modalne (`RemindersModal`, `AboutModal`) — zamykanie przeciągnięciem w dół na ekranach dotykowych (`useSwipeToClose`), uchwyt nad oknem
-- [ ] Listy modlitw/pieśni na mobile — elementy listy mają `min-height: 44px` ale padding może być niewystarczający na bardzo małych ekranach
+- [x] Listy modlitw/pieśni na mobile — sprawdzone przy 320 px (6.12.2026): każdy element ma co najmniej 52 px wysokości, długie nazwy łamią się czytelnie
 
 ## Do zrobienia — ogólny wygląd
 
@@ -261,7 +261,7 @@
 - [x] Potwierdzić wdrożenie w katalogu głównym Cloudflare Pages; domyślne `base` Vite i router bez `basename` są właściwe
 - [x] Dostosować manifest, service worker i ścieżki ikon do adresu bazowego oraz objąć zasoby buildu wersjonowanym cache offline
 - [x] Zastąpić przekierowanie GitHub Pages w `404.html` prawdziwą stroną błędu z `noindex`, zachowując poprawny HTTP 404 dla nieznanych adresów
-- [ ] Dodać automatyczne wdrożenie, które publikuje kompletne `dist/` razem ze statycznymi wejściami tras
+- [x] Automatyczne wdrożenie: Cloudflare Pages buduje i publikuje `dist/` sam po każdym scaleniu do `main`
 - [ ] Własna domena `w-chrystusie.pl` — instrukcja krok po kroku w `docs/DOMENA.md` (zakup, Cloudflare, `VITE_SITE_URL`, przekierowanie 301, Search Console)
 - [ ] Po wdrożeniu zweryfikować statusy HTTP bezpośrednich adresów, canonical i Open Graph na publicznej domenie
 - [ ] Zgłosić `sitemap.xml` w Google Search Console i Bing Webmaster Tools oraz monitorować błędy indeksowania
