@@ -36,3 +36,14 @@
 :root[data-theme='dark'] ::highlight(speech-current) {
   background-color: rgba(var(--color-primary-rgb), 0.28);
 }
+
+/* The word being spoken, inside the highlighted fragment. */
+::highlight(speech-word) {
+  background-color: rgba(var(--color-primary-rgb), 0.34);
+  text-decoration: underline 2px rgba(var(--color-primary-rgb), 0.7);
+  text-underline-offset: 3px;
+}
+
+:root[data-theme='dark'] ::highlight(speech-word) {
+  background-color: rgba(var(--color-primary-rgb), 0.5);
+}

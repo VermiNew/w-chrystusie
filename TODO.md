@@ -99,7 +99,7 @@
 ## Do zrobienia — ustawienia / powiadomienia (RemindersModal)
 
 - [x] Ustawienia globalne w oknie ustawień: motyw (jak w telefonie / jasny / ciemny / sepia) i wielkość tekstu modlitw — wspólna z przyciskiem „Aa” na stronach czytania
-- [ ] Brak eksportu/importu ustawień przypomnień (np. JSON)
+- [x] Eksport/import ustawień przypomnień — obejmuje je „Kopia zapasowa” (plik JSON z ulubionymi, postępami, przypomnieniami, motywem i wielkością tekstu)
 - [x] Po zamknięciu i ponownym otwarciu modalu `testStatus` nie jest czyszczony — widać stary wynik testu
 - [x] Diagnostyka powiadomień jest zawsze widoczna — mogłaby być schowana za "Pokaż szczegóły"
 - [ ] Brak Web Push — powiadomienia działają tylko gdy aplikacja jest otwarta (info jest w stopce, ale brak planu implementacji)
@@ -141,14 +141,14 @@
 - [x] Przyciski: Start / Pause / Stop; synchronizacja ze stanem komponentu
 - [x] Czytanie krótkimi fragmentami (zdania/wersy) — Chrome urywa długie wypowiedzi; numery wersetów nie są czytane
 - [x] Podświetlanie przy TTS — aktualnie czytany fragment (zdanie/wers) zaznaczony przez CSS Custom Highlight API (`::highlight(speech-current)`), bez opakowywania Markdownu w `<span>`; strona przewija się za czytaniem (`src/data/speechHighlight.ts`)
-- [ ] (dalej, opcjonalnie) Przed podpięciem Whisper: `SpeechSynthesisUtterance.onboundary` daje eventy słowo-po-słowie (`charIndex`, `charLength`) — wystarczy do podświetlania słów przy TTS bez żadnego modelu
+- [x] Podświetlanie słowo po słowie przy „Czytaj”: `onboundary` (`charIndex`, `charLength`) zaznacza czytane słowo w podświetlonym fragmencie (`::highlight(speech-word)`); głosy bez tych zdarzeń zostają przy podświetlaniu fragmentów
 
 ### Faza 2 — tryb skupienia (3 linie)
-- [ ] Wymaga rozbicia treści na **jednostki** (zdania lub wersy) — Markdown renderuje do bloków, więc trzeba parsować `body` przed renderowaniem
-- [ ] Podział: split po `\n` dla wersów litanijnych, split po `. ` / `! ` / `? ` dla ciągłego tekstu — dwie różne heurystyki zależnie od `category` modlitwy
-- [ ] Wyświetlanie: poprzednie zdanie (zielone + fade-out), aktualne (pełny kolor, większa czcionka), następne (szare + fade-in)
-- [ ] CSS: `transition: color 0.4s, opacity 0.4s` na każdym segmencie; `scroll-snap` lub `scrollIntoView` żeby aktualne zdanie było zawsze w centrum ekranu
-- [ ] **Problem z Markdown renderem:** `react-markdown` oddaje gotowy HTML — nie da się łatwo owinąć słów w `<span>`. Rozwiązanie: w trybie skupienia **wyłączyć** `react-markdown` i renderować własną listę segmentów jako `<p>` z podświetleniem; poza trybem skupienia Markdown zostaje bez zmian
+- [x] Przycisk „Skupienie” przy modlitwach, pieśniach, psalmach i rozdziałach Pisma: pełny ekran z jednym fragmentem naraz — poprzedni (zielony, przygaszony) nad nim, następny (szary) pod nim, pasek postępu i licznik „5 / 88” (`src/components/FocusMode.tsx`)
+- [x] Fragmenty to te same kawałki, które czyta „Czytaj” (`splitForSpeech`: wersy litanijne po liniach, ciągły tekst po zdaniach) — jedna heurystyka zamiast dwóch zależnych od kategorii; Markdown na zwykłej stronie bez zmian
+- [x] Sterowanie: strzałki, spacja, PageUp/PageDown, Home/End, przesunięcie palcem, przyciski; Esc kończy i wraca fokusem do przycisku
+- [x] „Czytaj” w trybie skupienia czyta od bieżącego fragmentu i przesuwa widok razem z głosem; ręczna zmiana fragmentu zatrzymuje czytanie
+- [x] Ekran nie gaśnie w trybie skupienia; wielkość tekstu z ustawień obowiązuje; bez animacji przy `prefers-reduced-motion`
 
 ### Faza 3 — rozpoznawanie mowy (Whisper / Web Speech API STT)
 - [ ] Wariant A (prostszy): `window.SpeechRecognition` z `interimResults: true` — działa w Chrome/Edge, słabe wsparcie dla polskiego, zero kosztów
@@ -158,8 +158,8 @@
 - [ ] Zielone podświetlenie: `<mark class="word--spoken">` z `background: rgba(34,197,94,0.25)` i `transition: background 0.6s` — efekt fading przez zmianę opacity
 
 ### Uwagi architektoniczne
-- [ ] Tryb skupienia i TTS to osobny `mode` w stanie widoku (`'normal' | 'focus' | 'reading'`) — nie mieszać z głównym layoutem
-- [ ] Na mobile: tryb skupienia powinien ukrywać header i back-button (fullscreen feel) z przyciskiem wyjścia
+- [x] Tryb skupienia to osobna warstwa (portal do `<body>`), nie zmienia głównego layoutu
+- [x] Tryb skupienia przykrywa nagłówek strony (pełny ekran) i ma własny przycisk wyjścia
 - [x] `speechSynthesis` jest globalny — trzeba `cancel()` przy odmontowaniu komponentu i przy nawigacji
 - [ ] Faza 1 jest warta zrobienia samodzielnie (małe nakłady, duża wartość); Faza 3 Wariant B to osobny projekt
 
@@ -183,7 +183,7 @@
 - [x] `touch-action: manipulation` globalnie dla linków, przycisków i pól formularzy (`index.css`)
 - [x] Brak `user-select: none` na przyciskach nawigacyjnych — przypadkowe zaznaczanie tekstu podczas szybkiego tapowania
 - [x] Modalne (`RemindersModal`, `AboutModal`) — zamykanie przeciągnięciem w dół na ekranach dotykowych (`useSwipeToClose`), uchwyt nad oknem
-- [ ] Listy modlitw/pieśni na mobile — elementy listy mają `min-height: 44px` ale padding może być niewystarczający na bardzo małych ekranach
+- [x] Listy modlitw/pieśni na mobile — sprawdzone przy 320 px (6.12.2026): każdy element ma co najmniej 52 px wysokości, długie nazwy łamią się czytelnie
 
 ## Do zrobienia — ogólny wygląd
 
@@ -248,7 +248,7 @@
 - [x] Pismo Święte — Tobiasza i Judyty z wydania 1839–1840 (Wikiźródła), z widoczną informacją „Tekst przed korektą” (transkrypcja w większości nieskorygowana, dawna pisownia); poprawione błędne znaczniki wersetów Tob 11,3, Jdt 13,28, Jdt 16,30; Jdt 9 zachowuje numerację wydania (bez w. 16)
 - [ ] Pismo Święte — brakujące księgi: Estery i Daniela (w wydaniu 1923 na Wikiźródłach tylko część protokanoniczna: 10 i 12 rozdziałów), Mądrości (w wydaniu 1839–1840 istnieją tylko rozdz. 1, 18, 19), Syracha, Barucha, 1 i 2 Machabejska (brak w Wikiźródłach)
 - [ ] Gdy Wikiźródła skorygują Tobiasza i Judytę — ponownie uruchomić `npm run content:tobit` i `npm run content:judith`, a po pełnej korekcie usunąć `sourceQuality: unverified`
-- [ ] Mobile responsiveness — poprawki layoutu na 375px+
+- [x] Mobile responsiveness — przegląd 320–420 px przy dostępności, trybie skupienia, kalendarzu i listach (5–6.12.2026); poprawione zakładki „O projekcie” i przyciski czytania
 - [ ] Akcenty kolorystyczne — violet dla hover/active, rubric red dla dekoracji
 - [ ] Kontenery czytania — subtelne obramowanie/cień dla widoków szczegółowych
 - [x] Różaniec — wizualizacja paciorków
@@ -261,7 +261,7 @@
 - [x] Potwierdzić wdrożenie w katalogu głównym Cloudflare Pages; domyślne `base` Vite i router bez `basename` są właściwe
 - [x] Dostosować manifest, service worker i ścieżki ikon do adresu bazowego oraz objąć zasoby buildu wersjonowanym cache offline
 - [x] Zastąpić przekierowanie GitHub Pages w `404.html` prawdziwą stroną błędu z `noindex`, zachowując poprawny HTTP 404 dla nieznanych adresów
-- [ ] Dodać automatyczne wdrożenie, które publikuje kompletne `dist/` razem ze statycznymi wejściami tras
+- [x] Automatyczne wdrożenie: Cloudflare Pages buduje i publikuje `dist/` sam po każdym scaleniu do `main`
 - [ ] Własna domena `w-chrystusie.pl` — instrukcja krok po kroku w `docs/DOMENA.md` (zakup, Cloudflare, `VITE_SITE_URL`, przekierowanie 301, Search Console)
 - [ ] Po wdrożeniu zweryfikować statusy HTTP bezpośrednich adresów, canonical i Open Graph na publicznej domenie
 - [ ] Zgłosić `sitemap.xml` w Google Search Console i Bing Webmaster Tools oraz monitorować błędy indeksowania
@@ -274,7 +274,7 @@
 - [x] Katalog z fragmentami tekstów poza głównym pakietem: `SeoMetadata` ładuje go tylko na podstronach modlitw/pieśni, strona główna używa `content-index.json` (same tytuły), okno „O projekcie” — `content-counts.json`. Główny pakiet: 87 → 20 KB gzip
 - [x] Podzielić dane treści na fragmenty ładowane per sekcja — każda księga Biblii to osobny plik (rozdział: 4,8 MB → ok. 0,66 MB), różaniec, strona główna i nabożeństwo majowe nie ładują już całych zbiorów
 - [x] Odchudzenie list modlitw i pieśni — lista z katalogu, każdy tekst to osobny mały plik (`src/data/contentLoaders.ts`, `assets/content/`); pełne teksty dopiero przy wyszukiwaniu w treści. Otwarcie modlitwy: 1845 → 769 KB JS
-- [ ] Katalog z fragmentami (`content-catalog.json`, ~270 KB) jest w głównym pakiecie przez `SeoMetadata` — rozważyć meta-opisy ustawiane przez samą stronę treści
+- [x] Katalog z fragmentami (`content-catalog.json`) nie jest w głównym pakiecie: `SeoMetadata` doczytuje go osobnym kawałkiem tylko na stronach modlitw i pieśni (sprawdzone w buildzie 6.12.2026)
 - [x] Zaktualizować zależności produkcyjne i deweloperskie; `npm audit` oraz `npm audit --omit=dev` zwracają 0 podatności (ponownie `npm audit fix` 09.2026)
 - [x] CI (GitHub Actions): lint, build i test smoke przy każdym pushu
 - [x] Tytuły, metadane i statyczne wejścia HTML dla wszystkich ksiąg i rozdziałów Pisma Świętego (wcześniej „Nie znaleziono strony” i brak w sitemap)
@@ -291,8 +291,8 @@
 - [ ] Przed importem zapisać podstawę wykorzystania treści: domena publiczna, licencja, zgoda autora/wydawcy albo dozwolony krótki cytat
 - [ ] Przeprowadzić przegląd praw autorskich istniejącego śpiewnika; współczesnych tekstów pieśni nie publikować bez licencji lub zgody
 - [ ] Dodać datę weryfikacji i opcjonalną informację o autorze/redakcji do frontmatter plików Markdown
-- [ ] Wykrywać duplikaty po znormalizowanym tytule i adresie źródłowym przed dodaniem treści
-- [ ] Dodać panel lub raport brakujących źródeł, błędnych adresów i niekompletnych metadanych
+- [x] Wykrywać duplikaty po znormalizowanym tytule i adresie źródłowym przed dodaniem treści — `npm run content:audit` (ten sam tytuł w kolekcji to błąd, wspólny adres źródła to podpowiedź do sprawdzenia)
+- [x] Raport brakujących źródeł, błędnych adresów, niekompletnych metadanych i duplikatów: `npm run content:audit` (linki zewnętrzne: `npm run check:external`)
 
 ## Do zrobienia — polecane materiały innych twórców
 
@@ -300,7 +300,7 @@
 - [ ] Potwierdzić możliwość lokalnego użycia zdjęć okładek albo zastąpić je materiałami udostępnionymi przez wydawcę
 - [ ] Dodać kolejne wartościowe książki, Biblie i pomoce modlitewne dopiero po ręcznej weryfikacji redakcyjnej
 - [x] Wyraźnie oznaczać linki afiliacyjne lub sponsorowane; przy zwykłych poleceniach informować, że aplikacja nie otrzymuje wynagrodzenia
-- [ ] Dodać obsługę niedostępnego produktu: ukrycie nieaktualnej ceny, alternatywny link lub oznaczenie „nakład wyczerpany”
+- [x] Obsługa niedostępnego produktu: `availability: 'out-of-print' | 'unavailable'` w `sources.ts` chowa przycisk zakupu i pokazuje „Nakład wyczerpany” / „Chwilowo niedostępne”, opcjonalnie `alternativeUrl` (np. antykwariat); cen aplikacja nie przechowuje
 
 ## Do zrobienia — nowe modlitwy, pieśni, psalmy i teksty
 
@@ -323,7 +323,7 @@
 - [x] Własny kalendarz zamiast Romcal (bez nowej zależności): `src/data/liturgicalCalendar.ts`, działa offline
 - [x] Warstwa kalendarza niezależna od interfejsu: okres, tydzień, kolor, ranga, uroczystości i święta (ogólne i polskie), przenoszenie uroczystości
 - [ ] Wspomnienia świętych (obowiązkowe i dowolne) — wymagają sprawdzonego źródła danych
-- [ ] Zweryfikować z kalendarzem KEP: uroczystości polskie przypadające w niedzielę wielkanocną (np. 3 maja 2026 — teraz przeniesione na poniedziałek wg norm ogólnych) oraz szczególne decyzje Stolicy Apostolskiej (np. Narodzenie św. Jana Chrzciciela w 2022)
+- [x] Zweryfikowane z decyzjami KEP i Stolicy Apostolskiej: NMP Królowej Polski w niedzielę wielkanocną przypada dzień wcześniej, 2 maja (tak było w 2020 i 2026, nie w poniedziałek); Narodzenie św. Jana Chrzciciela zbiegające się z Sercem Jezusowym — 23 czerwca (2022, ponownie 2033)
 - [x] Ruchome uroczystości i lata przestępne (sprawdzone dla lat 2024–2040); dzień liczony wg lokalnego czasu urządzenia
 - [x] Widok „Dzisiaj w liturgii” na stronie głównej
 - [x] Pełny kalendarz z nawigacją po dniach — `/kalendarz` (`CalendarPage`): siatka miesiąca, dzień w adresie `?d=RRRR-MM-DD`, link z „Dzisiaj w liturgii” i z menu
@@ -332,4 +332,4 @@
 - [ ] Zapisać przy każdym czytaniu źródło, siglum, tłumaczenie, licencję i adres oryginalnej publikacji
 - [ ] Dodać cache ostatnich i najbliższych dni oraz czytelny stan awarii źródła z możliwością ponowienia
 - [ ] Zapewnić działanie offline dla wcześniej pobranych danych bez pokazywania nieaktualnych czytań jako bieżących
-- [ ] Połączyć obchody z pasującymi modlitwami, pieśniami i psalmami z lokalnej biblioteki
+- [x] Połączyć obchody z pasującymi modlitwami i pieśniami z lokalnej biblioteki — `src/data/dayTexts.ts`: uroczystość (maryjne, św. Józef, Michał Archanioł, patroni Polski, Serce Jezusa, Boże Ciało, Zesłanie Ducha, zmarli), okres (Droga Krzyżowa w piątki i Gorzkie żale w niedziele Wielkiego Postu, Regina Caeli w okresie wielkanocnym, kolędy, pieśni adwentowe) i miesiąc (marzec, maj, czerwiec, październik, listopad); w kalendarzu sekcja „Do modlitwy i śpiewu w tym dniu”, pieśni zmieniają się codziennie. Psalmy: do dodania razem ze źródłem czytań

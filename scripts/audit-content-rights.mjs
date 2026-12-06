@@ -123,7 +123,43 @@ function printAudit(audit) {
   }
 }
 
+// Titles that differ only in case, Polish letters, punctuation or spacing are the same text twice.
+const normalizeTitle = (title) => title
+  .normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '')
+  .replace(/ł/g, 'l')
+  .replace(/Ł/g, 'L')
+  .toLowerCase()
+  .replace(/[^a-z0-9]+/g, ' ')
+  .trim()
+
+/** Same normalized title (inside one collection) and the same exact source URL used by several files. */
+function findDuplicates(collection, entries) {
+  const byTitle = new Map()
+  const bySource = new Map()
+  for (const entry of entries) {
+    const title = normalizeTitle(entry.metadata?.title || entry.file.replace(/\.md$/, ''))
+    byTitle.set(title, [...(byTitle.get(title) ?? []), entry.file])
+    const source = entry.metadata?.source
+    try {
+      const url = new URL(source)
+      if (url.pathname !== '/' && url.pathname !== '') {
+        const key = `${url.hostname.replace(/^www\./, '')}${url.pathname.replace(/\/$/, '')}${url.search}`
+        bySource.set(key, [...(bySource.get(key) ?? []), `${collection.name}: ${entry.file}`])
+      }
+    } catch {
+      // Invalid URLs are reported by the audit itself.
+    }
+  }
+  return {
+    titles: [...byTitle.values()].filter((files) => files.length > 1),
+    sources: bySource,
+  }
+}
+
 const audits = []
+const duplicateTitles = []
+const sharedSources = new Map()
 
 for (const collection of collections) {
   const directory = path.join(projectRoot, 'src', 'data', collection.directory)
@@ -135,15 +171,26 @@ for (const collection of collections) {
     })),
   )
   audits.push(createAudit(collection, entries))
+  const duplicates = findDuplicates(collection, entries)
+  duplicateTitles.push(...duplicates.titles.map((files) => `${collection.name}: ${files.join(' | ')}`))
+  for (const [key, files] of duplicates.sources) sharedSources.set(key, [...(sharedSources.get(key) ?? []), ...files])
 }
 
 console.log('Audyt źródeł i praw treści')
 for (const audit of audits) printAudit(audit)
 
+// One page can hold several texts (e.g. a set of prayers), so a shared source is only a hint.
+const shared = [...sharedSources.entries()].filter(([, files]) => files.length > 1)
+console.log(`\nTen sam tytuł więcej niż raz: ${duplicateTitles.length}`)
+for (const line of duplicateTitles) console.log(`  ${line}`)
+console.log(`Ten sam adres źródła w kilku plikach (do sprawdzenia, nie zawsze błąd): ${shared.length}`)
+for (const [key, files] of shared.slice(0, 15)) console.log(`  ${key}: ${files.join(' | ')}`)
+if (shared.length > 15) console.log(`  … i ${shared.length - 15} więcej`)
+
 const issueCount = audits.reduce(
   (total, audit) =>
     total + audit.missingOrInvalidSourceUrls.length + audit.missingRightsStatus.length,
-  0,
+  duplicateTitles.length,
 )
 console.log(`\nPozycje wymagające działania: ${issueCount}`)
 

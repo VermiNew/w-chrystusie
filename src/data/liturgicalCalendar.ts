@@ -198,6 +198,16 @@ function getCelebrations(year: number): Map<number, Celebration> {
     if (toMonthDay(key) === '03-19' && key >= dates.palmSunday && key < dates.easter) {
       target = dates.palmSunday - DAY_MS
     }
+    // Poland: when 3 May falls on a Sunday of Easter, the Holy See let the Polish bishops keep
+    // Our Lady Queen of Poland on the day before, 2 May (decisions for 2020 and 2026), not on Monday.
+    if (toMonthDay(key) === '05-03' && weekdayOf(key) === 0 && isPrivileged(key, dates)) {
+      target = key - DAY_MS
+    }
+    // The Nativity of St John the Baptist meeting the Sacred Heart is anticipated to 23 June
+    // (Congregation for Divine Worship, 2022; the two meet again in 2033).
+    if (toMonthDay(key) === '06-24' && map.get(key)?.rank === 'solemnity') {
+      target = key - DAY_MS
+    }
     while (isPrivileged(target, dates) || map.get(target)?.rank === 'solemnity') target += DAY_MS
     map.set(target, celebration)
   }

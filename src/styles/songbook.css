@@ -645,7 +645,8 @@
   :root:not([data-reading-mode='true']) .content-reading-controls {
     position: relative;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(3.5rem, 1fr));
+    /* Six tools (with Skupienie): two even rows of three, so labels keep whole words. */
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: stretch;
     width: 100%;
     gap: 0.4rem;
@@ -847,4 +848,164 @@
 .content-detail-status {
   margin-top: 1rem;
   color: var(--color-text-muted);
+}
+
+/* ---------- Focus mode: one fragment at a time, previous above, next below ---------- */
+.focus-mode {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  grid-template-rows: auto 1fr auto auto auto;
+  /* A long one-line title must not widen the column past the screen. */
+  grid-template-columns: minmax(0, 1fr);
+  padding: max(0.75rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom));
+  color: var(--color-text);
+  background: var(--color-bg);
+  touch-action: pan-y;
+}
+
+.focus-mode-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: min(100%, 46rem);
+  margin: 0 auto;
+}
+
+.focus-mode-header h2 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--color-text-muted);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.focus-mode-progress {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.focus-mode-close,
+.focus-mode-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 48px;
+  min-height: 48px;
+  color: var(--color-primary);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 9px;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.focus-mode-close:hover,
+.focus-mode-controls button:hover:not(:disabled) {
+  background: var(--color-hover-bg);
+  border-color: var(--color-primary);
+}
+
+.focus-mode-controls button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.focus-mode-close:focus-visible,
+.focus-mode-controls button:focus-visible {
+  outline: 3px solid rgba(var(--color-primary-rgb), 0.35);
+  outline-offset: 2px;
+}
+
+.focus-mode-stage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+  width: min(100%, 46rem);
+  margin: 0 auto;
+  overflow: hidden;
+  text-align: center;
+}
+
+.focus-mode-line {
+  margin: 0;
+  font-family: var(--font-reading);
+  line-height: 1.5;
+  transition: color 0.4s, opacity 0.4s;
+}
+
+.focus-mode-line--previous,
+.focus-mode-line--next {
+  font-size: calc(1.05rem * var(--content-reading-scale, 1));
+  color: var(--color-text-muted);
+  opacity: 0.55;
+  /* Neighbours stay short so the current fragment keeps the middle of the screen. */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.focus-mode-line--previous {
+  color: var(--color-success);
+  opacity: 0.6;
+}
+
+.focus-mode-line--current {
+  font-size: calc(clamp(1.45rem, 4.5vw, 2.1rem) * var(--content-reading-scale, 1));
+  font-weight: 500;
+  animation: focus-mode-enter 0.4s ease both;
+}
+
+@keyframes focus-mode-enter {
+  from { opacity: 0; transform: translateY(0.6rem); }
+  to { opacity: 1; transform: none; }
+}
+
+.focus-mode-progress-bar {
+  width: min(100%, 46rem);
+  height: 4px;
+  margin: 1rem auto;
+  overflow: hidden;
+  background: var(--color-border);
+  border-radius: 2px;
+}
+
+.focus-mode-progress-bar span {
+  display: block;
+  height: 100%;
+  background: var(--color-primary);
+  transition: width 0.3s;
+}
+
+.focus-mode-controls {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 0.75rem;
+  width: min(100%, 26rem);
+  margin: 0 auto;
+}
+
+.focus-mode-hint {
+  margin: 0.75rem 0 0;
+  color: var(--color-text-subtle);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .focus-mode-line,
+  .focus-mode-progress-bar span { transition: none; }
+  .focus-mode-line--current { animation: none; }
 }

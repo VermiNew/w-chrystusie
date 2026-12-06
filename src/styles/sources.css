@@ -248,6 +248,32 @@
   transition: box-shadow 0.2s, transform 0.2s;
 }
 
+/* A product the shop no longer sells: a calm label instead of the buy button. */
+.material-availability {
+  display: inline-block;
+  margin: 1.2rem 0 0;
+  padding: 0.3rem 0.65rem;
+  color: var(--color-text);
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: var(--color-hover-bg);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 999px;
+}
+
+.material-availability-hint {
+  margin: 0.6rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.material-buy-link--alternative {
+  margin-top: 0.75rem;
+  color: var(--color-primary);
+  background: transparent;
+  border: 1px solid var(--color-border-strong);
+}
+
 .material-buy-link svg:last-child {
   font-size: 0.75rem;
   opacity: 0.8;
