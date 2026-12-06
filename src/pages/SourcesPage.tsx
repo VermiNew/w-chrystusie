@@ -92,16 +92,37 @@ export default function SourcesPage() {
                 {material.author && <p className="material-card-author">{material.author}</p>}
                 <p>{material.description}</p>
                 <p className="material-card-publisher">{material.publisher}</p>
-                <a
-                  className="material-buy-link"
-                  href={material.purchaseUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FaCartShopping aria-hidden="true" />
-                  Kup w: {material.retailer}
-                  <FaArrowUpRightFromSquare aria-hidden="true" />
-                </a>
+                {material.availability && (
+                  <p className="material-availability">
+                    {material.availability === 'out-of-print' ? 'Nakład wyczerpany' : 'Chwilowo niedostępne'}
+                  </p>
+                )}
+                {!material.availability && (
+                  <a
+                    className="material-buy-link"
+                    href={material.purchaseUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <FaCartShopping aria-hidden="true" />
+                    Kup w: {material.retailer}
+                    <FaArrowUpRightFromSquare aria-hidden="true" />
+                  </a>
+                )}
+                {material.availability && material.alternativeUrl && (
+                  <a
+                    className="material-buy-link material-buy-link--alternative"
+                    href={material.alternativeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Szukaj w: {material.alternativeRetailer ?? 'innym sklepie'}
+                    <FaArrowUpRightFromSquare aria-hidden="true" />
+                  </a>
+                )}
+                {material.availability && !material.alternativeUrl && (
+                  <p className="material-availability-hint">Warto zapytać w antykwariacie albo w bibliotece parafialnej.</p>
+                )}
               </div>
             </article>
           ))}

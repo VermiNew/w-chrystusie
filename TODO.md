@@ -300,7 +300,7 @@
 - [ ] Potwierdzić możliwość lokalnego użycia zdjęć okładek albo zastąpić je materiałami udostępnionymi przez wydawcę
 - [ ] Dodać kolejne wartościowe książki, Biblie i pomoce modlitewne dopiero po ręcznej weryfikacji redakcyjnej
 - [x] Wyraźnie oznaczać linki afiliacyjne lub sponsorowane; przy zwykłych poleceniach informować, że aplikacja nie otrzymuje wynagrodzenia
-- [ ] Dodać obsługę niedostępnego produktu: ukrycie nieaktualnej ceny, alternatywny link lub oznaczenie „nakład wyczerpany”
+- [x] Obsługa niedostępnego produktu: `availability: 'out-of-print' | 'unavailable'` w `sources.ts` chowa przycisk zakupu i pokazuje „Nakład wyczerpany” / „Chwilowo niedostępne”, opcjonalnie `alternativeUrl` (np. antykwariat); cen aplikacja nie przechowuje
 
 ## Do zrobienia — nowe modlitwy, pieśni, psalmy i teksty
 
