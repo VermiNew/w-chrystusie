@@ -30,3 +30,11 @@ Każda modlitwa i pieśń ma w nagłówku pole `rightsStatus`:
 
 Prośby dotyczące uzupełnienia atrybucji, korekty źródła albo dostępności
 konkretnego materiału można zgłaszać na adres: werminew@protonmail.com.
+
+## Najpierw porozmawiajmy
+
+Jeśli coś w aplikacji narusza Twoje prawa albo po prostu budzi zastrzeżenia,
+napisz do mnie, zanim sięgniesz po pismo od prawnika. „W Chrystusie” to mały,
+darmowy projekt robiony z dobrej woli. Odpowiem na każdą wiadomość i postaram się
+polubownie załatwić sprawę w ciągu 30 dni: poprawić źródło, dopisać autora albo
+usunąć materiał. Na czas wyjaśniania sporny materiał mogę od razu ukryć.
