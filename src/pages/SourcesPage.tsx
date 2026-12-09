@@ -71,6 +71,14 @@ export default function SourcesPage() {
           źródła albo konkretnego materiału można przesłać na{' '}
           <a href="mailto:werminew@protonmail.com">werminew@protonmail.com</a>.
         </p>
+        {/* Amicable resolution first: a request to write before taking legal steps. */}
+        <p className="sources-note">
+          Jeśli coś w aplikacji narusza Twoje prawa albo po prostu budzi zastrzeżenia,
+          napisz do mnie, zanim sięgniesz po pismo od prawnika. „W&nbsp;Chrystusie” to mały,
+          darmowy projekt robiony z dobrej woli. Odpowiem na każdą wiadomość i postaram się
+          polubownie załatwić sprawę w ciągu 30 dni: poprawić źródło, dopisać autora albo
+          usunąć materiał. Na czas wyjaśniania sporny materiał mogę od razu ukryć.
+        </p>
       </section>
 
       <section className="sources-section materials-section" aria-labelledby="materials-title">
