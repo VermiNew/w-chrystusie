@@ -121,6 +121,15 @@ function normalizeText(value: string) {
     .trim()
 }
 
+// Search results cut titles at about 60–65 characters: the suffix is dropped when it would push the
+// title past that. Mirrors createDetailTitle in scripts/generate-seo-pages.mjs.
+const MAX_TITLE_LENGTH = 65
+
+function createDetailTitle(title: string, suffix: string) {
+  const withSuffix = `${title} — ${suffix} | ${SITE_NAME}`
+  return withSuffix.length <= MAX_TITLE_LENGTH ? withSuffix : `${title} | ${SITE_NAME}`
+}
+
 function createDescription(title: string, body: string, contentType: string) {
   const prefix = `${contentType} „${title}”. `
   const availableLength = Math.max(0, 160 - prefix.length)
@@ -158,7 +167,7 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
     if (!entry) return null
 
     return {
-      title: `${entry.title} — ${route.titleSuffix} | ${SITE_NAME}`,
+      title: createDetailTitle(entry.title, route.titleSuffix),
       description: createDescription(entry.title, entry.excerpt, route.contentType),
       canonicalPath: `${route.prefix}${encodeURIComponent(entry.id)}`,
       type: 'article',
@@ -293,10 +302,20 @@ function setStructuredData(metadata: RouteMetadata, canonicalUrl: string, imageU
   })
 }
 
+// Pathname the pre-rendered HTML was generated for (scripts/generate-seo-pages.mjs). Its extra
+// structured data (breadcrumbs, the site's name) describes only that page.
+const initialPathname = typeof window === 'undefined' ? '' : window.location.pathname.replace(/\/+$/, '')
+
 export default function SeoMetadata() {
   const { pathname } = useLocation()
   const [catalogs, setCatalogs] = useState(loadedCatalogs)
   const needsCatalogs = CATALOG_ROUTE.test(pathname)
+
+  useEffect(() => {
+    if (pathname.replace(/\/+$/, '') !== initialPathname) {
+      document.head.querySelector('script[data-seo-static]')?.remove()
+    }
+  }, [pathname])
 
   useEffect(() => {
     if (!needsCatalogs || catalogs) return
@@ -313,7 +332,10 @@ export default function SeoMetadata() {
   useEffect(() => {
     const configuredSiteUrl = import.meta.env.VITE_SITE_URL?.trim().replace(/\/+$/, '')
     const siteUrl = `${configuredSiteUrl || new URL(import.meta.env.BASE_URL, window.location.origin).href.replace(/\/+$/, '')}/`
-    const canonicalPath = metadata.canonicalPath.replace(/^\/+/, '')
+    // Same form as the pre-rendered pages (scripts/generate-seo-pages.mjs): "<path>/" is what
+    // Cloudflare Pages answers with 200 for <path>/index.html; "<path>" only redirects there.
+    const relativePath = metadata.canonicalPath.replace(/^\/+/, '').replace(/\/*$/, '/')
+    const canonicalPath = relativePath === '/' ? '' : relativePath
     const imagePath = DEFAULT_IMAGE_PATH.replace(/^\/+/, '')
     const canonicalUrl = new URL(canonicalPath, siteUrl).href
     const imageUrl = new URL(imagePath, siteUrl).href
