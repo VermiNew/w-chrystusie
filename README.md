@@ -42,7 +42,9 @@ Aplikacja dostępna pod `http://localhost:5173`.
 npm run build
 ```
 
-Pliki produkcyjne trafiają do `dist/`. Po zbudowaniu aplikacji skrypt `scripts/generate-seo-pages.mjs` generuje statyczne wejścia HTML dla znanych tras (w tym każdej księgi i rozdziału Pisma Świętego), `sitemap.xml`, `robots.txt` oraz `asset-manifest.json` — listę plików, które service worker zapisuje do pracy offline.
+Pliki produkcyjne trafiają do `dist/`. Po zbudowaniu aplikacji skrypt `scripts/generate-seo-pages.mjs` generuje statyczne wejścia HTML dla znanych tras (w tym każdej księgi i rozdziału Pisma Świętego), `sitemap.xml`, `robots.txt`, `asset-manifest.json` — listę plików, które service worker zapisuje do pracy offline — oraz `seo-manifest.json` z odciskiem treści każdej strony.
+
+Po każdym wypchnięciu na `main` workflow `.github/workflows/indexnow.yml` czeka, aż Cloudflare Pages opublikuje nową wersję, i zgłasza zmienione strony przez [IndexNow](https://www.indexnow.org) (Bing, Yandex, Seznam, Naver, Yep). Nie wymaga to żadnego konta ani sekretu — klucz leży w `public/26b1ec1bd5bdd63119772d2e0407aeea.txt` i w `scripts/indexnow.mjs`. Ręcznie: `npm run build`, potem `node scripts/submit-indexnow.mjs --dry-run`.
 
 Przed `dev` i `build` automatycznie uruchamia się `npm run content:catalog`, który odświeża katalog treści (`src/data/generated/content-catalog.json`).
 
