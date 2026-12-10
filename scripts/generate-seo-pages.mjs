@@ -3,6 +3,9 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadEnv, runnerImport } from 'vite'
+import { createElement } from 'react'
+import { renderToStaticMarkup } from 'react-dom/server'
+import Markdown from 'react-markdown'
 
 // The app's own TypeScript catalog stays the single source of truth. Vite
 // transpiles it here, so this works on any Node version Vite supports
@@ -151,17 +154,28 @@ function createDescription(title, body, contentType) {
   return `${prefix}${excerpt}${suffix}`
 }
 
+// Search results cut titles at about 60–65 characters. The " — modlitwa" style suffix is dropped
+// when it would push the title past that, so the entry's own name stays visible.
+// Mirrors createDetailTitle in src/components/SeoMetadata.tsx.
+const MAX_TITLE_LENGTH = 65
+
+function createDetailTitle(title, suffix) {
+  const withSuffix = `${title} — ${suffix} | ${siteName}`
+  return suffix && withSuffix.length <= MAX_TITLE_LENGTH ? withSuffix : `${title} | ${siteName}`
+}
+
 function createDetailPages(entries, options) {
   return entries.map((entry) => ({
     path: `${options.prefix}/${encodeURIComponent(entry.id)}`,
     outputSegments: [options.outputDirectory, entry.id],
-    title: options.titleSuffix
-      ? `${entry.title} — ${options.titleSuffix} | ${siteName}`
-      : `${entry.title} | ${siteName}`,
+    title: createDetailTitle(entry.title, options.titleSuffix),
+    heading: entry.title,
     description: createDescription(entry.title, entry.body, options.contentType),
     type: 'article',
     section: entry.category || options.section,
     publishedAt: options.includeDate ? entry.date : undefined,
+    breadcrumbs: options.breadcrumbs || [{ name: options.section, path: options.prefix }],
+    content: options.renderContent ? options.renderContent(entry) : renderMarkdown(entry.body),
   }))
 }
 
@@ -182,8 +196,108 @@ function escapeXml(value) {
     .replaceAll("'", '&apos;')
 }
 
+// Every page is written as <path>/index.html, which Cloudflare Pages serves at "<path>/" and
+// redirects "<path>" to. Canonical links, og:url and the sitemap therefore use the trailing-slash
+// form, so search engines get the address that answers 200 instead of a redirect.
 function getPageUrl(pagePath) {
-  return new URL(pagePath.replace(/^\/+/, ''), siteUrl).href
+  const relativePath = pagePath.replace(/^\/+/, '').replace(/\/*$/, '/')
+  return new URL(relativePath === '/' ? '' : relativePath, siteUrl).href
+}
+
+// ---- Pre-rendered page content -------------------------------------------------------------
+// Every generated page carries its real content (heading, text, links) inside <div id="root">, so
+// search engines and link previews read it without running JavaScript. createRoot in src/main.tsx
+// replaces it with the app as soon as the app starts; until then it is plain readable HTML
+// (.prerender in src/index.css). Links use the trailing-slash form that answers 200 (getPageUrl).
+
+const sectionLinks = [
+  ['/modlitwy', 'Modlitwy'],
+  ['/pismo-swiete', 'Pismo Święte'],
+  ['/liturgia-godzin', 'Brewiarz'],
+  ['/spiewnik', 'Śpiewnik'],
+  ['/rozaniec', 'Różaniec'],
+  ['/koronka', 'Koronka'],
+  ['/kalendarz', 'Kalendarz'],
+  ['/ogloszenia', 'Ogłoszenia'],
+  ['/zrodla', 'Źródła'],
+]
+
+function pageHref(pagePath) {
+  const relativePath = pagePath.replace(/^\/+/, '').replace(/\/*$/, '/')
+  return relativePath === '/' ? '/' : `/${relativePath}`
+}
+
+function renderLinkList(items) {
+  if (!items.length) return ''
+  const links = items.map(([href, name]) => `<li><a href="${escapeHtml(pageHref(href))}">${escapeHtml(name)}</a></li>`)
+  return `<ul>${links.join('')}</ul>`
+}
+
+// Same renderer as the app (<Markdown>{entry.body}</Markdown>), so the text matches what readers see.
+function renderMarkdown(body) {
+  return renderToStaticMarkup(createElement(Markdown, null, body))
+}
+
+function renderVerses(verses) {
+  return verses.map((verse) => `<p><sup>${verse.number}</sup> ${escapeHtml(verse.text)}</p>`).join('')
+}
+
+function renderSource(name, url) {
+  return url
+    ? `<p>Źródło: <a href="${escapeHtml(url)}" rel="noopener">${escapeHtml(name)}</a></p>`
+    : ''
+}
+
+function getHeading(page) {
+  return page.heading || page.title.replace(` | ${siteName}`, '')
+}
+
+function renderBody(page) {
+  const crumbs = [{ name: siteName, path: '/' }, ...(page.breadcrumbs || [])]
+  const breadcrumbNav = page.path === '/'
+    ? ''
+    : `<nav class="prerender-breadcrumbs" aria-label="Ścieżka">${crumbs
+      .map((crumb) => `<a href="${escapeHtml(pageHref(crumb.path))}">${escapeHtml(crumb.name)}</a>`)
+      .join(' › ')}</nav>`
+  const sections = sectionLinks
+    .map(([href, name]) => `<a href="${escapeHtml(pageHref(href))}">${escapeHtml(name)}</a>`)
+    .join(' ')
+  return `<main class="prerender" data-prerender>
+      <nav class="prerender-sections" aria-label="Działy">${sections}</nav>
+      ${breadcrumbNav}
+      <h1>${escapeHtml(getHeading(page))}</h1>
+      ${page.content || `<p>${escapeHtml(page.description)}</p>`}
+    </main>`
+}
+
+// Structured data the app does not keep after in-app navigation: breadcrumbs on every page and the
+// site's name (WebSite) on the home page. src/components/SeoMetadata.tsx removes this script when
+// the reader moves to another page, so it never describes the wrong page.
+function renderStaticStructuredData(page) {
+  const items = []
+  if (page.path === '/') {
+    items.push({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: siteName,
+      url: siteUrl.href,
+      inLanguage: 'pl-PL',
+    })
+  } else {
+    const crumbs = [{ name: siteName, path: '/' }, ...(page.breadcrumbs || []), { name: getHeading(page), path: page.path }]
+    items.push({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: crumbs.map((crumb, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: crumb.name,
+        item: getPageUrl(crumb.path),
+      })),
+    })
+  }
+  const json = JSON.stringify(items.length === 1 ? items[0] : items).replaceAll('<', '\\u003c')
+  return `<script type="application/ld+json" data-seo-static>${json}</script>`
 }
 
 function renderSeoTags(page) {
@@ -238,6 +352,7 @@ function renderSeoTags(page) {
     <meta name="twitter:image:alt" content="${escapeHtml(`W Chrystusie — ${page.title}`)}" />
     ${articleTags}
     <script type="application/ld+json" data-seo-structured-data>${structuredData}</script>
+    ${renderStaticStructuredData(page)}
     <title>${escapeHtml(page.title)}</title>
     <!-- seo:end -->`
 }
@@ -245,7 +360,9 @@ function renderSeoTags(page) {
 function renderPage(template, page) {
   const withoutDescription = template.replace(/\s*<meta name="description"[^>]*>\s*/i, '\n    ')
   const withoutTitle = withoutDescription.replace(/\s*<title>[\s\S]*?<\/title>\s*/i, '\n    ')
-  return withoutTitle.replace('</head>', `    ${renderSeoTags(page)}\n  </head>`)
+  return withoutTitle
+    .replace('</head>', `    ${renderSeoTags(page)}\n  </head>`)
+    .replace('<div id="root"></div>', `<div id="root">${renderBody(page)}</div>`)
 }
 
 function getOutputFile(page) {
@@ -286,24 +403,68 @@ const [template, prayers, songs, announcements, psalmsRaw] = await Promise.all([
 ])
 const psalms = JSON.parse(psalmsRaw)
 
+// The text of every available book (src/data/generated/*-wujek.json, the same files the app loads),
+// by book id, for the pre-rendered chapters. Psalms have their own file and format.
+const generatedDirectory = path.join(projectRoot, 'src', 'data', 'generated')
+const scriptureTexts = new Map(
+  (await Promise.all(
+    (await readdir(generatedDirectory))
+      .filter((filename) => filename.endsWith('-wujek.json') && filename !== 'psalms-wujek.json')
+      .map(async (filename) => JSON.parse(await readFile(path.join(generatedDirectory, filename), 'utf8'))),
+  ))
+    .filter((book) => Array.isArray(book.chapters))
+    .map((book) => [book.id, book]),
+)
+
+const scriptureBreadcrumb = { name: 'Pismo Święte', path: '/pismo-swiete' }
+
 // Mirrors the /pismo-swiete/:book(/:chapter) metadata in src/components/SeoMetadata.tsx.
 const scripturePages = availableBooks
   .filter((book) => book.id !== 'psa')
-  .flatMap((book) => [
-    {
-      path: `/pismo-swiete/${book.slug}`,
-      title: `${book.name} — przekład Jakuba Wujka | ${siteName}`,
-      description: `${book.name} w publicznodomenowym przekładzie ks. Jakuba Wujka: ${book.chapterCount} ${pluralPl(book.chapterCount, 'rozdział', 'rozdziały', 'rozdziałów')} z pełnym tekstem i źródłem.`,
-      section: 'Pismo Święte',
-    },
-    ...Array.from({ length: book.chapterCount }, (_, index) => ({
-      path: `/pismo-swiete/${book.slug}/${index + 1}`,
-      title: `${book.name}, rozdział ${index + 1} | ${siteName}`,
-      description: `Pełny tekst: ${book.name}, rozdział ${index + 1}, w publicznodomenowym przekładzie ks. Jakuba Wujka, ze źródłem cyfrowym i dokładnym URL-em.`,
-      type: 'article',
-      section: book.name,
-    })),
-  ])
+  .flatMap((book) => {
+    const text = scriptureTexts.get(book.id)
+    const description = `${book.name} w publicznodomenowym przekładzie ks. Jakuba Wujka: ${book.chapterCount} ${pluralPl(book.chapterCount, 'rozdział', 'rozdziały', 'rozdziałów')} z pełnym tekstem i źródłem.`
+    return [
+      {
+        path: `/pismo-swiete/${book.slug}`,
+        title: `${book.name} — przekład Jakuba Wujka | ${siteName}`,
+        heading: book.name,
+        description,
+        section: 'Pismo Święte',
+        breadcrumbs: [scriptureBreadcrumb],
+        content: `<p>${escapeHtml(description)}</p>${renderLinkList(
+          Array.from({ length: book.chapterCount }, (_, index) => [`/pismo-swiete/${book.slug}/${index + 1}`, `Rozdział ${index + 1}`]),
+        )}`,
+      },
+      ...Array.from({ length: book.chapterCount }, (_, index) => {
+        const chapter = text?.chapters.find((item) => item.number === index + 1)
+        return {
+          path: `/pismo-swiete/${book.slug}/${index + 1}`,
+          title: `${book.name}, rozdział ${index + 1} | ${siteName}`,
+          heading: `${book.name}, rozdział ${index + 1}`,
+          description: `Pełny tekst: ${book.name}, rozdział ${index + 1}, w publicznodomenowym przekładzie ks. Jakuba Wujka, ze źródłem cyfrowym i dokładnym URL-em.`,
+          type: 'article',
+          section: book.name,
+          breadcrumbs: [scriptureBreadcrumb, { name: book.name, path: `/pismo-swiete/${book.slug}` }],
+          content: chapter
+            ? `${renderVerses(chapter.verses)}<p>${escapeHtml(text.translation)}.</p>${renderSource(text.sourceName, chapter.sourceUrl)}`
+            : undefined,
+        }
+      }),
+    ]
+  })
+
+// Lists on the section pages: every entry linked, so all of them can be found without JavaScript.
+const sectionContent = {
+  '/': renderLinkList(sectionLinks),
+  '/modlitwy': renderLinkList(prayers.map((entry) => [`/modlitwy/${encodeURIComponent(entry.id)}`, entry.title])),
+  '/spiewnik': renderLinkList(songs.map((entry) => [`/spiewnik/${encodeURIComponent(entry.id)}`, entry.title])),
+  '/pismo-swiete': renderLinkList([
+    ...availableBooks.filter((book) => book.id !== 'psa').map((book) => [`/pismo-swiete/${book.slug}`, book.name]),
+    ['/pismo-swiete/psalmy', 'Księga Psalmów'],
+  ]),
+  '/pismo-swiete/psalmy': renderLinkList(psalms.map((psalm) => [`/pismo-swiete/psalmy/${psalm.number}`, psalm.title])),
+}
 
 const now = new Date()
 const today = [
@@ -313,7 +474,15 @@ const today = [
 ].join('-')
 const publishedAnnouncements = announcements.filter((announcement) => !announcement.date || announcement.date <= today)
 const pages = [
-  ...staticPages,
+  ...staticPages.map((page) => ({
+    ...page,
+    breadcrumbs: page.path === '/pismo-swiete/psalmy' ? [scriptureBreadcrumb] : [],
+    content: `<p>${escapeHtml(page.description)}</p>${
+      page.path === '/ogloszenia'
+        ? renderLinkList(publishedAnnouncements.map((entry) => [`/ogloszenia/${encodeURIComponent(entry.id)}`, entry.title]))
+        : sectionContent[page.path] || ''
+    }`,
+  })),
   ...createDetailPages(prayers, {
     prefix: '/modlitwy',
     outputDirectory: 'modlitwy',
@@ -334,6 +503,10 @@ const pages = [
       title: psalm.title,
       body: psalm.verses.map((verse) => verse.text).join(' '),
       category: 'Psalmy',
+      verses: psalm.verses,
+      translation: psalm.translation,
+      sourceName: psalm.sourceName,
+      sourceUrl: psalm.sourceUrl,
     })),
     {
       prefix: '/pismo-swiete/psalmy',
@@ -341,6 +514,9 @@ const pages = [
       contentType: 'Psalm w przekładzie Jakuba Wujka',
       titleSuffix: 'pełny tekst',
       section: 'Psalmy',
+      breadcrumbs: [scriptureBreadcrumb, { name: 'Psalmy', path: '/pismo-swiete/psalmy' }],
+      renderContent: (entry) =>
+        `${renderVerses(entry.verses)}<p>${escapeHtml(entry.translation)}.</p>${renderSource(entry.sourceName, entry.sourceUrl)}`,
     },
   ),
   ...scripturePages,
