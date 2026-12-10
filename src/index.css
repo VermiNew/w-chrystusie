@@ -284,3 +284,23 @@ textarea {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Page content pre-rendered into #root by scripts/generate-seo-pages.mjs for search engines and
+   link previews. It is visible only until the app starts and replaces it. */
+.prerender {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  color: var(--color-text);
+  line-height: 1.65;
+}
+
+.prerender nav {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.prerender-sections a {
+  margin-right: 0.75rem;
+}
