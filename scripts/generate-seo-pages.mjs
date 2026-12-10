@@ -1,4 +1,5 @@
 import { execFileSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -537,6 +538,18 @@ await Promise.all(
   }),
 )
 
+// Fingerprint of what search engines see on each page (head tags and pre-rendered
+// body), without the template, so rebuilt asset names do not count as a change.
+// scripts/submit-indexnow.mjs compares two manifests to report only changed URLs.
+function getPageFingerprint(page) {
+  return createHash('sha256')
+    .update(renderSeoTags(page))
+    .update('\0')
+    .update(renderBody(page))
+    .digest('hex')
+    .slice(0, 16)
+}
+
 const lastModified = getContentUpdatedAt()
 const sitemapPages = pages.filter((page) => !page.noIndex)
 const sitemapEntries = sitemapPages.map((page) => {
@@ -545,6 +558,11 @@ const sitemapEntries = sitemapPages.map((page) => {
     <loc>${escapeXml(getPageUrl(page.path))}</loc>${lastModifiedTag}
   </url>`
 }).join('\n')
+const seoManifest = {
+  version: 1,
+  site: siteUrl.href,
+  pages: Object.fromEntries(sitemapPages.map((page) => [getPageUrl(page.path), getPageFingerprint(page)])),
+}
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sitemapEntries}
@@ -578,6 +596,7 @@ await Promise.all([
   writeFile(path.join(distDirectory, 'sitemap.xml'), sitemap, 'utf8'),
   writeFile(path.join(distDirectory, 'robots.txt'), robots, 'utf8'),
   writeFile(path.join(distDirectory, 'asset-manifest.json'), `${JSON.stringify(assetPaths, null, 2)}\n`, 'utf8'),
+  writeFile(path.join(distDirectory, 'seo-manifest.json'), `${JSON.stringify(seoManifest, null, 2)}\n`, 'utf8'),
 ])
 
 console.log(`[seo] Wygenerowano ${pages.length} stron HTML i ${sitemapPages.length} adresów w sitemap.xml.`)
