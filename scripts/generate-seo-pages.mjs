@@ -182,8 +182,12 @@ function escapeXml(value) {
     .replaceAll("'", '&apos;')
 }
 
+// Every page is written as <path>/index.html, which Cloudflare Pages serves at "<path>/" and
+// redirects "<path>" to. Canonical links, og:url and the sitemap therefore use the trailing-slash
+// form, so search engines get the address that answers 200 instead of a redirect.
 function getPageUrl(pagePath) {
-  return new URL(pagePath.replace(/^\/+/, ''), siteUrl).href
+  const relativePath = pagePath.replace(/^\/+/, '').replace(/\/*$/, '/')
+  return new URL(relativePath === '/' ? '' : relativePath, siteUrl).href
 }
 
 function renderSeoTags(page) {

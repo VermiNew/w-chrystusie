@@ -313,7 +313,10 @@ export default function SeoMetadata() {
   useEffect(() => {
     const configuredSiteUrl = import.meta.env.VITE_SITE_URL?.trim().replace(/\/+$/, '')
     const siteUrl = `${configuredSiteUrl || new URL(import.meta.env.BASE_URL, window.location.origin).href.replace(/\/+$/, '')}/`
-    const canonicalPath = metadata.canonicalPath.replace(/^\/+/, '')
+    // Same form as the pre-rendered pages (scripts/generate-seo-pages.mjs): "<path>/" is what
+    // Cloudflare Pages answers with 200 for <path>/index.html; "<path>" only redirects there.
+    const relativePath = metadata.canonicalPath.replace(/^\/+/, '').replace(/\/*$/, '/')
+    const canonicalPath = relativePath === '/' ? '' : relativePath
     const imagePath = DEFAULT_IMAGE_PATH.replace(/^\/+/, '')
     const canonicalUrl = new URL(canonicalPath, siteUrl).href
     const imageUrl = new URL(imagePath, siteUrl).href
