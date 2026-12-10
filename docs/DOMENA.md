@@ -69,8 +69,12 @@ W podglądzie źródła strony (Ctrl+U) `canonical` i `og:url` muszą zaczynać 
 
 1. **Google Search Console:** dodaj usługę typu „Domena” dla `w-chrystusie.pl`
    (weryfikacja rekordem TXT w DNS Cloudflare), potem w „Mapy witryn” zgłoś `sitemap.xml`.
-2. **Bing Webmaster Tools:** możesz zaimportować witrynę z Google Search Console i zgłosić tę samą mapę.
-3. Przez kilka tygodni zaglądaj do raportów indeksowania i błędów.
+2. **Bing Webmaster Tools:** dodaj witrynę ręcznie (zrobione 10.12.2026; weryfikacja rekordem
+   CNAME `e38f3843aa4310fac0ee3c02ae393ad7` → `verify.bing.com`, „DNS only”, w Cloudflare —
+   nie usuwaj go, Bing sprawdza go okresowo) i zgłoś tę samą mapę.
+3. **IndexNow:** działa samo — workflow `IndexNow` w GitHub Actions po każdym wdrożeniu zgłasza
+   zmienione strony Bingowi i innym wyszukiwarkom. Konto nie jest potrzebne.
+4. Przez kilka tygodni zaglądaj do raportów indeksowania i błędów.
 
 ## Ważne
 
