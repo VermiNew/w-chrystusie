@@ -1,0 +1,58 @@
+# After every push to main, waits for Cloudflare Pages to publish the build and
+# reports the changed pages to IndexNow (Bing, Yandex, Seznam, Naver, Yep).
+# No account or secret is needed: the key file lives in public/.
+# The manifest of the last successful submission is kept in the Actions cache;
+# when the cache is gone (first run, or evicted after 7 days without use) all
+# pages are reported once, which IndexNow accepts.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Never two submissions at once; a newer push waits for the older one
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The build reads the last content change date from git history
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: npm
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Restore the last submitted manifest
+        uses: actions/cache/restore@v4
+        with:
+          path: .work/indexnow
+          key: indexnow-${{ github.run_id }}
+          restore-keys: indexnow-
+
+      - name: Submit changed pages
+        run: >-
+          node scripts/submit-indexnow.mjs
+          --previous .work/indexnow/last-submitted.json
+          --save .work/indexnow/last-submitted.json
+          --wait-for-deploy
+
+      - name: Remember this submission
+        uses: actions/cache/save@v4
+        with:
+          path: .work/indexnow
+          key: indexnow-${{ github.run_id }}
