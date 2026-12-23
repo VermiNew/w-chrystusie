@@ -140,7 +140,9 @@
 
   /* Fonts */
   --font-body: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-heading: 'Literata', Georgia, serif;
+  /* Interface headings stay in the sans; the serif is kept for page titles and prayer texts. */
+  --font-heading: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-title: 'Literata', Georgia, serif;
   --font-reading: 'Literata', Georgia, serif;
   --font-serif: var(--font-reading);
   --font-ui: var(--font-body);
@@ -213,7 +215,7 @@
 /* Liturgical accents (data-accent). Light themes use a deep shade with white text on it,
    dark themes a light shade with dark text on it. "white" becomes gold: white on white
    would disappear. */
-[data-accent="violet"] { --color-primary: #5b3b8c; --color-primary-rgb: 91, 59, 140; }
+[data-accent="violet"] { --color-primary: #6b2d6b; --color-primary-rgb: 107, 45, 107; }
 [data-accent="white"]  { --color-primary: #7d5e16; --color-primary-rgb: 125, 94, 22; }
 [data-accent="green"]  { --color-primary: #2e6a3e; --color-primary-rgb: 46, 106, 62; }
 [data-accent="red"]    { --color-primary: #a3231a; --color-primary-rgb: 163, 35, 26; }
@@ -221,7 +223,7 @@
 [data-accent="black"]  { --color-primary: #3d3a42; --color-primary-rgb: 61, 58, 66; }
 
 [data-theme="dark"][data-accent="violet"],
-[data-theme="sepia-dark"][data-accent="violet"] { --color-primary: #c6b0ee; --color-primary-rgb: 198, 176, 238; }
+[data-theme="sepia-dark"][data-accent="violet"] { --color-primary: #dcb0dc; --color-primary-rgb: 220, 176, 220; }
 [data-theme="dark"][data-accent="white"],
 [data-theme="sepia-dark"][data-accent="white"]  { --color-primary: #e6cd8b; --color-primary-rgb: 230, 205, 139; }
 [data-theme="dark"][data-accent="green"],
@@ -235,7 +237,7 @@
 
 /* Accessibility mode: larger interface text, firm outlines, plain fonts, no motion. */
 [data-a11y="true"] {
-  --font-heading: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-title: 'Atkinson Hyperlegible', system-ui, sans-serif;
   --font-reading: 'Atkinson Hyperlegible', system-ui, sans-serif;
   --color-border: var(--color-border-strong);
   --border-width: 2px;

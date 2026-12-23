@@ -1,5 +1,5 @@
 import { useEffect, useRef, type MouseEvent, type PointerEvent, type ReactNode } from 'react'
-import { LuArrowLeft, LuArrowRight, LuCheck, LuChevronLeft } from 'react-icons/lu'
+import { LuArrowLeft, LuCheck, LuChevronLeft } from 'react-icons/lu'
 import type { BeadKind, BeadStrip } from '../data/rosary'
 import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe'
 import ContentFontSizeControl from './ContentFontSizeControl'
@@ -189,7 +189,6 @@ export default function GuidedPrayerView({
           ) : (
             <button type="button" className="button-primary guided-prayer-next" onClick={onNext}>
               Dalej
-              <LuArrowRight aria-hidden="true" />
             </button>
           )}
         </div>

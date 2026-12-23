@@ -1,5 +1,4 @@
 import { useState, useMemo, useEffect, useCallback } from 'react'
-import { LuArrowRight } from 'react-icons/lu'
 import { buildChapletSteps } from '../data/chaplet'
 import { getBeadStrip } from '../data/rosary'
 import { hapticLight, hapticMedium } from '../data/haptics'
@@ -146,7 +145,6 @@ export default function ChapletPage() {
           <h2 id="chaplet-start-title" className="sr-only">Rozpocznij</h2>
           <button type="button" className="button-primary rosary-today-start" onClick={start}>
             Zacznij koronkę
-            <LuArrowRight aria-hidden="true" />
           </button>
         </section>
       </div>

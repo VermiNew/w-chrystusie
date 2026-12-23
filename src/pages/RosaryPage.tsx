@@ -258,14 +258,12 @@ export default function RosaryPage() {
         </p>
 
         <section className="rosary-today" aria-labelledby="rosary-today-title">
-          <p className="rosary-today-label">Na dziś, {DAY_NAMES[today]}</p>
           <h2 id="rosary-today-title" className="rosary-today-title">{todaySet.name}</h2>
-          <ol className="rosary-today-mysteries">
+          <p className="rosary-today-label">Na dziś</p>          <ol className="rosary-today-mysteries">
             {todaySet.mysteries.map((mystery) => <li key={mystery}>{mystery}</li>)}
           </ol>
           <button type="button" className="button-primary rosary-today-start" onClick={() => startSet(todaySet)}>
             Zacznij różaniec
-            <LuArrowRight aria-hidden="true" />
           </button>
         </section>
 

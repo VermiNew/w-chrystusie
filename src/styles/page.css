@@ -19,7 +19,10 @@
 
 .page h1 {
   margin-top: 0;
-  font-family: var(--font-heading);
+  font-family: var(--font-title);
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
   animation: content-fade-in 0.5s ease both;
 }
 
