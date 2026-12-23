@@ -13,8 +13,6 @@
   color: var(--color-primary);
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   animation: content-fade-in 0.4s ease both;
 }
 
@@ -109,8 +107,6 @@
   color: var(--color-text-muted);
   font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
 }
 
 .psalm-index-grid strong {
@@ -321,8 +317,6 @@
   display: block;
   font-size: 0.8rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
   color: var(--color-text-muted);
   margin-bottom: 0.25rem;
 }

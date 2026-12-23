@@ -1,4 +1,4 @@
-import { LuArrowLeft, LuArrowRight, LuBookOpen, LuCalendarDays, LuExternalLink } from 'react-icons/lu'
+import { LuArrowLeft, LuArrowRight, LuCalendarDays, LuExternalLink } from 'react-icons/lu'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import ContentFontSizeControl from '../components/ContentFontSizeControl'
@@ -127,7 +127,7 @@ function PassageView({ passage, asSection = false }: { passage: Passage; asSecti
       </header>
 
       {state.status === 'loading' && <p className="brev-loading">Wczytywanie tekstu…</p>}
-      {state.status === 'error' && <p className="brev-note">Nie udało się wczytać tekstu. Sprawdź połączenie lub pobierz aplikację do pracy offline (O projekcie → Offline).</p>}
+      {state.status === 'error' && <p className="brev-note">Nie udało się wczytać tekstu. Sprawdź połączenie z internetem. Żeby brewiarz działał bez internetu, otwórz „O aplikacji” i zakładkę Offline.</p>}
       {state.status === 'missing' && (
         <p className="brev-note">
           Tej księgi nie ma jeszcze w aplikacji w przekładzie Wujka. Tekst pieśni ({passage.label}) znajdziesz
@@ -384,10 +384,9 @@ export default function BreviaryPage() {
 
   return (
     <div className="page brev-page">
-      <Link to="/" className="back-button"><LuArrowLeft /> Strona główna</Link>
 
       <header className="brev-header">
-        <p className="brev-eyebrow"><LuBookOpen aria-hidden="true" /> Brewiarz · psałterz czterotygodniowy</p>
+        
         <h1>Liturgia Godzin</h1>
         <p className="page-lead">
           Codzienna modlitwa Kościoła: psalmy i pieśni biblijne na każdą porę dnia,

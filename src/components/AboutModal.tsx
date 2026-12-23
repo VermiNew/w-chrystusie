@@ -200,7 +200,7 @@ export default function AboutModal({ open, onClose }: Props) {
                 <img className="about-author-logo" src={logoUrl} alt="" aria-hidden="true" />
                 <div className="about-author-copy">
                   <span className="about-author-label">Autor</span>
-                  <strong>Verminew</strong>
+                  <strong>VermiNew</strong>
                 </div>
                 <a className="about-button" href="https://verminew.github.io" target="_blank" rel="noopener noreferrer">
                   <LuGlobe aria-hidden="true" /> Portfolio

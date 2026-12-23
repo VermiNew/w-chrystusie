@@ -137,12 +137,11 @@ export default function ChapletPage() {
           Modlitwa, której Pan Jezus nauczył św. Faustynę. Odmawia się ją na zwykłym różańcu,
           najczęściej o godzinie 15:00. Trwa około 10 minut.
         </p>
-        <section className="rosary-today chaplet-start-card" aria-labelledby="chaplet-start-title">
+        <section className="rosary-today chaplet-start-card" aria-label="Rozpoczęcie koronki">
           <blockquote className="chaplet-start-quote">
             „Przez odmawianie tej koronki podoba mi się dać wszystko, o co mnie prosić będą.”
             <cite>Dzienniczek św. Faustyny, 1541</cite>
           </blockquote>
-          <h2 id="chaplet-start-title" className="sr-only">Rozpocznij</h2>
           <button type="button" className="button-primary rosary-today-start" onClick={start}>
             Zacznij koronkę
           </button>
@@ -154,7 +153,7 @@ export default function ChapletPage() {
   if (screen === 'complete') {
     return (
       <PrayerCompletion
-        message="Koronka do Bożego Miłosierdzia dobiegła końca."
+        message="Koronka do Miłosierdzia Bożego dobiegła końca."
         exitLabel="Wróć do początku"
         onRepeat={start}
         onExit={reset}

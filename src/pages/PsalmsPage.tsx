@@ -100,7 +100,6 @@ function PsalmIndexGrid({ entries }: { entries: readonly Psalm[] }) {
           <li key={psalm.number}>
             <Link to={`/pismo-swiete/psalmy/${psalm.number}`}>
               <span className="psalm-index-content">
-                <small>{psalm.translation}</small>
                 <strong>{psalm.title}</strong>
                 {psalm.summary && <span>{psalm.summary}</span>}
               </span>
@@ -132,12 +131,8 @@ function PsalmsIndex() {
       </Link>
 
       <header className="psalms-header">
-        <p className="psalms-eyebrow">Pełne teksty · domena publiczna</p>
         <h1>Psalmy</h1>
-        <p>
-          Wszystkie {psalms.length} Psalmów w historycznym przekładzie Jakuba Wujka,
-          z podanym źródłem i dokładnym URL-em.
-        </p>
+        <p>Wszystkie {psalms.length} Psalmów w przekładzie ks. Jakuba Wujka.</p>
       </header>
 
       <aside className="psalms-rights-notice" aria-labelledby="psalms-rights-title">
@@ -145,9 +140,9 @@ function PsalmsIndex() {
         <div>
           <h2 id="psalms-rights-title">O przekładzie i numeracji</h2>
           <p>
-            Tekst pochodzi z publicznodomenowego przekładu z 1599 roku, w wydaniu z 1923
-            roku. Zachowuje historyczny język oraz numerację Wulgaty, która może różnić się
-            od numeracji współczesnych wydań Biblii.
+            Przekład z 1599 roku, w wydaniu z 1923 roku. Ma dawny język i numerację
+            Wulgaty, więc numer Psalmu może się różnić od współczesnych wydań Biblii
+            (np. Psalm 22 to tu Psalm 21).
           </p>
         </div>
       </aside>

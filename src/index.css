@@ -370,3 +370,30 @@ textarea {
 .prerender-sections a {
   margin-right: 0.75rem;
 }
+
+/* Drop-down lists in the app's style, not the browser's: one chevron, same field look everywhere. */
+select:not([multiple]) {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.6rem !important;
+  font: inherit;
+  font-weight: 400 !important;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888390' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 0.9rem center !important;
+  background-size: 1rem !important;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+/* This one draws its own chevron icon. */
+.list-filter-select select {
+  background-image: none !important;
+}
+
+select option {
+  color: var(--color-text);
+  background: var(--color-surface);
+}
