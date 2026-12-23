@@ -83,7 +83,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: var(--color-primary);
   padding: 0.1rem 0.4rem;
   border-radius: 4px;
@@ -462,7 +462,7 @@
   min-height: 48px;
   margin-top: 2rem;
   padding: 0.7rem 1rem;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   font: inherit;
   font-weight: 600;
   background: var(--color-header-bg);

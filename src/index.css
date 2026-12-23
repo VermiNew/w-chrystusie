@@ -1,73 +1,56 @@
 /* Local font subsets keep the complete interface available offline. */
+/* Atkinson Hyperlegible (Braille Institute, OFL): the interface font, chosen for legibility. */
 @font-face {
-  font-family: 'Poppins';
+  font-family: 'Atkinson Hyperlegible';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('/fonts/poppins-400-latin.woff2') format('woff2');
+  src: url('/fonts/atkinson-400-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: 'Poppins';
+  font-family: 'Atkinson Hyperlegible';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('/fonts/poppins-400-latin-ext.woff2') format('woff2');
+  src: url('/fonts/atkinson-400-latin-ext.woff2') format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
 @font-face {
-  font-family: 'Poppins';
+  font-family: 'Atkinson Hyperlegible';
   font-style: normal;
-  font-weight: 500;
+  font-weight: 700;
   font-display: swap;
-  src: url('/fonts/poppins-500-latin.woff2') format('woff2');
+  src: url('/fonts/atkinson-700-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: 'Poppins';
+  font-family: 'Atkinson Hyperlegible';
   font-style: normal;
-  font-weight: 500;
+  font-weight: 700;
   font-display: swap;
-  src: url('/fonts/poppins-500-latin-ext.woff2') format('woff2');
+  src: url('/fonts/atkinson-700-latin-ext.woff2') format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
 @font-face {
-  font-family: 'Poppins';
-  font-style: normal;
-  font-weight: 600;
+  font-family: 'Atkinson Hyperlegible';
+  font-style: italic;
+  font-weight: 400;
   font-display: swap;
-  src: url('/fonts/poppins-600-latin.woff2') format('woff2');
+  src: url('/fonts/atkinson-400-italic-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: 'Poppins';
-  font-style: normal;
-  font-weight: 600;
+  font-family: 'Atkinson Hyperlegible';
+  font-style: italic;
+  font-weight: 400;
   font-display: swap;
-  src: url('/fonts/poppins-600-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-
-@font-face {
-  font-family: 'Space Grotesk';
-  font-style: normal;
-  font-weight: 500 700;
-  font-display: swap;
-  src: url('/fonts/space-grotesk-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Space Grotesk';
-  font-style: normal;
-  font-weight: 500 700;
-  font-display: swap;
-  src: url('/fonts/space-grotesk-latin-ext.woff2') format('woff2');
+  src: url('/fonts/atkinson-400-italic-latin-ext.woff2') format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
@@ -107,92 +90,173 @@
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
+/* ------------------------------------------------------------------
+   Design tokens
+   Four themes (data-theme on <html>): light, dark, sepia (reading, light)
+   and sepia-dark (reading, dark). The accent colour (--color-primary) can
+   follow the liturgical colour of the day (data-accent on <html>); every
+   theme has its own shade of each colour, so text on and next to the
+   accent keeps a contrast of at least 4.5:1.
+   ------------------------------------------------------------------ */
 :root {
   color-scheme: light;
-  /* Colors */
-  --color-primary: #1a3a5c;
-  --color-primary-rgb: 26, 58, 92;
-  --color-text: #1e293b;
-  --color-text-muted: #64748b;
-  --color-text-subtle: #64748b;
+  /* Base colours */
+  --color-text: #1d1b22;
+  --color-text-muted: #5b5764;
+  --color-text-subtle: #5b5764;
   --color-white: #ffffff;
   --color-white-rgb: 255, 255, 255;
-  --color-bg: #f8fafc;
+  --color-bg: #f6f5f2;
   --color-surface: #ffffff;
-  --color-border: #e2e8f0;
-  --color-border-strong: #cbd5e1;
-  --color-nav-link: #cbd5e1;
-  --color-hover-bg: #eef2ff;
-  --color-hover-border: #a5b4fc;
-  --color-progress: #818cf8;
-  --color-danger: #ef4444;
-  --color-success: #22c55e;
-  --color-shadow-rgb: 0, 0, 0;
+  --color-surface-raised: #ffffff;
+  --color-border: #e5e1da;
+  --color-border-strong: #cdc7bd;
+  --color-danger: #b3261e;
+  --color-success: #2e7d32;
+  --color-shadow-rgb: 35, 28, 45;
   --color-darken: black;
+
+  /* Accent (default: deep blue; replaced by the liturgical colour when enabled) */
+  --color-primary: #2c4a75;
+  --color-primary-rgb: 44, 74, 117;
+  --color-on-primary: #ffffff;
+
+  /* Derived from the accent: follow it automatically */
+  --color-primary-soft: color-mix(in srgb, var(--color-primary) 12%, var(--color-surface));
+  --color-hover-bg: var(--color-primary-soft);
+  --color-hover-border: color-mix(in srgb, var(--color-primary) 45%, var(--color-border));
+  --color-progress: var(--color-primary);
   --color-header-bg: var(--color-primary);
   --color-header-bg-rgb: var(--color-primary-rgb);
+  --color-nav-link: var(--color-text-muted);
+
+  /* Shape and depth */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 1px 2px rgba(var(--color-shadow-rgb), 0.06);
+  --shadow-md: 0 1px 2px rgba(var(--color-shadow-rgb), 0.05), 0 10px 30px rgba(var(--color-shadow-rgb), 0.08);
+  --border-width: 1px;
 
   /* Fonts */
-  --font-body: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Literata', Georgia, serif;
   --font-reading: 'Literata', Georgia, serif;
   --font-serif: var(--font-reading);
   --font-ui: var(--font-body);
 
   /* Layout */
   --header-height: 60px;
+  --tabbar-height: 0px;
 }
 
 [data-theme="dark"] {
-  --color-primary: #78acd6;
-  --color-primary-rgb: 120, 172, 214;
-  --color-text: #dce4ec;
-  --color-text-muted: #9baab8;
-  --color-text-subtle: #899aaa;
-  --color-white: #ffffff;
-  --color-white-rgb: 255, 255, 255;
-  --color-bg: #1b2433;
-  --color-surface: #243040;
-  --color-border: #34445a;
-  --color-border-strong: #4a5e76;
-  --color-nav-link: #d5dee6;
-  --color-hover-bg: #2a3a4e;
-  --color-hover-border: #78acd6;
-  --color-progress: #7ba4c9;
-  --color-danger: #f87171;
-  --color-success: #4ade80;
-  --color-shadow-rgb: 0, 0, 0;
-  --color-darken: black;
-  --color-header-bg: #1a3a5c;
-  --color-header-bg-rgb: 26, 58, 92;
   color-scheme: dark;
+  --color-text: #eeecf2;
+  --color-text-muted: #b3afbb;
+  --color-text-subtle: #a7a2b0;
+  --color-bg: #121116;
+  --color-surface: #1c1b21;
+  --color-surface-raised: #24222a;
+  --color-border: #2e2c35;
+  --color-border-strong: #46434f;
+  --color-danger: #f2908a;
+  --color-success: #8fd19a;
+  --color-shadow-rgb: 0, 0, 0;
+  --color-primary: #a9c2ea;
+  --color-primary-rgb: 169, 194, 234;
+  --color-on-primary: #121116;
+  --shadow-sm: none;
+  --shadow-md: none;
 }
 
-/* Warm "paper" theme for long or evening reading: lower contrast and less blue light
-   than the light theme, without the full inversion of the dark one. */
+/* Reading, light: warm paper, less blue light than the light theme. */
 [data-theme="sepia"] {
+  color-scheme: light;
+  --color-text: #2a231c;
+  --color-text-muted: #665949;
+  --color-text-subtle: #665949;
+  --color-bg: #f2e9d8;
+  --color-surface: #faf4e7;
+  --color-surface-raised: #fdf8ee;
+  --color-border: #e1d4ba;
+  --color-border-strong: #c9b48a;
+  --color-danger: #a3231a;
+  --color-success: #2f6237;
+  --color-shadow-rgb: 70, 52, 30;
   --color-primary: #6b4423;
   --color-primary-rgb: 107, 68, 35;
-  --color-text: #3b2f22;
-  --color-text-muted: #6b5a45;
-  --color-text-subtle: #6b5a45;
-  --color-white: #ffffff;
-  --color-white-rgb: 255, 255, 255;
-  --color-bg: #f2e8d2;
-  --color-surface: #faf3e3;
-  --color-border: #e2d3b2;
-  --color-border-strong: #cbb68b;
-  --color-nav-link: #efdfc2;
-  --color-hover-bg: #eddfc1;
-  --color-hover-border: #b38c5c;
-  --color-progress: #a47b4f;
-  --color-danger: #b3261e;
-  --color-success: #2e7d32;
-  --color-shadow-rgb: 59, 47, 34;
-  --color-darken: black;
-  --color-header-bg: #5a3a1e;
-  --color-header-bg-rgb: 90, 58, 30;
-  color-scheme: light;
+  --color-on-primary: #ffffff;
+}
+
+/* Reading, dark: warm and dim, for evening prayer. */
+[data-theme="sepia-dark"] {
+  color-scheme: dark;
+  --color-text: #e8dfcc;
+  --color-text-muted: #b5aa95;
+  --color-text-subtle: #aa9f8b;
+  --color-bg: #191713;
+  --color-surface: #23201b;
+  --color-surface-raised: #2a2720;
+  --color-border: #36312a;
+  --color-border-strong: #4f483d;
+  --color-danger: #ee9c90;
+  --color-success: #9ccf9f;
+  --color-shadow-rgb: 0, 0, 0;
+  --color-primary: #e0bf8a;
+  --color-primary-rgb: 224, 191, 138;
+  --color-on-primary: #191713;
+  --shadow-sm: none;
+  --shadow-md: none;
+}
+
+/* Liturgical accents (data-accent). Light themes use a deep shade with white text on it,
+   dark themes a light shade with dark text on it. "white" becomes gold: white on white
+   would disappear. */
+[data-accent="violet"] { --color-primary: #5b3b8c; --color-primary-rgb: 91, 59, 140; }
+[data-accent="white"]  { --color-primary: #7d5e16; --color-primary-rgb: 125, 94, 22; }
+[data-accent="green"]  { --color-primary: #2e6a3e; --color-primary-rgb: 46, 106, 62; }
+[data-accent="red"]    { --color-primary: #a3231a; --color-primary-rgb: 163, 35, 26; }
+[data-accent="rose"]   { --color-primary: #a33d66; --color-primary-rgb: 163, 61, 102; }
+[data-accent="black"]  { --color-primary: #3d3a42; --color-primary-rgb: 61, 58, 66; }
+
+[data-theme="dark"][data-accent="violet"],
+[data-theme="sepia-dark"][data-accent="violet"] { --color-primary: #c6b0ee; --color-primary-rgb: 198, 176, 238; }
+[data-theme="dark"][data-accent="white"],
+[data-theme="sepia-dark"][data-accent="white"]  { --color-primary: #e6cd8b; --color-primary-rgb: 230, 205, 139; }
+[data-theme="dark"][data-accent="green"],
+[data-theme="sepia-dark"][data-accent="green"]  { --color-primary: #96d3a5; --color-primary-rgb: 150, 211, 165; }
+[data-theme="dark"][data-accent="red"],
+[data-theme="sepia-dark"][data-accent="red"]    { --color-primary: #f29d93; --color-primary-rgb: 242, 157, 147; }
+[data-theme="dark"][data-accent="rose"],
+[data-theme="sepia-dark"][data-accent="rose"]   { --color-primary: #f2a9c7; --color-primary-rgb: 242, 169, 199; }
+[data-theme="dark"][data-accent="black"],
+[data-theme="sepia-dark"][data-accent="black"]  { --color-primary: #d4d0da; --color-primary-rgb: 212, 208, 218; }
+
+/* Accessibility mode: larger interface text, firm outlines, plain fonts, no motion. */
+[data-a11y="true"] {
+  --font-heading: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-reading: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --color-border: var(--color-border-strong);
+  --border-width: 2px;
+  font-size: 118.75%;
+}
+
+[data-a11y="true"] a:not([class]) {
+  text-decoration: underline;
+}
+
+[data-a11y="true"] *,
+[data-a11y="true"] *::before,
+[data-a11y="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+[data-a11y="true"] :focus-visible {
+  outline: 3px solid var(--color-primary) !important;
+  outline-offset: 3px !important;
 }
 
 *,

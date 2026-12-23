@@ -147,7 +147,7 @@
 .appearance-option--active {
   border-color: var(--color-primary);
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-on-primary);
 }
 
 .appearance-font {
@@ -500,7 +500,7 @@
 
 .reminders-bulk-btn:hover {
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-on-primary);
 }
 
 .reminders-bulk-btn--reset {
@@ -515,7 +515,7 @@
 .reminders-bulk-btn--reset:hover {
   background: var(--color-text-muted);
   border-color: var(--color-text-muted);
-  color: var(--color-white);
+  color: var(--color-on-primary);
 }
 
 /* Time editing */

@@ -509,7 +509,7 @@
 }
 
 .confirm-dialog-confirm {
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: var(--color-danger);
   border: 1px solid var(--color-danger);
 }
@@ -724,7 +724,7 @@
 }
 
 :root[data-reading-mode='true'] .content-reading-toggle--auto[aria-pressed='true'] {
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: var(--color-primary);
   border-color: var(--color-primary);
 }

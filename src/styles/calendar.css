@@ -52,7 +52,7 @@
 
 .calendar-today-badge {
   padding: 0.1rem 0.5rem;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   font-size: 0.75rem;
   font-weight: 700;
   background: var(--color-primary);
