@@ -1,5 +1,5 @@
+import { LuCalendarDays, LuHandHeart, LuList } from 'react-icons/lu'
 import { Link } from 'react-router-dom'
-import { FaCalendarDay, FaHandsPraying, FaList } from 'react-icons/fa6'
 import { getCatalogPrayerOfDay, prayerCatalog, type ContentCatalogEntry } from '../data/contentCatalog'
 import { loadAllPrayers, loadPrayerEntry } from '../data/contentLoaders'
 import ContentCollectionPage from '../components/ContentCollectionPage'
@@ -36,7 +36,7 @@ const prayerTypes = [
 const otherPrayersType = 'Modlitwy'
 
 const types = {
-  label: 'Rodzaj modlitwy',
+  label: 'Rodzaj',
   typeOrder: [...prayerTypes.map(({ type }) => type), otherPrayersType],
   getType: (prayer: ContentCatalogEntry) => prayerTypes.find(({ prefixes }) => prefixes.some(
     (prefix) => prayer.title === prefix || prayer.title.startsWith(`${prefix} `),
@@ -74,17 +74,17 @@ export default function PrayersPage() {
           <h2 id="content-next-actions-title">Co dalej?</h2>
           <div>
             <Link to="/modlitwy" onClick={prepareListReturn}>
-              <FaList aria-hidden="true" /> Wróć do modlitw
+              <LuList aria-hidden="true" /> Wróć do modlitw
             </Link>
             <Link to="/rozaniec">
-              <FaHandsPraying aria-hidden="true" /> Różaniec
+              <LuHandHeart aria-hidden="true" /> Różaniec
             </Link>
             <Link to="/koronka">
-              <FaHandsPraying aria-hidden="true" /> Koronka
+              <LuHandHeart aria-hidden="true" /> Koronka
             </Link>
             {selected.id !== prayerOfDay.id && (
               <Link to={`/modlitwy/${encodeURIComponent(prayerOfDay.id)}`}>
-                <FaCalendarDay aria-hidden="true" /> Modlitwa dnia
+                <LuCalendarDays aria-hidden="true" /> Modlitwa dnia
               </Link>
             )}
           </div>

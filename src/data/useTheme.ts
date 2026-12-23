@@ -2,29 +2,34 @@ import { useSyncExternalStore } from 'react'
 import { readStorage, removeStorage, writeStorage } from './storage'
 
 const STORAGE_KEY = 'theme'
-export type Theme = 'light' | 'dark' | 'sepia'
+export type Theme = 'light' | 'dark' | 'sepia' | 'sepia-dark'
 
 // The theme button cycles through the themes in this order.
-const THEME_ORDER: Theme[] = ['light', 'dark', 'sepia']
+const THEME_ORDER: Theme[] = ['light', 'dark', 'sepia', 'sepia-dark']
 
 export const themeLabels: Record<Theme, string> = {
   light: 'Tryb jasny',
   dark: 'Tryb ciemny',
-  sepia: 'Tryb sepii',
+  sepia: 'Czytanie jasne',
+  'sepia-dark': 'Czytanie ciemne',
 }
 
-// Browser UI color (address bar on Android) — matches --color-header-bg of each theme.
+// Browser UI color (address bar on Android) — matches --color-bg of each theme.
 const themeColors: Record<Theme, string> = {
-  light: '#1a3a5c',
-  dark: '#1a3a5c',
-  sepia: '#5a3a1e',
+  light: '#f6f5f2',
+  dark: '#121116',
+  sepia: '#f2e9d8',
+  'sepia-dark': '#191713',
 }
+
+const isTheme = (value: string | null): value is Theme =>
+  value === 'light' || value === 'dark' || value === 'sepia' || value === 'sepia-dark'
 
 export const getNextTheme = (theme: Theme): Theme => THEME_ORDER[(THEME_ORDER.indexOf(theme) + 1) % THEME_ORDER.length]
 
 function getStoredTheme(): Theme {
   const stored = readStorage(STORAGE_KEY)
-  if (stored === 'dark' || stored === 'light' || stored === 'sepia') return stored
+  if (isTheme(stored)) return stored
   // Respect OS preference
   return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
 }
@@ -75,7 +80,7 @@ function applyThemeWithTransition(theme: Theme) {
   }, 260)
 }
 
-/** Switches to the next theme: light → dark → sepia → light. */
+/** Switches to the next theme: light → dark → reading light → reading dark → light. */
 export function toggleTheme() {
   snapshot = getNextTheme(snapshot)
   writeStorage(STORAGE_KEY, snapshot)
@@ -92,7 +97,7 @@ export type ThemePreference = Theme | 'system'
 
 const getPreferenceSnapshot = (): ThemePreference => {
   const stored = readStorage(STORAGE_KEY)
-  return stored === 'dark' || stored === 'light' || stored === 'sepia' ? stored : 'system'
+  return isTheme(stored) ? stored : 'system'
 }
 
 /** Sets a theme explicitly, or 'system' to forget the choice and follow the device again. */

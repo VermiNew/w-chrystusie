@@ -1,6 +1,6 @@
+import { LuChevronLeft, LuChevronRight, LuPause, LuPlay, LuVolume2, LuX } from 'react-icons/lu'
 import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { FaChevronLeft, FaChevronRight, FaPause, FaPlay, FaVolumeHigh, FaXmark } from 'react-icons/fa6'
 import { useFocusTrap } from '../hooks/useFocusTrap'
 import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe'
 import { useScreenWakeLock } from '../hooks/useScreenWakeLock'
@@ -119,7 +119,7 @@ export default function FocusMode({ title, text, speech, onClose }: Props) {
         <h2 id={titleId}>{title}</h2>
         <span className="focus-mode-progress" aria-live="off">{index + 1} / {segments.length}</span>
         <button ref={closeRef} type="button" className="focus-mode-close" onClick={onClose} aria-label="Zakończ tryb skupienia">
-          <FaXmark aria-hidden="true" />
+          <LuX aria-hidden="true" />
         </button>
       </header>
 
@@ -135,7 +135,7 @@ export default function FocusMode({ title, text, speech, onClose }: Props) {
 
       <footer className="focus-mode-controls">
         <button type="button" onClick={() => step(-1)} disabled={index === 0} aria-label="Poprzedni fragment">
-          <FaChevronLeft aria-hidden="true" />
+          <LuChevronLeft aria-hidden="true" />
         </button>
         <button
           type="button"
@@ -145,11 +145,11 @@ export default function FocusMode({ title, text, speech, onClose }: Props) {
           aria-pressed={speech.status !== 'idle'}
           title={speech.supported ? 'Czytaj od tego fragmentu' : 'Czytanie na głos nie jest obsługiwane'}
         >
-          {speech.status === 'speaking' ? <FaPause aria-hidden="true" /> : speech.status === 'paused' ? <FaPlay aria-hidden="true" /> : <FaVolumeHigh aria-hidden="true" />}
+          {speech.status === 'speaking' ? <LuPause aria-hidden="true" /> : speech.status === 'paused' ? <LuPlay aria-hidden="true" /> : <LuVolume2 aria-hidden="true" />}
           <span>{speech.status === 'speaking' ? 'Pauza' : speech.status === 'paused' ? 'Wznów' : 'Czytaj'}</span>
         </button>
         <button type="button" onClick={() => step(1)} disabled={index === last} aria-label="Następny fragment">
-          <FaChevronRight aria-hidden="true" />
+          <LuChevronRight aria-hidden="true" />
         </button>
       </footer>
       <p className="focus-mode-hint">Strzałki, spacja albo przesunięcie palcem zmieniają fragment. Esc kończy.</p>

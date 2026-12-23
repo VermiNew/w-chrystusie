@@ -1,6 +1,6 @@
+import { LuArrowRight, LuHandHeart } from 'react-icons/lu'
 import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { FaArrowRight, FaHandsPraying } from 'react-icons/fa6'
 import { useFocusTrap } from '../hooks/useFocusTrap'
 
 interface Props {
@@ -89,14 +89,14 @@ export default function DevotionChoiceDialog({ open, onClose }: Props) {
         <p id={descriptionId}>Wybierz modlitwę, którą chcesz rozpocząć.</p>
         <div className="devotion-choice-options">
           <button ref={firstChoiceRef} type="button" onClick={() => handleClose('/rozaniec')}>
-            <FaHandsPraying aria-hidden="true" />
+            <LuHandHeart aria-hidden="true" />
             <span>Różaniec</span>
-            <FaArrowRight aria-hidden="true" />
+            <LuArrowRight aria-hidden="true" />
           </button>
           <button type="button" onClick={() => handleClose('/koronka')}>
-            <FaHandsPraying aria-hidden="true" />
+            <LuHandHeart aria-hidden="true" />
             <span>Koronka</span>
-            <FaArrowRight aria-hidden="true" />
+            <LuArrowRight aria-hidden="true" />
           </button>
         </div>
         <button type="button" className="devotion-choice-cancel" onClick={() => handleClose()}>Anuluj</button>

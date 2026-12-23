@@ -1,5 +1,5 @@
+import { LuArrowRight, LuChurch } from 'react-icons/lu'
 import { Link } from 'react-router-dom'
-import { FaArrowRight, FaChurch } from 'react-icons/fa6'
 import { colorNames, getLiturgicalDay, getNextCelebration } from '../data/liturgicalCalendar'
 
 const formatDay = (date: Date) => date.toLocaleDateString('pl-PL', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
@@ -14,7 +14,7 @@ export default function LiturgyToday() {
   return (
     <section className="liturgy-today" aria-labelledby="liturgy-today-title">
       <div className="liturgy-today-heading">
-        <FaChurch aria-hidden="true" />
+        <LuChurch aria-hidden="true" />
         <h2 id="liturgy-today-title">Dzisiaj w liturgii</h2>
         <span className="liturgy-today-date">{formatDay(today)}</span>
       </div>
@@ -33,7 +33,7 @@ export default function LiturgyToday() {
         </p>
       )}
       <Link to="/kalendarz" className="liturgy-today-calendar-link">
-        Pełny kalendarz <FaArrowRight aria-hidden="true" />
+        Pełny kalendarz <LuArrowRight aria-hidden="true" />
       </Link>
     </section>
   )

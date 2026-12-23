@@ -15,8 +15,6 @@
   color: var(--color-primary);
   font-size: 0.76rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .sources-eyebrow {
@@ -101,8 +99,6 @@
   color: var(--color-primary);
   font-size: 0.64rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   background: var(--color-hover-bg);
   border-radius: 4px;
 }
@@ -240,7 +236,7 @@
   min-height: 48px;
   margin-top: 1.4rem;
   padding: 0.7rem 0.9rem;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   font-size: 0.88rem;
   font-weight: 600;
   background: var(--color-header-bg);
@@ -378,8 +374,6 @@
   color: var(--color-text-muted);
   font-size: 0.78rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
 }
 
 .prayer-completion h1 {
@@ -448,13 +442,13 @@
 }
 
 .prayer-completion-button--primary {
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: var(--color-header-bg);
   border-color: var(--color-header-bg);
 }
 
 .prayer-completion-button--primary:hover {
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: color-mix(in srgb, var(--color-header-bg) 88%, var(--color-white));
   border-color: var(--color-header-bg);
 }

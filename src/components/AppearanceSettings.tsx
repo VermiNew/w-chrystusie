@@ -1,4 +1,4 @@
-import { FaArrowRotateLeft, FaMinus, FaPlus } from 'react-icons/fa6'
+import { LuMinus, LuPlus, LuRotateCcw } from 'react-icons/lu'
 import { setThemePreference, useThemePreference, type ThemePreference } from '../data/useTheme'
 import {
   DEFAULT_FONT_SIZE,
@@ -8,18 +8,22 @@ import {
   setContentFontSize,
   useContentFontSize,
 } from '../data/useContentFontSize'
+import { setAccessibilityMode, setLiturgicalAccent, useAppearance } from '../data/useAppearance'
+import { colorNames } from '../data/liturgicalCalendar'
 
 const THEME_OPTIONS: { value: ThemePreference; label: string }[] = [
-  { value: 'system', label: 'Jak w telefonie' },
+  { value: 'system', label: 'Automatycznie' },
   { value: 'light', label: 'Jasny' },
   { value: 'dark', label: 'Ciemny' },
-  { value: 'sepia', label: 'Sepia' },
+  { value: 'sepia', label: 'Czytanie jasne' },
+  { value: 'sepia-dark', label: 'Czytanie ciemne' },
 ]
 
-/** Global look settings: theme and reading text size, in one place (settings window). */
+/** Global look settings: theme, reading text size, liturgical accent and accessibility mode (settings window). */
 export default function AppearanceSettings() {
   const preference = useThemePreference()
   const fontSize = useContentFontSize()
+  const appearance = useAppearance()
 
   return (
     <section className="appearance-settings" aria-labelledby="appearance-settings-title">
@@ -49,7 +53,7 @@ export default function AppearanceSettings() {
             disabled={fontSize <= MIN_FONT_SIZE}
             onClick={() => setContentFontSize(fontSize - FONT_SIZE_STEP)}
           >
-            <FaMinus aria-hidden="true" />
+            <LuMinus aria-hidden="true" />
           </button>
           <output aria-live="polite">{fontSize}%</output>
           <button
@@ -58,7 +62,7 @@ export default function AppearanceSettings() {
             disabled={fontSize >= MAX_FONT_SIZE}
             onClick={() => setContentFontSize(fontSize + FONT_SIZE_STEP)}
           >
-            <FaPlus aria-hidden="true" />
+            <LuPlus aria-hidden="true" />
           </button>
           {fontSize !== DEFAULT_FONT_SIZE && (
             <button
@@ -68,11 +72,45 @@ export default function AppearanceSettings() {
               title="Przywróć 100%"
               onClick={() => setContentFontSize(DEFAULT_FONT_SIZE)}
             >
-              <FaArrowRotateLeft aria-hidden="true" />
+              <LuRotateCcw aria-hidden="true" />
             </button>
           )}
         </div>
       </div>
+
+      <button
+        type="button"
+        role="switch"
+        aria-checked={appearance.liturgicalAccent}
+        className="appearance-switch"
+        onClick={() => setLiturgicalAccent(!appearance.liturgicalAccent)}
+      >
+        <span className="appearance-switch-text">
+          <span className="appearance-switch-label">Kolor okresu liturgicznego</span>
+          <span className="appearance-switch-desc">
+            Kolor przycisków i wyróżnień zmienia się z okresem liturgicznym. Dziś: {colorNames[appearance.todayColor]}
+          </span>
+        </span>
+        <span className={`reminders-toggle${appearance.liturgicalAccent ? ' reminders-toggle--on' : ''}`} aria-hidden="true">
+          <span className="reminders-toggle-thumb" />
+        </span>
+      </button>
+
+      <button
+        type="button"
+        role="switch"
+        aria-checked={appearance.accessibilityMode}
+        className="appearance-switch"
+        onClick={() => setAccessibilityMode(!appearance.accessibilityMode)}
+      >
+        <span className="appearance-switch-text">
+          <span className="appearance-switch-label">Tryb dostępności</span>
+          <span className="appearance-switch-desc">Większy tekst, wyraźne ramki, prosta czcionka, bez animacji</span>
+        </span>
+        <span className={`reminders-toggle${appearance.accessibilityMode ? ' reminders-toggle--on' : ''}`} aria-hidden="true">
+          <span className="reminders-toggle-thumb" />
+        </span>
+      </button>
     </section>
   )
 }

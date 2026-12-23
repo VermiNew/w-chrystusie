@@ -1,6 +1,6 @@
+import { LuChurch, LuHeart } from 'react-icons/lu'
 import { Link } from 'react-router-dom'
 import Markdown from 'react-markdown'
-import { FaArrowLeft, FaChurch, FaHeart } from 'react-icons/fa6'
 import { parseMarkdown } from '../data/markdown'
 // Only this one song is needed here — importing the whole songbook would add ~290 KB to the page.
 import songRaw from '../data/songs/Najpiękniejszy Miesiąc Maj.md?raw'
@@ -15,7 +15,6 @@ export default function MayDevotionPage() {
 
   return (
     <div className="page">
-      <Link to="/" className="back-button"><FaArrowLeft /> Strona główna</Link>
       <h1>Nabożeństwo Majowe</h1>
       <p className="page-lead">
         Maj jest miesiącem szczególnie poświęconym <strong>Najświętszej Maryi Pannie</strong>.
@@ -50,7 +49,7 @@ export default function MayDevotionPage() {
 
       <aside className="devotion-callout">
         <p className="devotion-callout-title">
-          <FaChurch aria-hidden="true" /> Idź do Kościoła
+          <LuChurch aria-hidden="true" /> Idź do Kościoła
         </p>
         <p>
           Nie ograniczaj się tylko do aplikacji — <strong>fizycznie pójdź do Kościoła</strong>,
@@ -82,7 +81,7 @@ export default function MayDevotionPage() {
           />
         </a>
         <figcaption>
-          <FaHeart aria-hidden="true" /> Maryjo, Matko nasza — módl się za nami.
+          <LuHeart aria-hidden="true" /> Maryjo, Matko nasza — módl się za nami.
           <a href={MAY_IMAGE_FULL} target="_blank" rel="noopener" download className="devotion-image-full">
             Pobierz w pełnej jakości (PNG, 2,9 MB)
           </a>

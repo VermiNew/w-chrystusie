@@ -1,5 +1,5 @@
+import { StarFilledIcon } from '../components/AppIcons'
 import { Link } from 'react-router-dom'
-import { FaStar } from 'react-icons/fa6'
 import { pluralPl } from '../data/plural'
 import { scriptureCatalog } from '../data/scriptureCatalog'
 import { useContentLibrary } from '../hooks/useContentLibrary'
@@ -74,13 +74,13 @@ export default function ScripturePage() {
     <div className="page">
       <h1>Pismo Święte</h1>
       <p className="scripture-copyright">
-        Katolicki kanon 73 ksiąg. Teksty udostępniane są kolejno w historycznym przekładzie Jakuba Wujka; zielony pasek pokazuje przeczytaną część rozdziału i całej księgi.
+        73 księgi katolickiego kanonu w przekładzie ks. Jakuba Wujka. Pasek pod księgą pokazuje, ile już przeczytano.
       </p>
-      <p className="scripture-availability">Gotowe teksty: {readyBooks.length} z {scriptureCatalog.length} ksiąg</p>
+      <p className="scripture-availability">Dostępne: {readyBooks.length} z {scriptureCatalog.length} ksiąg</p>
       {favorites.length > 0 && (
         <details className="prayer-category saved-content-category" open>
           <summary className="prayer-category-title">
-            <FaStar aria-hidden="true" /> Ulubione fragmenty <span>({favorites.length})</span>
+            <StarFilledIcon aria-hidden="true" /> Ulubione fragmenty <span>({favorites.length})</span>
           </summary>
           <ul className="prayer-list">
             {favorites.map((favorite) => (

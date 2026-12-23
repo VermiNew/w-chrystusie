@@ -1,7 +1,7 @@
+import { LuArrowLeft, LuChevronDown, LuChevronUp, LuPin } from 'react-icons/lu'
 import { useState, useEffect } from 'react'
 import { useParams, Link, Navigate } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
-import { FaArrowLeft, FaThumbtack, FaChevronUp, FaChevronDown } from 'react-icons/fa6'
 import { announcements, type Announcement } from '../data/announcements'
 import { markAsRead, markAsUnread, useIsRead, useUnreadCount } from '../data/useReadAnnouncements'
 
@@ -25,7 +25,7 @@ function AnnouncementDetail({ id }: { id: string }) {
 
   return (
     <div className="page">
-      <Link to="/ogloszenia" className="back-button"><FaArrowLeft /> Ogłoszenia</Link>
+      <Link to="/ogloszenia" className="back-button"><LuArrowLeft /> Ogłoszenia</Link>
       <h1>{announcement.title}</h1>
       <p className="announcement-date">
         {formatDate(announcement.date)}
@@ -63,7 +63,7 @@ function AnnouncementCard({ announcement }: { announcement: Announcement }) {
         <div className="announcement-card-meta">
           {announcement.pinned && (
             <span className="announcement-pin">
-              <FaThumbtack size={12} /> Przypięte
+              <LuPin size={12} /> Przypięte
             </span>
           )}
           {!isRead && <span className="announcement-unread-dot"><span className="sr-only">Nieprzeczytane</span></span>}
@@ -72,7 +72,7 @@ function AnnouncementCard({ announcement }: { announcement: Announcement }) {
         </div>
         <h2 className="announcement-card-title">{announcement.title}</h2>
         <span className="announcement-card-toggle">
-          {expanded ? <FaChevronUp size={12} /> : <FaChevronDown size={12} />}
+          {expanded ? <LuChevronUp size={12} /> : <LuChevronDown size={12} />}
         </span>
       </button>
       {expanded && (

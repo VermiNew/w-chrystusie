@@ -1,5 +1,5 @@
+import { LuDownload, LuUpload } from 'react-icons/lu'
 import { useRef, useState, type ChangeEvent } from 'react'
-import { FaDownload, FaUpload } from 'react-icons/fa6'
 import { backupFileName, createBackup, parseBackup, restoreBackup, type BackupParseResult } from '../data/backup'
 import { pluralPl } from '../data/plural'
 
@@ -69,10 +69,10 @@ export default function DataBackup() {
       </p>
       <div className="about-actions">
         <button type="button" className="about-button about-button--primary" onClick={saveBackup}>
-          <FaDownload aria-hidden="true" /> Zapisz kopię
+          <LuDownload aria-hidden="true" /> Zapisz kopię
         </button>
         <button type="button" className="about-button" onClick={() => fileInputRef.current?.click()}>
-          <FaUpload aria-hidden="true" /> Wczytaj kopię
+          <LuUpload aria-hidden="true" /> Wczytaj kopię
         </button>
         <input
           ref={fileInputRef}

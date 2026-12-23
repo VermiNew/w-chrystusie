@@ -1,6 +1,6 @@
+import { LuArrowLeft, LuArrowRight, LuCalendarDays, LuExternalLink } from 'react-icons/lu'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { FaArrowLeft, FaArrowRight, FaArrowUpRightFromSquare, FaBookOpen, FaCalendarDay } from 'react-icons/fa6'
 import ContentFontSizeControl from '../components/ContentFontSizeControl'
 import { useScreenWakeLock } from '../hooks/useScreenWakeLock'
 import {
@@ -127,7 +127,7 @@ function PassageView({ passage, asSection = false }: { passage: Passage; asSecti
       </header>
 
       {state.status === 'loading' && <p className="brev-loading">Wczytywanie tekstu…</p>}
-      {state.status === 'error' && <p className="brev-note">Nie udało się wczytać tekstu. Sprawdź połączenie lub pobierz aplikację do pracy offline (O projekcie → Offline).</p>}
+      {state.status === 'error' && <p className="brev-note">Nie udało się wczytać tekstu. Sprawdź połączenie z internetem. Żeby brewiarz działał bez internetu, otwórz „O aplikacji” i zakładkę Offline.</p>}
       {state.status === 'missing' && (
         <p className="brev-note">
           Tej księgi nie ma jeszcze w aplikacji w przekładzie Wujka. Tekst pieśni ({passage.label}) znajdziesz
@@ -161,7 +161,7 @@ function ProperNote({ what }: { what: string }) {
   return (
     <p className="brev-note">
       {what} — teksty własne dnia znajdziesz w{' '}
-      <a href={BREVIARZ_URL} target="_blank" rel="noopener noreferrer">brewiarz.pl <FaArrowUpRightFromSquare aria-hidden="true" /></a>.
+      <a href={BREVIARZ_URL} target="_blank" rel="noopener noreferrer">brewiarz.pl <LuExternalLink aria-hidden="true" /></a>.
       Możesz też chwilę pomodlić się własnymi słowami.
     </p>
   )
@@ -384,10 +384,9 @@ export default function BreviaryPage() {
 
   return (
     <div className="page brev-page">
-      <Link to="/" className="back-button"><FaArrowLeft /> Strona główna</Link>
 
       <header className="brev-header">
-        <p className="brev-eyebrow"><FaBookOpen aria-hidden="true" /> Brewiarz · psałterz czterotygodniowy</p>
+        
         <h1>Liturgia Godzin</h1>
         <p className="page-lead">
           Codzienna modlitwa Kościoła: psalmy i pieśni biblijne na każdą porę dnia,
@@ -398,7 +397,7 @@ export default function BreviaryPage() {
       <section className="brev-day" aria-label="Wybrany dzień">
         <div className="brev-day-nav">
           <button type="button" className="brev-day-btn" onClick={() => shiftDay(-1)} aria-label="Poprzedni dzień">
-            <FaArrowLeft aria-hidden="true" />
+            <LuArrowLeft aria-hidden="true" />
           </button>
           <div className="brev-day-info">
             <strong>
@@ -413,12 +412,12 @@ export default function BreviaryPage() {
             </span>
           </div>
           <button type="button" className="brev-day-btn" onClick={() => shiftDay(1)} aria-label="Następny dzień">
-            <FaArrowRight aria-hidden="true" />
+            <LuArrowRight aria-hidden="true" />
           </button>
         </div>
         {!isToday && (
           <button type="button" className="brev-today" onClick={() => update({ date: now })}>
-            <FaCalendarDay aria-hidden="true" /> Wróć do dzisiaj
+            <LuCalendarDays aria-hidden="true" /> Wróć do dzisiaj
           </button>
         )}
       </section>

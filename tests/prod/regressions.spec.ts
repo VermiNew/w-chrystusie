@@ -15,24 +15,25 @@ test('rozdziały Biblii mają własny tytuł, a błędne adresy dają 404', asyn
 test('Esc zamykający okno nie przerywa różańca', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto('/rozaniec')
-  await page.locator('.rosary-set-button').first().click()
+  await page.locator('.rosary-today-start').click()
   for (let step = 0; step < 5; step++) await page.keyboard.press('ArrowRight')
-  const progress = page.locator('.rosary-progress span')
-  await expect(progress).toHaveText('6 / 79')
+  // Step 6 of 79
+  const progress = page.locator('.guided-prayer-progress')
+  await expect(progress).toHaveAttribute('aria-valuenow', '8')
 
-  await page.locator('.nav-reminders-btn').click()
+  await page.locator('.header-settings').click()
   await expect(page.locator('dialog[open]')).toHaveCount(1)
   await page.keyboard.press('Escape')
   await expect(page.locator('dialog[open]')).toHaveCount(0)
-  await expect(progress).toHaveText('6 / 79')
+  await expect(progress).toHaveAttribute('aria-valuenow', '8')
 
   await page.locator('.content-font-size-trigger').click()
   await page.keyboard.press('Escape')
-  await expect(progress).toHaveText('6 / 79')
+  await expect(progress).toHaveAttribute('aria-valuenow', '8')
 
   // A plain Escape still leaves the prayer, as before
   await page.keyboard.press('Escape')
-  await expect(page.locator('.rosary-set-button').first()).toBeVisible()
+  await expect(page.locator('.rosary-today-start')).toBeVisible()
 })
 
 test('fraza wyszukiwania wraca po powrocie z wyniku', async ({ page }) => {
@@ -71,8 +72,7 @@ test('kopia zapasowa przenosi ulubione na inne urządzenie', async ({ browser },
   const sourcePage = await source.newPage()
   await sourcePage.goto('/pismo-swiete/jana/3')
   await sourcePage.getByRole('button', { name: 'Do ulubionych' }).click()
-  await sourcePage.locator('.nav-toggle').click()
-  await sourcePage.locator('.nav-about-btn').click()
+  await sourcePage.locator('.header-about').click()
   await expect(sourcePage.locator('dialog.about-dialog')).toBeVisible()
   await sourcePage.getByRole('tab', { name: 'Dane' }).click()
   const [download] = await Promise.all([
@@ -87,8 +87,7 @@ test('kopia zapasowa przenosi ulubione na inne urządzenie', async ({ browser },
   const target = await browser.newContext({ serviceWorkers: 'block' })
   const targetPage = await target.newPage()
   await targetPage.goto('/')
-  await targetPage.locator('.nav-toggle').click()
-  await targetPage.locator('.nav-about-btn').click()
+  await targetPage.locator('.header-about').click()
   await expect(targetPage.locator('dialog.about-dialog')).toBeVisible()
   await targetPage.getByRole('tab', { name: 'Dane' }).click()
   // Dismissing the file picker fires a bubbling "cancel"; it must not close the dialog
@@ -110,13 +109,13 @@ test('kopia zapasowa przenosi ulubione na inne urządzenie', async ({ browser },
 test('strona główna pokazuje dzień liturgiczny', async ({ page }) => {
   await page.clock.setFixedTime(new Date('2026-04-03T09:00:00'))
   await page.goto('/')
-  const card = page.locator('.liturgy-today')
-  await expect(card).toContainText('Wielki Piątek Męki Pańskiej')
-  await expect(card).toContainText('kolor szat: czerwony')
-  await expect(card).toContainText('Najbliżej: Niedziela Zmartwychwstania Pańskiego')
+  const card = page.locator('.home')
+  await expect(page.locator('.home-day')).toContainText('Wielki Piątek Męki Pańskiej')
+  await expect(page.locator('.home-day-meta')).toContainText('kolor szat czerwony')
+  await expect(card).toContainText('Niedziela Zmartwychwstania Pańskiego')
 
   // A solemnity transferred off a privileged day (25 March 2024 was in Holy Week)
   await page.clock.setFixedTime(new Date('2024-04-08T09:00:00'))
   await page.reload()
-  await expect(card).toContainText('Uroczystość Zwiastowania Pańskiego')
+  await expect(page.locator('.home-day')).toContainText('Uroczystość Zwiastowania Pańskiego')
 })

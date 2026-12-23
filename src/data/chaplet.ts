@@ -1,9 +1,14 @@
+import type { BeadKind } from './rosary'
+
 export interface ChapletStep {
   label: string
   prayer: string
   counter?: string
   context?: string
   source?: string
+  // Decade shown as a bead strip ("decade-N"), and the bead this prayer is said on (rosary beads)
+  beadGroup?: string
+  bead?: BeadKind
 }
 
 const HUMANITY_CONSECRATION_SOURCE = 'http://parafia-linia.pl/292-akt-poswiecenia-rodzaju-ludzkiego-najswietszemu-sercu-pana-jezusa-artykul.html'
@@ -90,6 +95,9 @@ export function buildChapletSteps(): ChapletStep[] {
       label: 'Ojcze Przedwieczny',
       prayer: prayers.eternalFather,
       counter: `dziesiątek ${decade}/5`,
+      context: `Dziesiątek ${decade} z 5`,
+      beadGroup: `decade-${decade}`,
+      bead: 'large',
     })
     // Small beads x10
     for (let i = 1; i <= 10; i++) {
@@ -98,6 +106,8 @@ export function buildChapletSteps(): ChapletStep[] {
         prayer: prayers.forTheSakeOf,
         counter: `${i}/10`,
         context: `Dziesiątek ${decade} z 5`,
+        beadGroup: `decade-${decade}`,
+        bead: 'small',
       })
     }
   }
