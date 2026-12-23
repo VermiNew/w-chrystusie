@@ -23,7 +23,7 @@ Serdeczne pozdrowienia dla Duszpasterstwa Akademickiego **Rotunda** prowadzonego
 - **Nabożeństwo majowe** i **Źródła i materiały**
 - **Szukaj** — wyszukiwarka modlitw, pieśni, Pisma Świętego i ogłoszeń (skrót klawiszowy `/`, fraza zapisywana w adresie `?q=`)
 
-Dodatkowo: ulubione i ostatnio otwierane, przywracanie pozycji czytania, tryb skupienia, czytanie na głos (Web Speech API), przypomnienia o modlitwie, jasny i ciemny motyw oraz działanie offline (service worker).
+Dodatkowo: ulubione i ostatnio otwierane, przywracanie pozycji czytania, tryb skupienia, czytanie na głos (Web Speech API), przypomnienia o modlitwie, cztery motywy (jasny, ciemny, czytanie jasne, czytanie ciemne), kolor akcentu zgodny z kolorem szat liturgicznych dnia, tryb dostępności (większy tekst, wyraźne ramki, bez animacji) oraz działanie offline (service worker).
 
 ## Uruchomienie
 
@@ -65,12 +65,12 @@ Adres strony ustawia jedna zmienna `VITE_SITE_URL` w `.env.production`. Przenies
 
 Aplikacja ma działać w pełni bez internetu po jednym wejściu online. Service worker (`public/sw.js`) przy instalacji zapisuje wszystkie pliki z `asset-manifest.json`: kod, każdą księgę Biblii, modlitwy, pieśni i obrazki stron. Każda księga jest osobnym plikiem, więc otwarcie rozdziału online pobiera tylko tę księgę, a reszta dociąga się w tle. Po wdrożeniu niezmienione pliki są kopiowane z poprzedniej wersji cache zamiast pobierane od nowa. Ustawienia, ulubione i postęp czytania są zapisywane w pamięci przeglądarki.
 
-Stan kopii offline widać w oknie **O projekcie → Offline**: liczba zapisanych plików, zajęte miejsce i wersja. Przycisk **Odśwież** sprawdza, czy jest nowa wersja aplikacji, i pobiera wszystkie pliki od nowa (z pominięciem pamięci podręcznej HTTP); przy okazji prosi przeglądarkę o trwałe przechowywanie, żeby kopia nie została usunięta przy braku miejsca.
+Stan kopii offline widać w oknie **O aplikacji → Offline** (na komputerze ikona „i” w nagłówku, na telefonie **Więcej → O aplikacji**): liczba zapisanych plików, zajęte miejsce i wersja. Przycisk **Odśwież** sprawdza, czy jest nowa wersja aplikacji, i pobiera wszystkie pliki od nowa (z pominięciem pamięci podręcznej HTTP); przy okazji prosi przeglądarkę o trwałe przechowywanie, żeby kopia nie została usunięta przy braku miejsca.
 
 ## Struktura
 
 - `src/pages/` — strony (ładowane leniwie, osobno dla każdej trasy)
-- `src/components/` — nagłówek, modale, przypomnienia, metadane SEO
+- `src/components/` — nagłówek z dolnym paskiem zakładek (`Header`, `MoreSheet`), wspólny ekran modlitwy krok po kroku (`GuidedPrayerView`), modale, przypomnienia, metadane SEO
 - `src/hooks/` — pozycja czytania, postęp w Piśmie, TTS, wake lock, gesty swipe, focus trap
 - `src/data/` — treści i dane pomocnicze (`scriptureBookLoaders.ts` — ładowanie ksiąg na żądanie)
 - `src/App.css` — punkt wejścia styli; importuje pliki z `src/styles/` w ustalonej kolejności (kolejność ma znaczenie dla kaskady)
