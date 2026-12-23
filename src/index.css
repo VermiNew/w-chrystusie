@@ -353,6 +353,11 @@ textarea {
 
 /* Page content pre-rendered into #root by scripts/generate-seo-pages.mjs for search engines and
    link previews. It is visible only until the app starts and replaces it. */
+/* With JavaScript (class set in index.html) it stays hidden: the app replaces it within moments. */
+.js .prerender {
+  visibility: hidden;
+}
+
 .prerender {
   max-width: 46rem;
   margin: 0 auto;

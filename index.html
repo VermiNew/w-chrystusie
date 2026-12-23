@@ -10,6 +10,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Polska katolicka aplikacja webowa — modlitwy, pieśni kościelne i interaktywny różaniec w jednym miejscu." />
     <meta name="theme-color" content="#f6f5f2" />
+    <!-- With JavaScript the app replaces the page pre-rendered for search engines; that page is
+         hidden meanwhile so it does not flash. If the app has not started after 4 s, it shows again. -->
+    <script>
+      document.documentElement.classList.add('js')
+      setTimeout(function () {
+        if (!document.documentElement.dataset.app) document.documentElement.classList.remove('js')
+      }, 4000)
+    </script>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black" />
