@@ -1,4 +1,4 @@
-import { LuBell, LuGlobe, LuInfo, LuPlus, LuRotateCcw, LuTrash2, LuX } from 'react-icons/lu'
+import { LuGlobe, LuInfo, LuPlus, LuRotateCcw, LuTrash2, LuX } from 'react-icons/lu'
 import { useEffect, useId, useRef, useState, useCallback } from 'react'
 import { REMINDERS } from '../data/reminders'
 import {
@@ -209,7 +209,7 @@ export default function RemindersModal({ open, onClose }: Props) {
     >
       <div className="reminders-dialog-inner">
         <header className="reminders-dialog-header">
-          <h2 id={titleId} className="reminders-dialog-title"><LuBell /> Ustawienia i przypomnienia</h2>
+          <h2 id={titleId} className="reminders-dialog-title">Ustawienia</h2>
           <button ref={closeButtonRef} className="reminders-dialog-close" onClick={handleClose} aria-label="Zamknij">
             <LuX />
           </button>

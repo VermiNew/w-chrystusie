@@ -266,7 +266,7 @@ export default function ContentCollectionPage({
       return (
         <div className="page content-detail-page content-detail-loading" aria-busy={!entryFailed}>
           <Link to={basePath} className="back-button" onClick={prepareListReturn}>
-            <LuArrowLeft /> Powrót do listy
+            <LuArrowLeft aria-hidden="true" /> {labels.title}
           </Link>
           <h1>{selected.title}</h1>
           <p className="content-detail-status" role="status">
@@ -278,14 +278,11 @@ export default function ContentCollectionPage({
 
     return (
       <div className="page content-detail-page">
+        {/* One way back: the list this entry came from, with its category for context. */}
         <Link to={basePath} className="back-button" onClick={prepareListReturn}>
-          <LuArrowLeft /> Powrót do listy
+          <LuArrowLeft aria-hidden="true" /> {labels.title}
+          <span className="back-button-context">· {detailCategory}</span>
         </Link>
-        <nav className="content-breadcrumb" aria-label="Okruszki">
-          <Link to={basePath} onClick={prepareListReturn}>{labels.title}</Link>
-          <span aria-hidden="true">/</span>
-          <Link to={basePath} onClick={prepareListReturn}>{detailCategory}</Link>
-        </nav>
         <ReadingModeToggle
           contentKey={`${kind}:${selected.id}`}
           contentTitle={selected.title}

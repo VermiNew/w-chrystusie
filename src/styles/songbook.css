@@ -646,11 +646,13 @@
   :root:not([data-reading-mode='true']) .content-reading-controls {
     position: relative;
     display: grid;
-    /* Six tools (with Skupienie): two even rows of three, so labels keep whole words. */
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    /* Six tools in one row of tiles with short one-word labels, so the title stays near the top. */
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     align-items: stretch;
     width: 100%;
-    gap: 0.4rem;
+    gap: 0.15rem;
+    margin-inline: -0.25rem;
+    width: calc(100% + 0.5rem);
   }
 
   :root:not([data-reading-mode='true']) .content-reading-toggle {
@@ -660,10 +662,11 @@
     border-color: transparent;
     width: 100%;
     min-width: 0;
-    min-height: 3.75rem;
+    min-height: 3.5rem;
     height: 100%;
-    padding: 0.45rem 0.2rem;
-    font-size: 0.72rem;
+    padding: 0.4rem 0.1rem;
+    font-size: 0.7rem;
+    font-weight: 600;
     line-height: 1.15;
     text-align: center;
   }

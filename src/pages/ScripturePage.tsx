@@ -73,10 +73,10 @@ export default function ScripturePage() {
   return (
     <div className="page">
       <h1>Pismo Święte</h1>
-      <p className="scripture-copyright">
-        73 księgi katolickiego kanonu w przekładzie ks. Jakuba Wujka. Pasek pod księgą pokazuje, ile już przeczytano.
+      <p className="page-lead">
+        73 księgi katolickiego kanonu w przekładzie ks. Jakuba Wujka. Pasek pod księgą pokazuje, ile już
+        przeczytano. Dostępne w aplikacji: {readyBooks.length} z {scriptureCatalog.length}.
       </p>
-      <p className="scripture-availability">Dostępne: {readyBooks.length} z {scriptureCatalog.length} ksiąg</p>
       {favorites.length > 0 && (
         <details className="prayer-category saved-content-category" open>
           <summary className="prayer-category-title">

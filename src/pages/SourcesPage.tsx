@@ -21,7 +21,7 @@ export default function SourcesPage() {
     <div className="page sources-page">
       <header className="sources-header">
         <h1>Źródła i materiały</h1>
-        <p>
+        <p className="page-lead">
           Miejsca, z których korzystam przy opracowywaniu treści, oraz publikacje,
           które polecam do osobistej modlitwy i lektury.
         </p>

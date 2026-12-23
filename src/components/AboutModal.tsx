@@ -1,4 +1,5 @@
-import { LuCloudDownload, LuCross, LuDatabase, LuGithub, LuGlobe, LuHeart, LuInfo, LuLink, LuMegaphone, LuMusic, LuX } from 'react-icons/lu'
+import { LuCloudDownload, LuDatabase, LuGithub, LuGlobe, LuHeart, LuInfo, LuLink, LuMegaphone, LuMusic, LuX } from 'react-icons/lu'
+import { CrossMark } from './AppIcons'
 import { useEffect, useId, useRef, useState, useCallback } from 'react'
 import { Link } from 'react-router-dom'
 import { contentCounts } from '../data/contentCounts'
@@ -116,9 +117,9 @@ export default function AboutModal({ open, onClose }: Props) {
         </button>
 
         <div className="about-hero">
-          <LuCross className="about-hero-cross" aria-hidden="true" />
+          <CrossMark className="about-hero-cross" aria-hidden="true" />
           <h2 id={titleId} className="about-hero-title">W Chrystusie</h2>
-          <p className="about-hero-tagline">Modlitwa, Słowo i pieśń — zawsze pod ręką</p>
+          <p className="about-hero-tagline">Modlitewnik, śpiewnik i Pismo Święte</p>
         </div>
 
         <div className="about-tabs" role="tablist" aria-label="Sekcje" onKeyDown={handleTabKey}>
@@ -167,7 +168,7 @@ export default function AboutModal({ open, onClose }: Props) {
 
               <div className="about-stats">
                 <div className="about-stat">
-                  <LuCross className="about-stat-icon" aria-hidden="true" />
+                  <CrossMark className="about-stat-icon" aria-hidden="true" />
                   <span className="about-stat-value">{contentCounts.prayers}</span>
                   <span className="about-stat-label">modlitw</span>
                 </div>
