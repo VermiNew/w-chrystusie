@@ -1,36 +1,11 @@
 import { Link } from 'react-router-dom'
-import {
-  LuArrowRight,
-  LuBookOpen,
-  LuBookOpenText,
-  LuCalendarDays,
-  LuChevronRight,
-  LuCross,
-  LuHandHeart,
-  LuMegaphone,
-  LuMusic,
-  LuSearch,
-  LuSparkles,
-  LuStar,
-} from 'react-icons/lu'
-import { RosaryIcon } from '../components/AppIcons'
+import { LuArrowRight, LuChevronRight, LuSparkles, LuStar } from 'react-icons/lu'
 import { getIndexPrayerOfDay, prayerIndex, songIndex } from '../data/contentIndex'
 import { getHourForTime, hourNames, type HourId } from '../data/breviaryHours'
 import { colorNames, getLiturgicalDay, getNextCelebration } from '../data/liturgicalCalendar'
 import { mysterySets } from '../data/rosary'
 import { scriptureCatalog } from '../data/scriptureCatalog'
 import { useContentLibrary, type RecentContent } from '../hooks/useContentLibrary'
-
-const sections = [
-  { to: '/modlitwy', icon: LuCross, title: 'Modlitwy' },
-  { to: '/pismo-swiete', icon: LuBookOpenText, title: 'Pismo Święte' },
-  { to: '/liturgia-godzin', icon: LuBookOpen, title: 'Brewiarz' },
-  { to: '/spiewnik', icon: LuMusic, title: 'Śpiewnik' },
-  { to: '/rozaniec', icon: RosaryIcon, title: 'Różaniec' },
-  { to: '/koronka', icon: LuHandHeart, title: 'Koronka' },
-  { to: '/kalendarz', icon: LuCalendarDays, title: 'Kalendarz' },
-  { to: '/ogloszenia', icon: LuMegaphone, title: 'Ogłoszenia' },
-]
 
 interface ContentTarget {
   path: string
@@ -242,26 +217,6 @@ export default function HomePage() {
           )}
         </aside>
       </div>
-
-      <nav className="home-section" aria-labelledby="home-sections-title">
-        <h2 id="home-sections-title" className="home-section-title">Wszystko w aplikacji</h2>
-        <ul className="home-tiles">
-          {sections.map(({ to, icon: Icon, title }) => (
-            <li key={to}>
-              <Link to={to} className="home-tile">
-                <span className="home-tile-icon"><Icon aria-hidden="true" /></span>
-                <span>{title}</span>
-              </Link>
-            </li>
-          ))}
-          <li>
-            <Link to="/szukaj" className="home-tile">
-              <span className="home-tile-icon"><LuSearch aria-hidden="true" /></span>
-              <span>Szukaj</span>
-            </Link>
-          </li>
-        </ul>
-      </nav>
 
       <blockquote className="home-verse">
         <p>„Proście, a będzie wam dane; szukajcie, a znajdziecie; kołaczcie, a otworzą wam.”</p>
