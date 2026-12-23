@@ -1,6 +1,8 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
+// Applies the liturgical accent and accessibility mode before the first render.
+import './data/useAppearance'
 import App from './App.tsx'
 
 // After a deploy, an open tab may request a route chunk that no longer exists.
