@@ -1,11 +1,5 @@
-import {
-  FaArrowLeft,
-  FaArrowRight,
-  FaArrowUpRightFromSquare,
-  FaBookOpen,
-  FaGlobe,
-  FaStar,
-} from 'react-icons/fa6'
+import { LuArrowLeft, LuArrowRight, LuBookOpen, LuExternalLink, LuGlobe } from 'react-icons/lu'
+import { StarFilledIcon } from '../components/AppIcons'
 import { Link, useParams } from 'react-router-dom'
 import { psalms, type Psalm } from '../data/psalms'
 import NotFoundPage from './NotFoundPage'
@@ -16,7 +10,7 @@ import { getChapterProgress, useScriptureProgress } from '../hooks/useScriptureP
 function PsalmSource({ psalm }: { psalm: Psalm }) {
   return (
     <aside className="psalm-source-card" aria-labelledby="psalm-source-title">
-      <FaGlobe aria-hidden="true" />
+      <LuGlobe aria-hidden="true" />
       <div>
         <h2 id="psalm-source-title">Tekst i źródło</h2>
         <p>
@@ -26,7 +20,7 @@ function PsalmSource({ psalm }: { psalm: Psalm }) {
         </p>
         <a href={psalm.sourceUrl} target="_blank" rel="noopener noreferrer">
           <span>URL źródła: {psalm.sourceUrl}</span>
-          <FaArrowUpRightFromSquare aria-hidden="true" />
+          <LuExternalLink aria-hidden="true" />
         </a>
       </div>
     </aside>
@@ -43,7 +37,7 @@ function PsalmReader({ psalm }: { psalm: Psalm }) {
   return (
     <article className="page psalm-reader content-detail-page">
       <Link className="back-button" to="/pismo-swiete/psalmy">
-        <FaArrowLeft aria-hidden="true" /> Wszystkie Psalmy
+        <LuArrowLeft aria-hidden="true" /> Wszystkie Psalmy
       </Link>
 
       <ReadingModeToggle
@@ -73,7 +67,7 @@ function PsalmReader({ psalm }: { psalm: Psalm }) {
       <nav className="psalm-reader-navigation" aria-label="Nawigacja między Psalmami">
         {previous ? (
           <Link to={`/pismo-swiete/psalmy/${previous.number}`}>
-            <FaArrowLeft aria-hidden="true" />
+            <LuArrowLeft aria-hidden="true" />
             <span>
               <small>Poprzedni</small>
               {previous.title}
@@ -88,7 +82,7 @@ function PsalmReader({ psalm }: { psalm: Psalm }) {
               <small>Następny</small>
               {next.title}
             </span>
-            <FaArrowRight aria-hidden="true" />
+            <LuArrowRight aria-hidden="true" />
           </Link>
         )}
       </nav>
@@ -116,7 +110,7 @@ function PsalmIndexGrid({ entries }: { entries: readonly Psalm[] }) {
                   style={{ width: `${progress}%` }}
                 />
               )}
-              <FaArrowRight aria-hidden="true" />
+              <LuArrowRight aria-hidden="true" />
             </Link>
           </li>
         )
@@ -134,7 +128,7 @@ function PsalmsIndex() {
   return (
     <div className="page psalms-page">
       <Link className="back-button" to="/pismo-swiete">
-        <FaArrowLeft aria-hidden="true" /> Pismo Święte
+        <LuArrowLeft aria-hidden="true" /> Pismo Święte
       </Link>
 
       <header className="psalms-header">
@@ -147,7 +141,7 @@ function PsalmsIndex() {
       </header>
 
       <aside className="psalms-rights-notice" aria-labelledby="psalms-rights-title">
-        <FaBookOpen aria-hidden="true" />
+        <LuBookOpen aria-hidden="true" />
         <div>
           <h2 id="psalms-rights-title">O przekładzie i numeracji</h2>
           <p>
@@ -161,7 +155,7 @@ function PsalmsIndex() {
       {favoritePsalms.length > 0 && (
         <details className="prayer-category saved-content-category psalm-favorites" open>
           <summary className="prayer-category-title">
-            <FaStar aria-hidden="true" /> Ulubione <span>({favoritePsalms.length})</span>
+            <StarFilledIcon aria-hidden="true" /> Ulubione <span>({favoritePsalms.length})</span>
           </summary>
           <PsalmIndexGrid entries={favoritePsalms} />
         </details>

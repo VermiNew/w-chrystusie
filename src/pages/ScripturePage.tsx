@@ -1,5 +1,5 @@
+import { StarFilledIcon } from '../components/AppIcons'
 import { Link } from 'react-router-dom'
-import { FaStar } from 'react-icons/fa6'
 import { pluralPl } from '../data/plural'
 import { scriptureCatalog } from '../data/scriptureCatalog'
 import { useContentLibrary } from '../hooks/useContentLibrary'
@@ -80,7 +80,7 @@ export default function ScripturePage() {
       {favorites.length > 0 && (
         <details className="prayer-category saved-content-category" open>
           <summary className="prayer-category-title">
-            <FaStar aria-hidden="true" /> Ulubione fragmenty <span>({favorites.length})</span>
+            <StarFilledIcon aria-hidden="true" /> Ulubione fragmenty <span>({favorites.length})</span>
           </summary>
           <ul className="prayer-list">
             {favorites.map((favorite) => (

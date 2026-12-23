@@ -1,5 +1,6 @@
+import { LuMaximize2, LuMinimize2, LuPause, LuPlay, LuRotateCcw, LuShare2, LuSquare, LuStar, LuTarget, LuVolume2 } from 'react-icons/lu'
+import { StarFilledIcon } from './AppIcons'
 import { useEffect, useRef, useState } from 'react'
-import { FaArrowRotateLeft, FaBullseye, FaCompress, FaExpand, FaPause, FaPlay, FaRegStar, FaShareNodes, FaStar, FaStop, FaVolumeHigh } from 'react-icons/fa6'
 import { useScreenWakeLock } from '../hooks/useScreenWakeLock'
 import { useReadingPosition } from '../hooks/useReadingPosition'
 import { useSpeechSynthesis } from '../hooks/useSpeechSynthesis'
@@ -241,7 +242,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         title={isActive ? 'Wróć do zwykłego widoku' : 'Włącz tryb dużej czcionki'}
         onClick={toggleReadingMode}
       >
-        {isActive ? <FaCompress aria-hidden="true" /> : <FaExpand aria-hidden="true" />}
+        {isActive ? <LuMinimize2 aria-hidden="true" /> : <LuMaximize2 aria-hidden="true" />}
         <span>{isActive ? 'Zakończ tryb' : 'Duża czcionka'}</span>
       </button>
 
@@ -251,7 +252,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         title="Jeden fragment naraz, w środku ekranu"
         onClick={openFocusMode}
       >
-        <FaBullseye aria-hidden="true" />
+        <LuTarget aria-hidden="true" />
         <span>Skupienie</span>
       </button>
 
@@ -261,7 +262,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         title="Udostępnij bezpośredni link"
         onClick={() => void shareContent()}
       >
-        <FaShareNodes aria-hidden="true" />
+        <LuShare2 aria-hidden="true" />
         <span>{shareStatus || 'Udostępnij'}</span>
       </button>
 
@@ -273,9 +274,9 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         title={speech.supported ? 'Czytaj treść na głos' : 'Czytanie na głos nie jest obsługiwane'}
         onClick={toggleSpeech}
       >
-        {speech.status === 'speaking' && <FaPause aria-hidden="true" />}
-        {speech.status === 'paused' && <FaPlay aria-hidden="true" />}
-        {speech.status === 'idle' && <FaVolumeHigh aria-hidden="true" />}
+        {speech.status === 'speaking' && <LuPause aria-hidden="true" />}
+        {speech.status === 'paused' && <LuPlay aria-hidden="true" />}
+        {speech.status === 'idle' && <LuVolume2 aria-hidden="true" />}
         <span>{speech.status === 'speaking' ? 'Pauza' : speech.status === 'paused' ? 'Wznów' : 'Czytaj'}</span>
       </button>
 
@@ -287,7 +288,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
           aria-label="Zatrzymaj czytanie"
           onClick={speech.stop}
         >
-          <FaStop aria-hidden="true" />
+          <LuSquare aria-hidden="true" />
         </button>
       )}
 
@@ -300,7 +301,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         title={isFavorite ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}
         onClick={onToggleFavorite}
       >
-        {isFavorite ? <FaStar aria-hidden="true" /> : <FaRegStar aria-hidden="true" />}
+        {isFavorite ? <StarFilledIcon aria-hidden="true" /> : <LuStar aria-hidden="true" />}
         <span>{isFavorite ? 'W ulubionych' : 'Do ulubionych'}</span>
       </button>
 
@@ -312,7 +313,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
           title="Spacja pauzuje przewijanie, strzałki góra/dół zmieniają tempo"
           onClick={() => setAutoScrollActive((active) => !active)}
         >
-          {autoScrollActive ? <FaPause aria-hidden="true" /> : <FaPlay aria-hidden="true" />}
+          {autoScrollActive ? <LuPause aria-hidden="true" /> : <LuPlay aria-hidden="true" />}
           <span>{autoScrollActive ? 'Pauza' : 'Przewijaj'}</span>
           <small>{speedIndex + 1}x</small>
         </button>
@@ -326,7 +327,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         <span className="content-reading-resume" role="status">
           Wrócono do miejsca czytania
           <button type="button" onClick={restart}>
-            <FaArrowRotateLeft aria-hidden="true" /> Od początku
+            <LuRotateCcw aria-hidden="true" /> Od początku
           </button>
         </span>
       )}

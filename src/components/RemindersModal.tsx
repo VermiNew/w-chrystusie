@@ -1,5 +1,5 @@
+import { LuBell, LuGlobe, LuInfo, LuPlus, LuRotateCcw, LuTrash2, LuX } from 'react-icons/lu'
 import { useEffect, useId, useRef, useState, useCallback } from 'react'
-import { FaBell, FaXmark, FaCircleInfo, FaPlus, FaTrash, FaArrowRotateLeft, FaGlobe } from 'react-icons/fa6'
 import { REMINDERS } from '../data/reminders'
 import {
   useEnabledReminders,
@@ -209,9 +209,9 @@ export default function RemindersModal({ open, onClose }: Props) {
     >
       <div className="reminders-dialog-inner">
         <header className="reminders-dialog-header">
-          <h2 id={titleId} className="reminders-dialog-title"><FaBell /> Ustawienia i przypomnienia</h2>
+          <h2 id={titleId} className="reminders-dialog-title"><LuBell /> Ustawienia i przypomnienia</h2>
           <button ref={closeButtonRef} className="reminders-dialog-close" onClick={handleClose} aria-label="Zamknij">
-            <FaXmark />
+            <LuX />
           </button>
         </header>
 
@@ -233,14 +233,14 @@ export default function RemindersModal({ open, onClose }: Props) {
             className="reminders-bulk-btn reminders-bulk-btn--reset"
             onClick={resetAll}
           >
-            <FaArrowRotateLeft /> Resetuj
+            <LuRotateCcw /> Resetuj
           </button>
         </div>
 
         {notifSupported && (
           <label className="reminders-notif-row" htmlFor="browser-notif-toggle">
             <div className="reminders-notif-info">
-              <FaGlobe />
+              <LuGlobe />
               <span>Powiadomienia przeglądarki</span>
             </div>
             <span className={`reminders-toggle${browserNotif ? ' reminders-toggle--on' : ''}`}>
@@ -326,7 +326,7 @@ export default function RemindersModal({ open, onClose }: Props) {
                           onClick={() => handleRemoveTime(reminder.id, i)}
                           aria-label={`Usuń godzinę ${time}`}
                         >
-                          <FaTrash />
+                          <LuTrash2 />
                         </button>
                       )}
                     </div>
@@ -335,7 +335,7 @@ export default function RemindersModal({ open, onClose }: Props) {
                     className="reminders-time-add"
                     onClick={() => handleAddTime(reminder.id)}
                   >
-                    <FaPlus /> Dodaj godzinę
+                    <LuPlus /> Dodaj godzinę
                   </button>
                 </div>
               </li>
@@ -344,7 +344,7 @@ export default function RemindersModal({ open, onClose }: Props) {
         </ul>
 
         <p className="reminders-dialog-note">
-          <FaCircleInfo /> Przypomnienia lokalne działają gdy aplikacja jest otwarta. Powiadomienia przeglądarki używają service workera w PWA, a gdy aplikacja jest całkowicie zamknięta, wymagają Web Push z serwerem.
+          <LuInfo /> Przypomnienia lokalne działają gdy aplikacja jest otwarta. Powiadomienia przeglądarki używają service workera w PWA, a gdy aplikacja jest całkowicie zamknięta, wymagają Web Push z serwerem.
         </p>
       </div>
     </dialog>

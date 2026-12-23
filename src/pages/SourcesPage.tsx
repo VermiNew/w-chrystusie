@@ -1,9 +1,5 @@
+import { LuArrowLeft, LuExternalLink, LuShoppingCart } from 'react-icons/lu'
 import { Link } from 'react-router-dom'
-import {
-  FaArrowLeft,
-  FaArrowUpRightFromSquare,
-  FaCartShopping,
-} from 'react-icons/fa6'
 import {
   contentSources,
   recommendedMaterials,
@@ -25,7 +21,7 @@ export default function SourcesPage() {
   return (
     <div className="page sources-page">
       <Link className="back-button" to="/">
-        <FaArrowLeft aria-hidden="true" /> Strona główna
+        <LuArrowLeft aria-hidden="true" /> Strona główna
       </Link>
 
       <header className="sources-header">
@@ -60,7 +56,7 @@ export default function SourcesPage() {
                   {formatVerificationDate(source.verifiedAt)}
                 </span>
               </span>
-              <FaArrowUpRightFromSquare aria-hidden="true" />
+              <LuExternalLink aria-hidden="true" />
             </a>
           ))}
         </div>
@@ -112,9 +108,9 @@ export default function SourcesPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <FaCartShopping aria-hidden="true" />
+                    <LuShoppingCart aria-hidden="true" />
                     Kup w: {material.retailer}
-                    <FaArrowUpRightFromSquare aria-hidden="true" />
+                    <LuExternalLink aria-hidden="true" />
                   </a>
                 )}
                 {material.availability && material.alternativeUrl && (
@@ -125,7 +121,7 @@ export default function SourcesPage() {
                     rel="noopener noreferrer"
                   >
                     Szukaj w: {material.alternativeRetailer ?? 'innym sklepie'}
-                    <FaArrowUpRightFromSquare aria-hidden="true" />
+                    <LuExternalLink aria-hidden="true" />
                   </a>
                 )}
                 {material.availability && !material.alternativeUrl && (

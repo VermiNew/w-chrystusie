@@ -1,4 +1,4 @@
-import { FaArrowLeft, FaArrowRotateRight, FaHandsPraying } from 'react-icons/fa6'
+import { LuArrowLeft, LuHandHeart, LuRotateCw } from 'react-icons/lu'
 
 interface PrayerCompletionProps {
   message: string
@@ -17,7 +17,7 @@ export default function PrayerCompletion({
     <div className="page prayer-completion-page">
       <section className="prayer-completion" aria-labelledby="prayer-completion-title">
         <span className="prayer-completion-icon" aria-hidden="true">
-          <FaHandsPraying />
+          <LuHandHeart />
         </span>
         <p className="prayer-completion-eyebrow">Modlitwa zakończona</p>
         <h1 id="prayer-completion-title">Amen</h1>
@@ -28,11 +28,11 @@ export default function PrayerCompletion({
         </p>
         <div className="prayer-completion-actions">
           <button className="prayer-completion-button prayer-completion-button--primary" onClick={onRepeat}>
-            <FaArrowRotateRight aria-hidden="true" />
+            <LuRotateCw aria-hidden="true" />
             <span>Odmów ponownie</span>
           </button>
           <button className="prayer-completion-button" onClick={onExit}>
-            <FaArrowLeft aria-hidden="true" />
+            <LuArrowLeft aria-hidden="true" />
             <span>{exitLabel}</span>
           </button>
         </div>

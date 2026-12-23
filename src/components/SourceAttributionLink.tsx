@@ -1,4 +1,4 @@
-import { FaArrowUpRightFromSquare } from 'react-icons/fa6'
+import { LuExternalLink } from 'react-icons/lu'
 import {
   findContentSourceByUrl,
   getSourceDisplayName,
@@ -33,7 +33,7 @@ export default function SourceAttributionLink({ url }: SourceAttributionLinkProp
         <small>Źródło</small>
         <strong>{displayName}</strong>
       </span>
-      <FaArrowUpRightFromSquare aria-hidden="true" />
+      <LuExternalLink aria-hidden="true" />
     </a>
   )
 }

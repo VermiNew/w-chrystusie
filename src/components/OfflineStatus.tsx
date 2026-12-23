@@ -1,5 +1,5 @@
+import { LuCircleCheck, LuRefreshCw, LuTriangleAlert, LuWifi } from 'react-icons/lu'
 import { useCallback, useEffect, useState } from 'react'
-import { FaArrowsRotate, FaCircleCheck, FaTriangleExclamation, FaWifi } from 'react-icons/fa6'
 import {
   formatBytes,
   getOfflineStatus,
@@ -101,18 +101,18 @@ export default function OfflineStatus() {
           {phase === 'checking' && <span className="offline-card-title">Sprawdzam…</span>}
           {phase === 'refreshing' && (
             <span className="offline-card-title">
-              <FaArrowsRotate className="offline-spin" aria-hidden="true" /> Pobieranie… {progressPercent}%
+              <LuRefreshCw className="offline-spin" aria-hidden="true" /> Pobieranie… {progressPercent}%
             </span>
           )}
           {phase === 'ready' && status && (
             <span className="offline-card-title">
               {complete
-                ? <><FaCircleCheck aria-hidden="true" /> Gotowe do pracy offline</>
-                : <><FaTriangleExclamation aria-hidden="true" /> Pobrano {percent}%</>}
+                ? <><LuCircleCheck aria-hidden="true" /> Gotowe do pracy offline</>
+                : <><LuTriangleAlert aria-hidden="true" /> Pobrano {percent}%</>}
             </span>
           )}
           <span className={`offline-net${online ? '' : ' offline-net--off'}`}>
-            <FaWifi aria-hidden="true" /> {online ? 'Online' : 'Offline'}
+            <LuWifi aria-hidden="true" /> {online ? 'Online' : 'Offline'}
           </span>
         </div>
 
@@ -141,7 +141,7 @@ export default function OfflineStatus() {
 
       <div className="about-actions">
         <button type="button" className="about-button" onClick={() => void check()} disabled={phase !== 'ready'}>
-          <FaCircleCheck aria-hidden="true" /> Sprawdź stan
+          <LuCircleCheck aria-hidden="true" /> Sprawdź stan
         </button>
         <button
           type="button"
@@ -150,7 +150,7 @@ export default function OfflineStatus() {
           disabled={phase !== 'ready' || !online}
           title={online ? undefined : 'Potrzebny jest internet'}
         >
-          <FaArrowsRotate aria-hidden="true" /> Odśwież
+          <LuRefreshCw aria-hidden="true" /> Odśwież
         </button>
       </div>
       {message && <p className="about-status" role="status">{message}</p>}
