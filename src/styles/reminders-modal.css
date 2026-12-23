@@ -629,3 +629,121 @@
   border-color: var(--color-primary);
 }
 
+
+/* ---- Time-based theme ---- */
+.theme-schedule {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 0.75rem;
+  padding: 0.9rem;
+  background: var(--color-bg);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.theme-schedule-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
+  gap: 0.6rem;
+}
+
+.theme-schedule-field {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.theme-schedule-field > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.theme-schedule-field select,
+.theme-schedule-field input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+/* Time fields in the app's style: the picker icon takes the text colour. */
+.theme-schedule-field input[type='time'] {
+  appearance: none;
+  -webkit-appearance: none;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  color-scheme: inherit;
+}
+
+.theme-schedule-field input[type='time']::-webkit-calendar-picker-indicator {
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.theme-schedule-field :is(select, input):focus-visible {
+  outline: 3px solid rgba(var(--color-primary-rgb), 0.35);
+  outline-offset: 1px;
+  border-color: var(--color-primary);
+}
+
+.theme-schedule-mode {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.theme-schedule-sun {
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+}
+
+.theme-schedule-location {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.theme-schedule-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.theme-schedule-link:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.theme-schedule-link:focus-visible {
+  outline: 3px solid rgba(var(--color-primary-rgb), 0.45);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.theme-schedule-note {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.theme-schedule-now {
+  padding-top: 0.75rem;
+  font-size: 0.92rem;
+  border-top: var(--border-width) solid var(--color-border);
+}

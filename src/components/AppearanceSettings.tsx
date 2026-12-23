@@ -10,6 +10,7 @@ import {
 } from '../data/useContentFontSize'
 import { setAccessibilityMode, setLiturgicalAccent, useAppearance } from '../data/useAppearance'
 import { colorNames } from '../data/liturgicalCalendar'
+import ThemeScheduleSettings from './ThemeScheduleSettings'
 
 const THEME_OPTIONS: { value: ThemePreference; label: string }[] = [
   { value: 'system', label: 'Automatycznie' },
@@ -17,9 +18,10 @@ const THEME_OPTIONS: { value: ThemePreference; label: string }[] = [
   { value: 'dark', label: 'Ciemny' },
   { value: 'sepia', label: 'Czytanie jasne' },
   { value: 'sepia-dark', label: 'Czytanie ciemne' },
+  { value: 'schedule', label: 'Według pory dnia' },
 ]
 
-/** Global look settings: theme, reading text size, liturgical accent and accessibility mode (settings window). */
+/** Global look settings: theme (also by time of day), reading text size, liturgical accent and accessibility mode (settings window). */
 export default function AppearanceSettings() {
   const preference = useThemePreference()
   const fontSize = useContentFontSize()
@@ -43,6 +45,8 @@ export default function AppearanceSettings() {
           </button>
         ))}
       </div>
+
+      {preference === 'schedule' && <ThemeScheduleSettings />}
 
       <div className="appearance-font">
         <span className="appearance-font-label">Wielkość tekstu modlitw</span>
