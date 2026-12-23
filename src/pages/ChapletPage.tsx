@@ -1,13 +1,13 @@
 import { useState, useMemo, useEffect, useCallback } from 'react'
-import { FaArrowLeft, FaArrowRight, FaCheck } from 'react-icons/fa6'
+import { LuArrowRight } from 'react-icons/lu'
 import { buildChapletSteps } from '../data/chaplet'
+import { getBeadStrip } from '../data/rosary'
 import { hapticLight, hapticMedium } from '../data/haptics'
 import { isPageShortcutBlocked } from '../data/keyboard'
 import { useScreenWakeLock } from '../hooks/useScreenWakeLock'
-import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe'
 import PrayerCompletion from '../components/PrayerCompletion'
 import SourceAttributionLink from '../components/SourceAttributionLink'
-import ContentFontSizeControl from '../components/ContentFontSizeControl'
+import GuidedPrayerView from '../components/GuidedPrayerView'
 
 type Screen = 'intro' | 'prayer' | 'complete'
 const CHAPLET_PROGRESS_KEY = 'chaplet-progress'
@@ -79,7 +79,6 @@ export default function ChapletPage() {
     setCurrentStep((s) => s - 1)
     window.scrollTo(0, 0)
   }, [isFirst])
-  const swipeHandlers = useHorizontalSwipe(goNext, goPrev)
 
   const reset = useCallback(() => {
     hapticMedium()
@@ -133,23 +132,23 @@ export default function ChapletPage() {
   // Intro screen
   if (screen === 'intro') {
     return (
-      <div className="page">
-        <h1>Koronka do Bożego Miłosierdzia</h1>
-        <div className="chaplet-intro">
-          <span className="chaplet-intro-icon">🕊️</span>
-          <p className="chaplet-intro-lead">
-            Zatrzymaj się na chwilę. Oddaj Panu Jezusowi wszystko, co nosisz w sercu —
-            troski, lęki, radości i nadzieje. On czeka, by wylać na Ciebie
-            zdroje łask i miłosierdzia. Trzeba tylko Mu na to pozwolić i uwierzyć.
-          </p>
-          <blockquote className="chaplet-intro-quote">
-            „Przez odmawianie tej koronki podoba mi się dać wszystko, o co mnie prosić będą."
-            <cite>— Pan Jezus do św. Faustyny (Dz. 1541)</cite>
+      <div className="page chaplet-start">
+        <h1>Koronka do Miłosierdzia Bożego</h1>
+        <p className="rosary-lead">
+          Modlitwa, której Pan Jezus nauczył św. Faustynę. Odmawia się ją na zwykłym różańcu,
+          najczęściej o godzinie 15:00. Trwa około 10 minut.
+        </p>
+        <section className="rosary-today chaplet-start-card" aria-labelledby="chaplet-start-title">
+          <blockquote className="chaplet-start-quote">
+            „Przez odmawianie tej koronki podoba mi się dać wszystko, o co mnie prosić będą.”
+            <cite>Dzienniczek św. Faustyny, 1541</cite>
           </blockquote>
-          <button className="chaplet-intro-start" onClick={start}>
-            Rozpocznij Koronkę ✝
+          <h2 id="chaplet-start-title" className="sr-only">Rozpocznij</h2>
+          <button type="button" className="button-primary rosary-today-start" onClick={start}>
+            Zacznij koronkę
+            <LuArrowRight aria-hidden="true" />
           </button>
-        </div>
+        </section>
       </div>
     )
   }
@@ -166,82 +165,28 @@ export default function ChapletPage() {
   }
 
   // Prayer screen
+  let subtitle = currentStep < 4 ? 'Wprowadzenie' : 'Zakończenie'
+  if (step.context) subtitle = step.context
+
   return (
-    <div className="page prayer-sequence-page">
-      <button className="back-button" onClick={reset}>
-        <FaArrowLeft className="prayer-nav-icon" aria-hidden="true" />
-        <span>Powrót</span>
-      </button>
-
-      <div className="prayer-sequence-text-size">
-        <ContentFontSizeControl />
-      </div>
-
-      <div className="chaplet-progress">
-        <span>{currentStep + 1} / {steps.length}</span>
-        <div className="chaplet-progress-bar">
-          <div
-            className="chaplet-progress-fill"
-            style={{ width: `${((currentStep + 1) / steps.length) * 100}%` }}
-          />
-        </div>
-      </div>
-
-      <div className="chaplet-step" key={currentStep} {...swipeHandlers}>
-        <h2 className="chaplet-label">
-          {step.label}
-          {step.counter && <span className="chaplet-counter"> ({step.counter})</span>}
-          {step.context && <span className="chaplet-context">{step.context}</span>}
-        </h2>
-        <p className="chaplet-prayer">{step.prayer}</p>
-        {step.source && <SourceAttributionLink url={step.source} />}
-      </div>
-
-      <div className="prayer-sequence-controls">
-        <div className="chaplet-nav">
-          <button
-            className={`chaplet-nav-button prayer-nav-button--previous${isFirst ? ' prayer-nav-button--hidden' : ''}`}
-            onClick={goPrev}
-            aria-label="Poprzedni krok koronki"
-            aria-hidden={isFirst}
-            disabled={isFirst}
-            tabIndex={isFirst ? -1 : 0}
-          >
-            <FaArrowLeft className="prayer-nav-icon" aria-hidden="true" />
-            <span>Wstecz</span>
-          </button>
-          <span className="prayer-nav-next-slot">
-            <button
-              className={`chaplet-nav-button chaplet-nav-button--next prayer-nav-button--next${isLast ? ' prayer-nav-button--hidden' : ''}`}
-              onClick={goNext}
-              aria-label="Następny krok koronki"
-              aria-hidden={isLast}
-              disabled={isLast}
-              tabIndex={isLast ? -1 : 0}
-            >
-              <span>Dalej</span>
-              <FaArrowRight className="prayer-nav-icon" aria-hidden="true" />
-            </button>
-            <button
-              className={`chaplet-nav-button chaplet-nav-button--next prayer-nav-button--next${isLast ? '' : ' prayer-nav-button--hidden'}`}
-              onClick={complete}
-              aria-label="Zakończ koronkę"
-              aria-hidden={!isLast}
-              disabled={!isLast}
-              tabIndex={isLast ? 0 : -1}
-            >
-              <span>Zakończ</span>
-              <FaCheck className="prayer-nav-icon" aria-hidden="true" />
-            </button>
-          </span>
-        </div>
-        <p
-          className={`chaplet-keyboard-hint${showKeyboardHint ? '' : ' prayer-keyboard-hint--hidden'}`}
-          aria-hidden={!showKeyboardHint}
-        >
-          ← → klawiatura
-        </p>
-      </div>
-    </div>
+    <GuidedPrayerView
+      title="Koronka do Miłosierdzia Bożego"
+      subtitle={subtitle}
+      progress={(currentStep + 1) / steps.length}
+      heading={step.label}
+      counter={step.bead === 'large' ? undefined : step.counter}
+      prayer={step.prayer}
+      footnote={step.source ? <SourceAttributionLink url={step.source} /> : undefined}
+      beads={getBeadStrip(steps, currentStep)}
+      stepKey={currentStep}
+      isFirst={isFirst}
+      isLast={isLast}
+      onNext={goNext}
+      onPrev={goPrev}
+      onExit={reset}
+      onFinish={complete}
+      exitLabel="Przerwij i wróć do początku"
+      showKeyboardHint={showKeyboardHint}
+    />
   )
 }
