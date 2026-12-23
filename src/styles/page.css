@@ -33,7 +33,8 @@
   background-color: rgba(var(--color-primary-rgb), 0.16);
 }
 
-:root[data-theme='dark'] ::highlight(speech-current) {
+:root[data-theme='dark'] ::highlight(speech-current),
+:root[data-theme='sepia-dark'] ::highlight(speech-current) {
   background-color: rgba(var(--color-primary-rgb), 0.28);
 }
 
@@ -44,6 +45,7 @@
   text-underline-offset: 3px;
 }
 
-:root[data-theme='dark'] ::highlight(speech-word) {
+:root[data-theme='dark'] ::highlight(speech-word),
+:root[data-theme='sepia-dark'] ::highlight(speech-word) {
   background-color: rgba(var(--color-primary-rgb), 0.5);
 }

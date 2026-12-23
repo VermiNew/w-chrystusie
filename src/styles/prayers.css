@@ -133,7 +133,7 @@
 }
 
 .list-type-chip[aria-pressed='true'] {
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: var(--color-primary);
   border-color: var(--color-primary);
 }

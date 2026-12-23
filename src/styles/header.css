@@ -4,7 +4,7 @@ body[data-nav-menu='open'] {
 
 .header {
   background-color: var(--color-header-bg);
-  color: var(--color-white);
+  color: var(--color-on-primary);
   padding: 0 2rem;
   animation: header-slide-down 0.4s ease both;
   position: sticky;
@@ -54,12 +54,12 @@ body[data-nav-menu='open'] {
 }
 
 .nav-brand:hover {
-  color: var(--color-white);
+  color: var(--color-on-primary);
   text-shadow: 0 0 14px rgba(var(--color-white-rgb), 0.45);
 }
 
 .nav-brand:hover .nav-brand-icon {
-  color: var(--color-white);
+  color: var(--color-on-primary);
 }
 
 .nav-links {
@@ -102,7 +102,7 @@ body[data-nav-menu='open'] {
 .nav-links a:hover,
 .nav-links a:focus-visible,
 .nav-links a.active {
-  color: var(--color-white);
+  color: var(--color-on-primary);
 }
 
 .nav-links a:hover::after,
@@ -142,7 +142,7 @@ body[data-nav-menu='open'] {
   display: none;
   background: none;
   border: none;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   font-size: 1.4rem;
   cursor: pointer;
   padding: 0.5rem;
@@ -277,7 +277,7 @@ body[data-nav-menu='open'] {
   .nav-theme-btn {
     padding: 1rem 1.25rem;
     font-size: 1.15rem;
-    color: var(--color-white);
+    color: var(--color-on-primary);
     border: 1px solid rgba(var(--color-white-rgb), 0.15);
     border-radius: 10px;
     justify-content: center;

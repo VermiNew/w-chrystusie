@@ -24,7 +24,7 @@
 
 .nav-reminders-btn:hover,
 .nav-reminders-btn--active {
-  color: var(--color-white);
+  color: var(--color-on-primary);
 }
 
 .nav-reminders-active-dot {
@@ -60,6 +60,6 @@
 }
 
 .nav-about-btn:hover {
-  color: var(--color-white);
+  color: var(--color-on-primary);
 }
 

@@ -157,7 +157,7 @@
   font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background-color: var(--color-primary);
   padding: 0.15rem 0.5rem;
   border-radius: 4px;

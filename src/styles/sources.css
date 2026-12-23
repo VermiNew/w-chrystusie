@@ -240,7 +240,7 @@
   min-height: 48px;
   margin-top: 1.4rem;
   padding: 0.7rem 0.9rem;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   font-size: 0.88rem;
   font-weight: 600;
   background: var(--color-header-bg);
@@ -448,13 +448,13 @@
 }
 
 .prayer-completion-button--primary {
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: var(--color-header-bg);
   border-color: var(--color-header-bg);
 }
 
 .prayer-completion-button--primary:hover {
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: color-mix(in srgb, var(--color-header-bg) 88%, var(--color-white));
   border-color: var(--color-header-bg);
 }

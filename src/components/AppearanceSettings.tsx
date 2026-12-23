@@ -13,7 +13,8 @@ const THEME_OPTIONS: { value: ThemePreference; label: string }[] = [
   { value: 'system', label: 'Jak w telefonie' },
   { value: 'light', label: 'Jasny' },
   { value: 'dark', label: 'Ciemny' },
-  { value: 'sepia', label: 'Sepia' },
+  { value: 'sepia', label: 'Czytanie jasne' },
+  { value: 'sepia-dark', label: 'Czytanie ciemne' },
 ]
 
 /** Global look settings: theme and reading text size, in one place (settings window). */
