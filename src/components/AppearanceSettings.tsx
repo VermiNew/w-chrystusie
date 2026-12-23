@@ -8,6 +8,8 @@ import {
   setContentFontSize,
   useContentFontSize,
 } from '../data/useContentFontSize'
+import { setAccessibilityMode, setLiturgicalAccent, useAppearance } from '../data/useAppearance'
+import { colorNames } from '../data/liturgicalCalendar'
 
 const THEME_OPTIONS: { value: ThemePreference; label: string }[] = [
   { value: 'system', label: 'Jak w telefonie' },
@@ -17,10 +19,11 @@ const THEME_OPTIONS: { value: ThemePreference; label: string }[] = [
   { value: 'sepia-dark', label: 'Czytanie ciemne' },
 ]
 
-/** Global look settings: theme and reading text size, in one place (settings window). */
+/** Global look settings: theme, reading text size, liturgical accent and accessibility mode (settings window). */
 export default function AppearanceSettings() {
   const preference = useThemePreference()
   const fontSize = useContentFontSize()
+  const appearance = useAppearance()
 
   return (
     <section className="appearance-settings" aria-labelledby="appearance-settings-title">
@@ -74,6 +77,40 @@ export default function AppearanceSettings() {
           )}
         </div>
       </div>
+
+      <button
+        type="button"
+        role="switch"
+        aria-checked={appearance.liturgicalAccent}
+        className="appearance-switch"
+        onClick={() => setLiturgicalAccent(!appearance.liturgicalAccent)}
+      >
+        <span className="appearance-switch-text">
+          <span className="appearance-switch-label">Kolor okresu liturgicznego</span>
+          <span className="appearance-switch-desc">
+            Akcent jak kolor szat dnia, dziś: {colorNames[appearance.todayColor]}
+          </span>
+        </span>
+        <span className={`reminders-toggle${appearance.liturgicalAccent ? ' reminders-toggle--on' : ''}`} aria-hidden="true">
+          <span className="reminders-toggle-thumb" />
+        </span>
+      </button>
+
+      <button
+        type="button"
+        role="switch"
+        aria-checked={appearance.accessibilityMode}
+        className="appearance-switch"
+        onClick={() => setAccessibilityMode(!appearance.accessibilityMode)}
+      >
+        <span className="appearance-switch-text">
+          <span className="appearance-switch-label">Tryb dostępności</span>
+          <span className="appearance-switch-desc">Większy tekst, wyraźne ramki, prosta czcionka, bez animacji</span>
+        </span>
+        <span className={`reminders-toggle${appearance.accessibilityMode ? ' reminders-toggle--on' : ''}`} aria-hidden="true">
+          <span className="reminders-toggle-thumb" />
+        </span>
+      </button>
     </section>
   )
 }
