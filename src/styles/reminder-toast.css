@@ -41,8 +41,6 @@
 .reminder-toast-title {
   font-size: 0.75rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
   color: var(--color-text-muted);
   margin-bottom: 0.2rem;
 }
@@ -83,13 +81,13 @@
 
 .reminder-toast-btn--primary {
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-on-primary);
   border-color: var(--color-primary);
 }
 
 .reminder-toast-btn--primary:hover {
   background: color-mix(in srgb, var(--color-primary) 85%, var(--color-darken));
   border-color: transparent;
-  color: var(--color-white);
+  color: var(--color-on-primary);
 }
 

@@ -20,8 +20,8 @@ export const REMINDERS: Reminder[] = [
   },
   {
     id: 'koronka',
-    label: 'Koronka do Bożego Miłosierdzia',
-    description: 'Modlitwa o godzinie miłosierdzia – godz. 15:00.',
+    label: 'Koronka do Miłosierdzia Bożego',
+    description: 'O 15:00, w Godzinie Miłosierdzia.',
     times: ['15:00'],
     href: '/koronka',
   },

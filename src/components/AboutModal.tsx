@@ -1,6 +1,6 @@
+import { LuCloudDownload, LuCross, LuDatabase, LuGithub, LuGlobe, LuHeart, LuInfo, LuLink, LuMegaphone, LuMusic, LuX } from 'react-icons/lu'
 import { useEffect, useId, useRef, useState, useCallback } from 'react'
 import { Link } from 'react-router-dom'
-import { FaXmark, FaGithub, FaCross, FaMusic, FaGlobe, FaBullhorn, FaLink, FaCircleInfo, FaCloudArrowDown, FaDatabase, FaHeart } from 'react-icons/fa6'
 import { contentCounts } from '../data/contentCounts'
 import { announcements } from '../data/announcements'
 import { useFocusTrap } from '../hooks/useFocusTrap'
@@ -88,9 +88,9 @@ export default function AboutModal({ open, onClose }: Props) {
   }, [handleClose])
 
   const tabs: { id: AboutTab; label: string; icon: React.ReactNode }[] = [
-    { id: 'about', label: 'O aplikacji', icon: <FaCircleInfo aria-hidden="true" /> },
-    { id: 'offline', label: 'Offline', icon: <FaCloudArrowDown aria-hidden="true" /> },
-    { id: 'data', label: 'Dane', icon: <FaDatabase aria-hidden="true" /> },
+    { id: 'about', label: 'O aplikacji', icon: <LuInfo aria-hidden="true" /> },
+    { id: 'offline', label: 'Offline', icon: <LuCloudDownload aria-hidden="true" /> },
+    { id: 'data', label: 'Dane', icon: <LuDatabase aria-hidden="true" /> },
   ]
 
   // Arrow keys move between tabs, as in a native tab list.
@@ -112,11 +112,11 @@ export default function AboutModal({ open, onClose }: Props) {
     >
       <div className="about-dialog-inner">
         <button ref={closeButtonRef} className="about-dialog-close" onClick={handleClose} aria-label="Zamknij">
-          <FaXmark />
+          <LuX />
         </button>
 
         <div className="about-hero">
-          <FaCross className="about-hero-cross" aria-hidden="true" />
+          <LuCross className="about-hero-cross" aria-hidden="true" />
           <h2 id={titleId} className="about-hero-title">W Chrystusie</h2>
           <p className="about-hero-tagline">Modlitwa, Słowo i pieśń — zawsze pod ręką</p>
         </div>
@@ -155,7 +155,7 @@ export default function AboutModal({ open, onClose }: Props) {
               </p>
 
               <section className="about-free" aria-labelledby={`${baseId}-free`}>
-                <FaHeart className="about-free-icon" aria-hidden="true" />
+                <LuHeart className="about-free-icon" aria-hidden="true" />
                 <div>
                   <h3 id={`${baseId}-free`}>Zawsze w pełni darmowa</h3>
                   <p>
@@ -167,17 +167,17 @@ export default function AboutModal({ open, onClose }: Props) {
 
               <div className="about-stats">
                 <div className="about-stat">
-                  <FaCross className="about-stat-icon" aria-hidden="true" />
+                  <LuCross className="about-stat-icon" aria-hidden="true" />
                   <span className="about-stat-value">{contentCounts.prayers}</span>
                   <span className="about-stat-label">modlitw</span>
                 </div>
                 <div className="about-stat">
-                  <FaMusic className="about-stat-icon" aria-hidden="true" />
+                  <LuMusic className="about-stat-icon" aria-hidden="true" />
                   <span className="about-stat-value">{contentCounts.songs}</span>
                   <span className="about-stat-label">pieśni</span>
                 </div>
                 <div className="about-stat">
-                  <FaBullhorn className="about-stat-icon" aria-hidden="true" />
+                  <LuMegaphone className="about-stat-icon" aria-hidden="true" />
                   <span className="about-stat-value">{announcements.length}</span>
                   <span className="about-stat-label">ogłoszeń</span>
                 </div>
@@ -200,15 +200,15 @@ export default function AboutModal({ open, onClose }: Props) {
                 <img className="about-author-logo" src={logoUrl} alt="" aria-hidden="true" />
                 <div className="about-author-copy">
                   <span className="about-author-label">Autor</span>
-                  <strong>Verminew</strong>
+                  <strong>VermiNew</strong>
                 </div>
                 <a className="about-button" href="https://verminew.github.io" target="_blank" rel="noopener noreferrer">
-                  <FaGlobe aria-hidden="true" /> Portfolio
+                  <LuGlobe aria-hidden="true" /> Portfolio
                 </a>
               </div>
 
               <Link className="about-button about-button--wide" to="/zrodla" onClick={handleClose}>
-                <FaLink aria-hidden="true" /> Źródła i materiały
+                <LuLink aria-hidden="true" /> Źródła i materiały
               </Link>
             </>
           )}
@@ -224,7 +224,7 @@ export default function AboutModal({ open, onClose }: Props) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <FaGithub aria-hidden="true" /> GitHub
+            <LuGithub aria-hidden="true" /> GitHub
           </a>
           <span className="about-license">MIT</span>
           <span className="about-build">build {__APP_COMMIT__}</span>

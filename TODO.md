@@ -36,6 +36,19 @@
 - [x] Statyczne wejścia HTML dla znanych tras, `sitemap.xml` i `robots.txt`
 - [x] Strona „Źródła i materiały” z logotypami źródeł oraz polecanymi publikacjami
 
+## Przebudowa wyglądu (grudzień 2026, gałąź `feat/przebudowa-wygladu`)
+
+- [x] Nowe kolory i czcionki: Atkinson Hyperlegible w interfejsie, Literata w tytułach i tekstach modlitw; cztery motywy (jasny, ciemny, czytanie jasne, czytanie ciemne)
+- [x] Akcent w kolorze szat liturgicznych dnia z kontrastem co najmniej 5:1 w każdym motywie (można wyłączyć w Ustawieniach)
+- [x] Tryb dostępności: większy tekst, wyraźne ramki, prosta czcionka, bez animacji
+- [x] Dolny pasek zakładek na telefonie i tablecie (Dziś, Modlitwy, Różaniec, Pismo, Więcej), pełne menu w nagłówku na komputerze — zastępuje menu hamburgerowe
+- [x] Strona główna według pory dnia (Jutrznia, Anioł Pański / Regina Caeli, Koronka o 15:00, Nieszpory, Kompleta, różaniec dnia)
+- [x] Różaniec i Koronka na wspólnym ekranie: paciorki na łuku, dotknięcie tekstu = dalej, bez dolnego paska podczas modlitwy
+- [x] Jeden zestaw ikon (Lucide), bez ozdobników „w stylu AI” (rozmycia, etykiety nad tytułami, strzałki w przyciskach); listy rozwijane w stylu aplikacji
+- [x] Przegląd tekstów interfejsu („Automatycznie” zamiast „Jak w telefonie”, jedna nazwa koronki, prosty opis przypomnień)
+- [ ] Obrazy tajemnic różańca z domeny publicznej (Wikimedia Commons) — pobieranie z serwera było zablokowane limitem zapytań; do dodania z opisem autora i źródła
+- [ ] Do decyzji: usunięcie nieużywanych już plików (komponenty `DevotionChoiceDialog` i `LiturgyToday`, `nav-tool-buttons.css`, `theme-toggle.css`, fonty Poppins i Space Grotesk w `public/fonts`)
+
 ## Do zrobienia — refaktor
 
 - [x] Rozbicie monolitycznego `App.css` na osobne pliki CSS (bez zmiany styli) — etap 1: 19 ciągłych plików w `src/styles/`, importowanych w `App.css` w oryginalnej kolejności; zbudowany `dist/` bajtowo identyczny z poprzednim
@@ -257,12 +270,12 @@
 
 ## Do zrobienia — SEO, indeksowanie i wdrożenie produkcyjne
 
-- [x] Ustawić docelowy `VITE_SITE_URL` dla `https://w-chrystusie.pages.dev/`; generator i Vite korzystają z tej samej konfiguracji produkcyjnej
+- [x] Ustawić docelowy `VITE_SITE_URL` (najpierw `https://w-chrystusie.pages.dev/`, od 10.12.2026 `https://w-chrystusie.pl/`); generator i Vite korzystają z tej samej konfiguracji produkcyjnej
 - [x] Potwierdzić wdrożenie w katalogu głównym Cloudflare Pages; domyślne `base` Vite i router bez `basename` są właściwe
 - [x] Dostosować manifest, service worker i ścieżki ikon do adresu bazowego oraz objąć zasoby buildu wersjonowanym cache offline
 - [x] Zastąpić przekierowanie GitHub Pages w `404.html` prawdziwą stroną błędu z `noindex`, zachowując poprawny HTTP 404 dla nieznanych adresów
 - [x] Automatyczne wdrożenie: Cloudflare Pages buduje i publikuje `dist/` sam po każdym scaleniu do `main`
-- [ ] Własna domena `w-chrystusie.pl` — instrukcja krok po kroku w `docs/DOMENA.md` (zakup, Cloudflare, `VITE_SITE_URL`, przekierowanie 301, Search Console)
+- [x] Własna domena `w-chrystusie.pl` — działa od 10.12.2026 (instrukcja: `docs/DOMENA.md`)
 - [ ] Po wdrożeniu zweryfikować statusy HTTP bezpośrednich adresów, canonical i Open Graph na publicznej domenie
 - [ ] Zgłosić `sitemap.xml` w Google Search Console i Bing Webmaster Tools oraz monitorować błędy indeksowania
 - [x] Automatyczna kontrola linków wewnętrznych przed publikacją (`npm run check:links`, krok w CI): sitemap, HTML, pliki offline, linki w treściach

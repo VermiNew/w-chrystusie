@@ -94,6 +94,8 @@ export function useContentLibrary(kind: ContentKind, activeId?: string, trackRec
     favoriteIds: keysFor(favorites, kind),
     recentIds: keysFor(recent, kind),
     latestRecent: parseKey(recent[0]),
+    /** Favourites of every kind, oldest first (the home page lists them all). */
+    favorites: favorites.map(parseKey).filter((item): item is RecentContent => item !== null),
     isFavorite: activeId ? favorites.includes(makeKey(kind, activeId)) : false,
     toggleFavorite,
     removeFavorite,

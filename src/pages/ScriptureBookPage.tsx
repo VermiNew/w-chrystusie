@@ -1,5 +1,5 @@
+import { LuArrowLeft, LuArrowRight, LuExternalLink, LuGlobe, LuTriangleAlert } from 'react-icons/lu'
 import { use } from 'react'
-import { FaArrowLeft, FaArrowRight, FaArrowUpRightFromSquare, FaGlobe, FaTriangleExclamation } from 'react-icons/fa6'
 import { Link, useParams } from 'react-router-dom'
 import ReadingModeToggle from '../components/ReadingModeToggle'
 import { hasScriptureBook, loadScriptureBook } from '../data/scriptureBookLoaders'
@@ -24,7 +24,7 @@ function ScriptureBookReader({ bookSlug, chapterNumber }: { bookSlug: string; ch
   return (
     <article className="page psalm-reader content-detail-page">
       <Link className="back-button" to={`/pismo-swiete/${bookSlug}`}>
-        <FaArrowLeft aria-hidden="true" /> {book.name}
+        <LuArrowLeft aria-hidden="true" /> {book.name}
       </Link>
 
       <ReadingModeToggle
@@ -41,7 +41,7 @@ function ScriptureBookReader({ bookSlug, chapterNumber }: { bookSlug: string; ch
 
       {book.sourceQuality === 'unverified' && (
         <aside className="psalms-rights-notice scripture-unverified-notice">
-          <FaTriangleExclamation aria-hidden="true" />
+          <LuTriangleAlert aria-hidden="true" />
           <div>
             <h2>Tekst przed korektą</h2>
             <p>
@@ -63,7 +63,7 @@ function ScriptureBookReader({ bookSlug, chapterNumber }: { bookSlug: string; ch
       </div>
 
       <aside className="psalm-source-card" aria-labelledby="scripture-source-title">
-        <FaGlobe aria-hidden="true" />
+        <LuGlobe aria-hidden="true" />
         <div>
           <h2 id="scripture-source-title">Tekst i źródło</h2>
           <p>
@@ -73,7 +73,7 @@ function ScriptureBookReader({ bookSlug, chapterNumber }: { bookSlug: string; ch
           </p>
           <a href={chapter.sourceUrl} target="_blank" rel="noopener noreferrer">
             <span>URL źródła rozdziału</span>
-            <FaArrowUpRightFromSquare aria-hidden="true" />
+            <LuExternalLink aria-hidden="true" />
           </a>
         </div>
       </aside>
@@ -81,7 +81,7 @@ function ScriptureBookReader({ bookSlug, chapterNumber }: { bookSlug: string; ch
       <nav className="psalm-reader-navigation" aria-label="Nawigacja między rozdziałami">
         {previousChapter ? (
           <Link to={`/pismo-swiete/${bookSlug}/${previousChapter.number}`}>
-            <FaArrowLeft aria-hidden="true" />
+            <LuArrowLeft aria-hidden="true" />
             <span>
               <small>Poprzedni</small>
               Rozdział {previousChapter.number}
@@ -96,7 +96,7 @@ function ScriptureBookReader({ bookSlug, chapterNumber }: { bookSlug: string; ch
               <small>Następny</small>
               Rozdział {nextChapter.number}
             </span>
-            <FaArrowRight aria-hidden="true" />
+            <LuArrowRight aria-hidden="true" />
           </Link>
         )}
       </nav>
@@ -115,7 +115,7 @@ export default function ScriptureBookPage() {
     return (
       <div className="page">
         <Link className="back-button" to="/pismo-swiete">
-          <FaArrowLeft aria-hidden="true" /> Powrót do ksiąg
+          <LuArrowLeft aria-hidden="true" /> Powrót do ksiąg
         </Link>
         <h1>{book.name}</h1>
         <p className="scripture-copyright">Wybierz rozdział. Pasek u dołu pokazuje zapisany postęp czytania.</p>

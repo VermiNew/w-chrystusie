@@ -1,5 +1,5 @@
+import { LuMinus, LuPlus, LuRotateCcw } from 'react-icons/lu'
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react'
-import { FaArrowRotateLeft, FaMinus, FaPlus } from 'react-icons/fa6'
 import {
   DEFAULT_FONT_SIZE,
   FONT_SIZE_STEP,
@@ -79,7 +79,7 @@ export default function ContentFontSizeControl({ className = '' }: Props) {
               disabled={fontSize === MIN_FONT_SIZE}
               onClick={() => setFontSize((size) => Math.max(MIN_FONT_SIZE, size - FONT_SIZE_STEP))}
             >
-              <FaMinus aria-hidden="true" />
+              <LuMinus aria-hidden="true" />
             </button>
             <p style={{ fontSize: `${fontSize}%` }}>Przykładowy tekst modlitwy</p>
             <button
@@ -88,7 +88,7 @@ export default function ContentFontSizeControl({ className = '' }: Props) {
               disabled={fontSize === MAX_FONT_SIZE}
               onClick={() => setFontSize((size) => Math.min(MAX_FONT_SIZE, size + FONT_SIZE_STEP))}
             >
-              <FaPlus aria-hidden="true" />
+              <LuPlus aria-hidden="true" />
             </button>
           </div>
 
@@ -113,7 +113,7 @@ export default function ContentFontSizeControl({ className = '' }: Props) {
               disabled={fontSize === DEFAULT_FONT_SIZE}
               onClick={() => setContentFontSize(DEFAULT_FONT_SIZE)}
             >
-              <FaArrowRotateLeft aria-hidden="true" />
+              <LuRotateCcw aria-hidden="true" />
               Przywróć 100%
             </button>
             <span>{MAX_FONT_SIZE}%</span>

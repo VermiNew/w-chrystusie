@@ -6,9 +6,9 @@
  * The selected day lives in the URL (`?d=2026-11-13`), so a day can be shared
  * and the back button returns to the previously viewed day.
  */
+import { LuBookOpen, LuCalendarDays, LuChevronLeft, LuChevronRight, LuMusic } from 'react-icons/lu'
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { FaChevronLeft, FaChevronRight, FaCalendarDay, FaBookOpen, FaMusic } from 'react-icons/fa6'
 import { colorNames, getLiturgicalDay, type LiturgicalDay } from '../data/liturgicalCalendar'
 import type { ContentCatalogEntry } from '../data/contentCatalog'
 import { textsForDay } from '../data/dayTexts'
@@ -113,14 +113,14 @@ export default function CalendarPage() {
       <section className="calendar-day-card" aria-live="polite" aria-labelledby="calendar-day-title">
         <div className="calendar-day-nav">
           <button type="button" onClick={() => shiftDays(-1)} aria-label="Poprzedni dzień">
-            <FaChevronLeft aria-hidden="true" />
+            <LuChevronLeft aria-hidden="true" />
           </button>
           <p className="calendar-day-date">
             {formatLong(selected)}
             {isSameDay(selected, today) && <span className="calendar-today-badge">dzisiaj</span>}
           </p>
           <button type="button" onClick={() => shiftDays(1)} aria-label="Następny dzień">
-            <FaChevronRight aria-hidden="true" />
+            <LuChevronRight aria-hidden="true" />
           </button>
         </div>
         <h2 id="calendar-day-title" className="calendar-day-title">
@@ -135,7 +135,7 @@ export default function CalendarPage() {
         </p>
         {!isSameDay(selected, today) && (
           <button type="button" className="calendar-today-button" onClick={() => select(today)}>
-            <FaCalendarDay aria-hidden="true" /> Wróć do dzisiaj
+            <LuCalendarDays aria-hidden="true" /> Wróć do dzisiaj
           </button>
         )}
       </section>
@@ -148,8 +148,8 @@ export default function CalendarPage() {
               <li key={`${text.kind}-${text.id}`}>
                 <Link to={`/${text.kind === 'prayer' ? 'modlitwy' : 'spiewnik'}/${encodeURIComponent(text.id)}`}>
                   {text.kind === 'prayer'
-                    ? <FaBookOpen aria-hidden="true" />
-                    : <FaMusic aria-hidden="true" />}
+                    ? <LuBookOpen aria-hidden="true" />
+                    : <LuMusic aria-hidden="true" />}
                   <span className="calendar-day-text-title">{text.title}</span>
                   <span className="calendar-day-text-reason">{text.kind === 'prayer' ? 'modlitwa' : 'pieśń'} · {text.reason}</span>
                 </Link>
@@ -162,11 +162,11 @@ export default function CalendarPage() {
       <section className="calendar-month" aria-labelledby="calendar-month-title">
         <div className="calendar-month-header">
           <button type="button" onClick={() => shiftMonths(-1)} aria-label="Poprzedni miesiąc">
-            <FaChevronLeft aria-hidden="true" />
+            <LuChevronLeft aria-hidden="true" />
           </button>
           <h2 id="calendar-month-title">{formatMonth(selected)}</h2>
           <button type="button" onClick={() => shiftMonths(1)} aria-label="Następny miesiąc">
-            <FaChevronRight aria-hidden="true" />
+            <LuChevronRight aria-hidden="true" />
           </button>
         </div>
         {/* Plain buttons, not role="grid": every button names its full date, and a grid role

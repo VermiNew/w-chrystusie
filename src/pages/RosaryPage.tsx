@@ -1,5 +1,5 @@
+import { LuArrowLeft, LuArrowRight, LuCheck, LuChevronDown, LuChevronRight, LuExternalLink } from 'react-icons/lu'
 import { useState, useMemo, useEffect, useCallback } from 'react'
-import { FaArrowLeft, FaArrowRight, FaArrowUpRightFromSquare, FaCheck, FaChevronDown, FaCircleInfo } from 'react-icons/fa6'
 import Markdown from 'react-markdown'
 import {
   mysterySets,
@@ -19,9 +19,9 @@ import michaelLitanyRaw from '../data/prayers/Litania do św. Michała Archanio�
 import { hapticLight, hapticMedium } from '../data/haptics'
 import { isPageShortcutBlocked } from '../data/keyboard'
 import { useScreenWakeLock } from '../hooks/useScreenWakeLock'
-import { useHorizontalSwipe } from '../hooks/useHorizontalSwipe'
 import PrayerCompletion from '../components/PrayerCompletion'
 import ContentFontSizeControl from '../components/ContentFontSizeControl'
+import GuidedPrayerView from '../components/GuidedPrayerView'
 
 const DAY_NAMES = ['niedziela', 'poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota']
 const ROSARY_PROGRESS_KEY = 'rosary-progress'
@@ -144,7 +144,6 @@ export default function RosaryPage() {
     setCurrentStep((s) => s - 1)
     window.scrollTo(0, 0)
   }, [isFirst])
-  const swipeHandlers = useHorizontalSwipe(goNext, goPrev)
 
   const reset = useCallback(() => {
     hapticMedium()
@@ -238,55 +237,51 @@ export default function RosaryPage() {
     )
   }
 
+  const startSet = (set: MysterySet) => {
+    hapticMedium()
+    setCurrentStep(0)
+    setIsComplete(false)
+    setSelectedEndingIds([])
+    setEndingIndex(null)
+    setSelectedSet(set)
+    window.scrollTo(0, 0)
+  }
+
   if (!selectedSet) {
+    const todaySet = mysterySets.find((set) => set.days.includes(today)) ?? mysterySets[0]
+    const otherSets = mysterySets.filter((set) => set !== todaySet)
     return (
-      <div className="page">
+      <div className="page rosary-choice">
         <h1>Różaniec</h1>
-        {/* Same introduction style as the chaplet, so both guided prayers start alike */}
-        <div className="chaplet-intro rosary-welcome">
-          <p className="chaplet-intro-lead">
-            Różaniec to rozważanie życia Jezusa razem z Maryją. Wycisz się na chwilę
-            i powierz Bogu to, co nosisz w sercu — aplikacja poprowadzi Cię przez
-            każdą modlitwę, paciorek po paciorku.
-          </p>
-          <blockquote className="chaplet-intro-quote">
-            „Bądź pozdrowiona łaski pełna, Pan z tobą, błogosławionaś ty między niewiastami.”
-            <cite>— Łk 1,28 (przekład Jakuba Wujka)</cite>
-          </blockquote>
-        </div>
-        <p className="rosary-intro">Wybierz tajemnice, które chcesz odmówić:</p>
-        <p className="rosary-choice-note" id="rosary-choice-note">
-          <FaCircleInfo aria-hidden="true" />
-          <span>
-            Oznaczenie „dziś” wskazuje tradycyjny zestaw na dany dzień tygodnia.
-            To podpowiedź — możesz wybrać dowolne tajemnice.
-          </span>
+        <p className="rosary-lead">
+          Rozważanie życia Jezusa razem z Maryją. Aplikacja prowadzi przez każdą modlitwę, paciorek po paciorku.
         </p>
-        <ul className="rosary-sets" aria-describedby="rosary-choice-note">
-          {mysterySets.map((set) => {
-            const isToday = set.days.includes(today)
-            return (
-              <li key={set.name}>
-                <button
-                  className={`rosary-set-button${isToday ? ' rosary-set-button--today' : ''}`}
-                  onClick={() => {
-                    setCurrentStep(0)
-                    setIsComplete(false)
-                    setSelectedEndingIds([])
-                    setEndingIndex(null)
-                    setSelectedSet(set)
-                  }}
-                >
-                  {set.name}
-                  <span className="rosary-set-days">
-                    {formatDays(set.days)}
-                    {isToday && <span className="rosary-set-today-badge">dziś</span>}
-                  </span>
-                </button>
-              </li>
-            )
-          })}
+
+        <section className="rosary-today" aria-labelledby="rosary-today-title">
+          <h2 id="rosary-today-title" className="rosary-today-title">{todaySet.name}</h2>
+          <p className="rosary-today-label">Na dziś</p>          <ol className="rosary-today-mysteries">
+            {todaySet.mysteries.map((mystery) => <li key={mystery}>{mystery}</li>)}
+          </ol>
+          <button type="button" className="button-primary rosary-today-start" onClick={() => startSet(todaySet)}>
+            Zacznij różaniec
+          </button>
+        </section>
+
+        <h2 className="rosary-other-title">Inne tajemnice</h2>
+        <ul className="rosary-other">
+          {otherSets.map((set) => (
+            <li key={set.name}>
+              <button type="button" className="rosary-other-button" onClick={() => startSet(set)}>
+                <span className="rosary-other-text">
+                  <strong>{set.name}</strong>
+                  <small>{formatDays(set.days)}</small>
+                </span>
+                <LuChevronRight aria-hidden="true" />
+              </button>
+            </li>
+          ))}
         </ul>
+
         <section className="rosary-reference-section" aria-labelledby="rosary-reference-title">
           <h2 id="rosary-reference-title">Modlitwy i tradycja różańcowa</h2>
           <details className="rosary-reference">
@@ -295,7 +290,7 @@ export default function RosaryPage() {
                 <strong>Modlitwy różańcowe</strong>
                 <small>Pełne teksty modlitw odmawianych przy Różańcu</small>
               </span>
-              <FaChevronDown aria-hidden="true" />
+              <LuChevronDown aria-hidden="true" />
             </summary>
             <div className="rosary-reference-content">
               <dl className="rosary-prayer-guide">
@@ -314,7 +309,7 @@ export default function RosaryPage() {
                 <strong>Piętnaście obietnic za odmawianie Różańca Świętego</strong>
                 <small>Tradycyjny przekaz przypisywany bł. Alanowi de la Roche</small>
               </span>
-              <FaChevronDown aria-hidden="true" />
+              <LuChevronDown aria-hidden="true" />
             </summary>
             <div className="rosary-reference-content rosary-promises">
               {rosaryPromisesIntroduction.map((paragraph) => (
@@ -329,7 +324,7 @@ export default function RosaryPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Źródło: Modlitwa7 <FaArrowUpRightFromSquare aria-hidden="true" />
+                Źródło: Modlitwa7 <LuExternalLink aria-hidden="true" />
               </a>
             </div>
           </details>
@@ -350,7 +345,7 @@ export default function RosaryPage() {
             window.scrollTo(0, 0)
           }}
         >
-          <FaArrowLeft aria-hidden="true" /> {endingIndex > 0 ? 'Wróć do poprzedniej modlitwy' : 'Wróć do ostatniego kroku'}
+          <LuArrowLeft aria-hidden="true" /> {endingIndex > 0 ? 'Wróć do poprzedniej modlitwy' : 'Wróć do ostatniego kroku'}
         </button>
         <div className="prayer-sequence-text-size">
           <ContentFontSizeControl />
@@ -364,7 +359,7 @@ export default function RosaryPage() {
         </div>
         {ending.prayer.source && (
           <a className="source-link" href={ending.prayer.source} target="_blank" rel="noopener noreferrer">
-            Źródło <FaArrowUpRightFromSquare aria-hidden="true" />
+            Źródło <LuExternalLink aria-hidden="true" />
           </a>
         )}
         {nextEnding ? (
@@ -376,67 +371,43 @@ export default function RosaryPage() {
               window.scrollTo(0, 0)
             }}
           >
-            Dalej: {nextEnding.label} <FaArrowRight aria-hidden="true" />
+            Dalej: {nextEnding.label} <LuArrowRight aria-hidden="true" />
           </button>
         ) : (
           <button className="optional-rosary-ending-complete" onClick={complete}>
-            <FaCheck aria-hidden="true" /> Zakończ różaniec
+            <LuCheck aria-hidden="true" /> Zakończ różaniec
           </button>
         )}
       </div>
     )
   }
 
+  const decadeNumber = step.beadGroup?.startsWith('decade-') ? Number(step.beadGroup.slice(7)) : null
+  const isMysteryAnnouncement = step.mystery !== undefined && step.prayer === step.mystery
+  let subtitle = 'Zakończenie'
+  if (decadeNumber) subtitle = `Dziesiątek ${decadeNumber} z 5`
+  else if (step.beadGroup === 'intro') subtitle = 'Wprowadzenie'
+
   return (
-    <div className="page prayer-sequence-page">
-      <button className="back-button" onClick={reset}>
-        <FaArrowLeft className="prayer-nav-icon" aria-hidden="true" />
-        <span>Powrót do wyboru tajemnic</span>
-      </button>
-
-      <div className="prayer-sequence-text-size">
-        <ContentFontSizeControl />
-      </div>
-
-      <div className="rosary-progress">
-        <span>{currentStep + 1} / {steps.length}</span>
-        <div className="rosary-progress-bar">
-          <div
-            className="rosary-progress-fill"
-            style={{ width: `${((currentStep + 1) / steps.length) * 100}%` }}
-          />
-        </div>
-      </div>
-
-      {beadStrip && (
-        // Decorative: the step counter in the heading already tells screen readers where we are
-        <div className={`rosary-beads${beadStrip.beads.length > 6 ? ' rosary-beads--decade' : ''}`} aria-hidden="true">
-          {beadStrip.beads.map((bead, index) => (
-            <span
-              key={index}
-              className={[
-                'rosary-bead',
-                `rosary-bead--${bead}`,
-                index < beadStrip.done ? 'rosary-bead--done' : '',
-                index === beadStrip.current ? 'rosary-bead--current' : '',
-              ].filter(Boolean).join(' ')}
-            />
-          ))}
-        </div>
-      )}
-
-      <div className="rosary-step" key={currentStep} {...swipeHandlers}>
-        {step.mystery && (
-          <p className="rosary-mystery">{step.mystery}</p>
-        )}
-        <h2 className="rosary-label">
-          {step.label}
-          {step.counter && <span className="rosary-counter"> ({step.counter})</span>}
-          {step.context && <span className="rosary-context">{step.context}</span>}
-        </h2>
-        <p className="rosary-prayer">{step.prayer}</p>
-      </div>
-
+    <GuidedPrayerView
+      title={selectedSet.name}
+      subtitle={subtitle}
+      progress={(currentStep + 1) / steps.length}
+      mystery={decadeNumber && step.mystery && !isMysteryAnnouncement ? { number: decadeNumber, title: step.mystery } : undefined}
+      heading={step.label}
+      counter={step.counter}
+      prayer={step.prayer}
+      beads={beadStrip}
+      stepKey={currentStep}
+      isFirst={isFirst}
+      isLast={isLast}
+      onNext={goNext}
+      onPrev={goPrev}
+      onExit={reset}
+      onFinish={finishRosary}
+      exitLabel="Przerwij i wróć do wyboru tajemnic"
+      showKeyboardHint={showKeyboardHint}
+    >
       {isLast && (
         <fieldset className="rosary-optional-endings">
           <legend>Opcjonalne zakończenie</legend>
@@ -455,52 +426,6 @@ export default function RosaryPage() {
           ))}
         </fieldset>
       )}
-
-      <div className="prayer-sequence-controls">
-        <div className="rosary-nav">
-          <button
-            className={`rosary-nav-button prayer-nav-button--previous${isFirst ? ' prayer-nav-button--hidden' : ''}`}
-            onClick={goPrev}
-            aria-label="Poprzedni krok różańca"
-            aria-hidden={isFirst}
-            disabled={isFirst}
-            tabIndex={isFirst ? -1 : 0}
-          >
-            <FaArrowLeft className="prayer-nav-icon" aria-hidden="true" />
-            <span>Wstecz</span>
-          </button>
-          <span className="prayer-nav-next-slot">
-            <button
-              className={`rosary-nav-button rosary-nav-button--next prayer-nav-button--next${isLast ? ' prayer-nav-button--hidden' : ''}`}
-              onClick={goNext}
-              aria-label="Następny krok różańca"
-              aria-hidden={isLast}
-              disabled={isLast}
-              tabIndex={isLast ? -1 : 0}
-            >
-              <span>Dalej</span>
-              <FaArrowRight className="prayer-nav-icon" aria-hidden="true" />
-            </button>
-            <button
-              className={`rosary-nav-button rosary-nav-button--next prayer-nav-button--next${isLast ? '' : ' prayer-nav-button--hidden'}`}
-              onClick={finishRosary}
-              aria-label="Zakończ różaniec"
-              aria-hidden={!isLast}
-              disabled={!isLast}
-              tabIndex={isLast ? 0 : -1}
-            >
-              <span>Zakończ</span>
-              <FaCheck className="prayer-nav-icon" aria-hidden="true" />
-            </button>
-          </span>
-        </div>
-        <p
-          className={`rosary-keyboard-hint${showKeyboardHint ? '' : ' prayer-keyboard-hint--hidden'}`}
-          aria-hidden={!showKeyboardHint}
-        >
-          ← → klawiatura
-        </p>
-      </div>
-    </div>
+    </GuidedPrayerView>
   )
 }

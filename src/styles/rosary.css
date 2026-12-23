@@ -81,9 +81,7 @@
 .rosary-set-today-badge {
   font-size: 0.7rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   background: var(--color-primary);
   padding: 0.1rem 0.4rem;
   border-radius: 4px;
@@ -341,8 +339,6 @@
 .rosary-mystery {
   font-size: 0.85rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--color-text-muted);
   margin: 0 0 0.5rem;
 }
@@ -462,7 +458,7 @@
   min-height: 48px;
   margin-top: 2rem;
   padding: 0.7rem 1rem;
-  color: var(--color-white);
+  color: var(--color-on-primary);
   font: inherit;
   font-weight: 600;
   background: var(--color-header-bg);
@@ -536,4 +532,152 @@
 .rosary-optional-endings .rosary-optional-ending {
   width: 100%;
   margin: 0;
+}
+
+/* ---- Choosing the mysteries (and the chaplet start screen) ---- */
+.rosary-lead {
+  max-width: 38rem;
+  margin: 0.4rem 0 1.5rem;
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+}
+
+.rosary-today {
+  position: relative;
+  overflow: hidden;
+  padding: 1.6rem 1.4rem 1.4rem;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.rosary-today-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.4rem, 1.15rem + 0.9vw, 1.75rem);
+  font-weight: 700;
+}
+
+.rosary-today-label {
+  margin-top: 0.2rem;
+  color: var(--color-text-muted);
+}
+
+.rosary-today-mysteries {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.9rem 0 0;
+  padding-left: 1.4rem;
+  font-family: var(--font-reading);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.rosary-today-mysteries li::marker {
+  font-family: var(--font-body);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.rosary-today-start {
+  width: 100%;
+  margin-top: 1.25rem;
+}
+
+.rosary-other-title {
+  margin: 2rem 0 0.6rem;
+  padding: 0 0.25rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.rosary-other {
+  overflow: hidden;
+  list-style: none;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.rosary-other li + li {
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.rosary-other-button {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 64px;
+  padding: 0.65rem 1rem;
+  font: inherit;
+  text-align: left;
+  color: var(--color-text);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.rosary-other-button:hover {
+  background: var(--color-hover-bg);
+}
+
+.rosary-other-button:focus-visible {
+  outline: 3px solid rgba(var(--color-primary-rgb), 0.45);
+  outline-offset: -3px;
+}
+
+.rosary-other-button > svg {
+  flex: none;
+  font-size: 1.15rem;
+  color: var(--color-text-muted);
+}
+
+.rosary-other-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.rosary-other-text strong {
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.rosary-other-text small {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.rosary-choice .rosary-reference-section {
+  margin-top: 2.5rem;
+}
+
+.chaplet-start-quote {
+  font-family: var(--font-reading);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.chaplet-start-quote cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-style: normal;
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 700px) {
+  .rosary-today {
+    padding: 2rem 2rem 1.8rem;
+  }
+
+  .rosary-today-start {
+    width: auto;
+  }
 }

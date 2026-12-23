@@ -1,6 +1,6 @@
+import { LuBell } from 'react-icons/lu'
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { FaBell } from 'react-icons/fa6'
 import { REMINDERS } from '../data/reminders'
 import { useEnabledReminders, useCustomTimes, getEffectiveTimes, sendBrowserNotification } from '../data/useReminders'
 
@@ -81,7 +81,7 @@ export default function ReminderToast() {
 
   return (
     <div className={`reminder-toast${visible ? ' reminder-toast--visible' : ''}`} role="alert">
-      <div className="reminder-toast-icon"><FaBell /></div>
+      <div className="reminder-toast-icon"><LuBell /></div>
       <div className="reminder-toast-body">
         <p className="reminder-toast-title">Czas na modlitwę</p>
         <p className="reminder-toast-label">{toast.label}</p>
