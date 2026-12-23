@@ -6,16 +6,19 @@
   padding: 0;
   max-width: 480px;
   width: calc(100vw - 2rem);
-  max-height: calc(100vh - 4rem);
+  /* Top-anchored: when a section expands (e.g. the time-based theme), the dialog grows downwards
+     instead of jumping up and down around the screen centre. */
+  max-height: calc(100dvh - var(--dialog-top) - 1rem);
   overflow: hidden;
   background: var(--color-surface);
   color: var(--color-text);
   box-shadow: 0 24px 64px rgba(var(--color-shadow-rgb), 0.22), 0 4px 16px rgba(var(--color-shadow-rgb), 0.10);
-  /* Center on screen */
   position: fixed;
-  top: 50%;
+  --dialog-top: clamp(1rem, 8vh, 5rem);
+  top: var(--dialog-top);
   left: 50%;
-  translate: -50% -50%;
+  translate: -50% 0;
+  transform-origin: 50% 0;
   margin: 0;
   animation: dialog-enter 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
@@ -71,7 +74,8 @@
 .reminders-dialog-inner {
   padding: 1.5rem 1.75rem;
   overflow-y: auto;
-  max-height: calc(100vh - 4rem);
+  overscroll-behavior: contain;
+  max-height: calc(100dvh - var(--dialog-top) - 1rem);
 }
 
 .reminders-dialog-header {
@@ -82,9 +86,10 @@
 }
 
 .reminders-dialog-title {
-  font-family: var(--font-heading);
-  font-size: 1.2rem;
-  color: var(--color-primary);
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--color-text);
   margin: 0;
 }
 

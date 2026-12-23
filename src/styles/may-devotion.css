@@ -1,13 +1,4 @@
-/* May Devotion page */
-
-.page-lead {
-  font-family: var(--font-reading);
-  font-size: 1.05rem;
-  line-height: 1.7;
-  color: var(--color-text);
-  margin: 0 0 2rem;
-  animation: content-fade-in 0.5s ease 0.1s both;
-}
+/* May Devotion page (the lead paragraph is the shared .page-lead in page.css) */
 
 .devotion-steps {
   font-family: var(--font-reading);

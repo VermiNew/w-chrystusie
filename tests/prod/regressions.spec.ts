@@ -71,7 +71,7 @@ test('kopia zapasowa przenosi ulubione na inne urządzenie', async ({ browser },
   const source = await browser.newContext({ serviceWorkers: 'block' })
   const sourcePage = await source.newPage()
   await sourcePage.goto('/pismo-swiete/jana/3')
-  await sourcePage.getByRole('button', { name: 'Do ulubionych' }).click()
+  await sourcePage.getByRole('button', { name: 'Dodaj do ulubionych' }).click()
   await sourcePage.locator('.header-about').click()
   await expect(sourcePage.locator('dialog.about-dialog')).toBeVisible()
   await sourcePage.getByRole('tab', { name: 'Dane' }).click()
