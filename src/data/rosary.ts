@@ -204,8 +204,11 @@ export interface BeadStrip {
   current: number | null
 }
 
-/** Beads of the part of the rosary the given step belongs to; null for the closing prayers. */
-export function getBeadStrip(steps: readonly RosaryStep[], stepIndex: number): BeadStrip | null {
+/** Beads of the part of the rosary (or chaplet) the given step belongs to; null for the closing prayers. */
+export function getBeadStrip(
+  steps: readonly { beadGroup?: string; bead?: BeadKind }[],
+  stepIndex: number,
+): BeadStrip | null {
   const group = steps[stepIndex]?.beadGroup
   if (!group) return null
 

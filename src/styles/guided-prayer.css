@@ -1,0 +1,304 @@
+/* ---- Guided prayer (rosary, chaplet): one step at a time ---- */
+
+.guided-prayer {
+  display: flex;
+  flex-direction: column;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding-bottom: 8.5rem;
+}
+
+.guided-prayer-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: -0.5rem -0.4rem 0.6rem;
+}
+
+.guided-prayer-bar-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  text-align: center;
+}
+
+.guided-prayer-title {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.guided-prayer-subtitle {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* The font-size control keeps its own popover; only its trigger is made round here. */
+.guided-prayer-size .content-font-size-trigger {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.guided-prayer-progress {
+  height: 4px;
+  overflow: hidden;
+  background: var(--color-border);
+  border-radius: 2px;
+}
+
+.guided-prayer-progress span {
+  display: block;
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: 2px;
+  transform-origin: left center;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.guided-prayer-mystery {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-top: 1.4rem;
+  text-align: center;
+}
+
+.guided-prayer-mystery-number {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.guided-prayer-mystery-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 1.1rem + 1vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+/* Beads on an arc */
+.guided-prayer-beads {
+  position: relative;
+  height: 92px;
+  margin: 1rem 0.25rem 0;
+}
+
+.guided-prayer-beads--empty {
+  height: 1rem;
+}
+
+.guided-bead {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  translate: -50% -50%;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border-strong);
+  border-radius: 50%;
+  transition: background-color 0.35s ease, border-color 0.35s ease, scale 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease;
+}
+
+.guided-bead--large {
+  width: 21px;
+  height: 21px;
+}
+
+/* The cross: a small plus drawn with two bars */
+.guided-bead--cross {
+  width: 20px;
+  height: 24px;
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+
+.guided-bead--cross::before,
+.guided-bead--cross::after {
+  content: '';
+  position: absolute;
+  background: var(--color-border-strong);
+  border-radius: 2px;
+  transition: background-color 0.35s ease;
+}
+
+.guided-bead--cross::before {
+  left: 8px;
+  top: 0;
+  width: 4px;
+  height: 24px;
+}
+
+.guided-bead--cross::after {
+  left: 2px;
+  top: 6px;
+  width: 16px;
+  height: 4px;
+}
+
+.guided-bead--done {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.guided-bead--current {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  scale: 1.45;
+  box-shadow: 0 0 0 5px rgba(var(--color-primary-rgb), 0.2);
+}
+
+.guided-bead--cross.guided-bead--done,
+.guided-bead--cross.guided-bead--current {
+  background: none;
+  box-shadow: none;
+}
+
+.guided-bead--cross.guided-bead--done::before,
+.guided-bead--cross.guided-bead--done::after,
+.guided-bead--cross.guided-bead--current::before,
+.guided-bead--cross.guided-bead--current::after {
+  background: var(--color-primary);
+}
+
+/* Prayer card */
+.guided-prayer-card {
+  margin-top: 0.6rem;
+  padding: 1.5rem 1.4rem 1.6rem;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  animation: guided-step-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.guided-prayer-card--tappable {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes guided-step-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.guided-prayer-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.guided-prayer-counter {
+  font-size: 0.9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.guided-prayer-text {
+  font-family: var(--font-reading);
+  font-size: calc(1.25rem * var(--content-reading-scale, 1));
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.guided-prayer-tap-hint {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .guided-prayer-tap-hint {
+    display: none;
+  }
+}
+
+/* Bottom controls */
+.guided-prayer-controls {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  padding: 0.75rem max(1rem, env(safe-area-inset-right)) max(0.9rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  background: color-mix(in srgb, var(--color-bg) 90%, transparent);
+  border-top: var(--border-width) solid var(--color-border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.guided-prayer-controls-inner {
+  display: flex;
+  gap: 0.6rem;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.guided-prayer-prev {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 56px;
+  min-height: 56px;
+  font-size: 1.25rem;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.guided-prayer-prev:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.guided-prayer-prev:focus-visible {
+  outline: 3px solid rgba(var(--color-primary-rgb), 0.45);
+  outline-offset: 2px;
+}
+
+.guided-prayer-next {
+  flex: 1;
+  min-height: 56px;
+  font-size: 1.05rem;
+}
+
+.guided-prayer-keys {
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+/* Optional endings (rosary) sit between the card and the controls */
+.guided-prayer .rosary-optional-endings {
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 700px) {
+  .guided-prayer-card {
+    padding: 2rem 2.2rem 2.2rem;
+  }
+
+  .guided-prayer-beads {
+    height: 110px;
+  }
+}
