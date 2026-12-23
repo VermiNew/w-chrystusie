@@ -10,9 +10,10 @@
  * excerpts). The full text is loaded per entry when it is opened, and for the
  * whole collection only when somebody types in the list search.
  */
+import { LuArrowLeft, LuChevronDown, LuChevronLeft, LuChevronRight, LuClock, LuCopyright, LuTrash2, LuX } from 'react-icons/lu'
+import { StarFilledIcon } from './AppIcons'
 import { useMemo, useEffect, useState, type CSSProperties, type ReactNode } from 'react'
 import { useLocation, useParams, Link } from 'react-router-dom'
-import { FaArrowLeft, FaChevronDown, FaChevronLeft, FaChevronRight, FaClock, FaCopyright, FaStar, FaTrash, FaXmark } from 'react-icons/fa6'
 import Markdown from 'react-markdown'
 import type { MarkdownEntry } from '../data/markdown'
 import type { ContentCatalogEntry } from '../data/contentCatalog'
@@ -265,7 +266,7 @@ export default function ContentCollectionPage({
       return (
         <div className="page content-detail-page content-detail-loading" aria-busy={!entryFailed}>
           <Link to={basePath} className="back-button" onClick={prepareListReturn}>
-            <FaArrowLeft /> Powrót do listy
+            <LuArrowLeft /> Powrót do listy
           </Link>
           <h1>{selected.title}</h1>
           <p className="content-detail-status" role="status">
@@ -278,7 +279,7 @@ export default function ContentCollectionPage({
     return (
       <div className="page content-detail-page">
         <Link to={basePath} className="back-button" onClick={prepareListReturn}>
-          <FaArrowLeft /> Powrót do listy
+          <LuArrowLeft /> Powrót do listy
         </Link>
         <nav className="content-breadcrumb" aria-label="Okruszki">
           <Link to={basePath} onClick={prepareListReturn}>{labels.title}</Link>
@@ -301,7 +302,7 @@ export default function ContentCollectionPage({
         )}
         {entry.rightsStatus === 'permission-required' ? (
           <aside className="psalms-rights-notice content-rights-notice">
-            <FaCopyright aria-hidden="true" />
+            <LuCopyright aria-hidden="true" />
             <div>
               <h2>Tekst chroniony prawem autorskim</h2>
               <p>
@@ -321,7 +322,7 @@ export default function ContentCollectionPage({
         <nav className="content-sibling-nav" aria-label={labels.siblingNav}>
           {previousItem ? (
             <Link to={getItemPath(previousItem)}>
-              <FaChevronLeft />
+              <LuChevronLeft />
               <span className="content-sibling-copy">
                 <small>Poprzednia</small>
                 <span>{previousItem.title}</span>
@@ -334,7 +335,7 @@ export default function ContentCollectionPage({
                 <small>Następna</small>
                 <span>{nextItem.title}</span>
               </span>
-              <FaChevronRight />
+              <LuChevronRight />
             </Link>
           )}
         </nav>
@@ -349,7 +350,7 @@ export default function ContentCollectionPage({
       {listIntro}
       {favoriteItems.length > 0 && (
         <details className="prayer-category saved-content-category">
-          <summary className="prayer-category-title"><FaStar aria-hidden="true" /> Ulubione <span>({favoriteItems.length})</span></summary>
+          <summary className="prayer-category-title"><StarFilledIcon aria-hidden="true" /> Ulubione <span>({favoriteItems.length})</span></summary>
           <ul className={listClassName}>
             {favoriteItems.map((item) => (
               <li key={item.id} className="saved-content-item">
@@ -361,7 +362,7 @@ export default function ContentCollectionPage({
                   title="Usuń z ulubionych"
                   onClick={() => setFavoriteToRemove(item)}
                 >
-                  <FaXmark aria-hidden="true" />
+                  <LuX aria-hidden="true" />
                 </button>
               </li>
             ))}
@@ -370,7 +371,7 @@ export default function ContentCollectionPage({
       )}
       {recentItems.length > 0 && (
         <details className="prayer-category saved-content-category">
-          <summary className="prayer-category-title"><FaClock className="saved-content-recent-icon" aria-hidden="true" /> Ostatnio otwierane <span>({recentItems.length})</span></summary>
+          <summary className="prayer-category-title"><LuClock className="saved-content-recent-icon" aria-hidden="true" /> Ostatnio otwierane <span>({recentItems.length})</span></summary>
           <ul className={listClassName}>
             {recentItems.map((item) => (
               <li key={item.id}>
@@ -379,7 +380,7 @@ export default function ContentCollectionPage({
             ))}
           </ul>
           <button type="button" className="saved-content-clear" onClick={() => setClearHistoryOpen(true)}>
-            <FaTrash aria-hidden="true" /> Wyczyść historię
+            <LuTrash2 aria-hidden="true" /> Wyczyść historię
           </button>
         </details>
       )}
@@ -424,7 +425,7 @@ export default function ContentCollectionPage({
               ))}
               <option value={fallbackCategory}>{fallbackCategory}</option>
             </select>
-            <FaChevronDown aria-hidden="true" />
+            <LuChevronDown aria-hidden="true" />
           </span>
         </label>
       </div>

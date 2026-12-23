@@ -1,3 +1,4 @@
+import { LuStar } from 'react-icons/lu'
 import type { SVGProps } from 'react'
 
 /** Rosary icon in the line style of the Lucide set (there is no rosary in Lucide). */
@@ -33,4 +34,9 @@ export function CrossMark(props: SVGProps<SVGSVGElement>) {
       <path d="M8 1.5v19M2.5 7h11" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
     </svg>
   )
+}
+
+/** Filled star (Lucide draws outlines only): marks a favourite that is saved. */
+export function StarFilledIcon(props: SVGProps<SVGSVGElement>) {
+  return <LuStar fill="currentColor" {...props} />
 }

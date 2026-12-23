@@ -1,6 +1,5 @@
+import { LuArrowLeft, LuArrowRight, LuCheck, LuChevronDown, LuChevronRight, LuExternalLink } from 'react-icons/lu'
 import { useState, useMemo, useEffect, useCallback } from 'react'
-import { FaArrowLeft, FaArrowRight, FaArrowUpRightFromSquare, FaCheck, FaChevronDown } from 'react-icons/fa6'
-import { LuArrowRight, LuChevronRight } from 'react-icons/lu'
 import Markdown from 'react-markdown'
 import {
   mysterySets,
@@ -293,7 +292,7 @@ export default function RosaryPage() {
                 <strong>Modlitwy różańcowe</strong>
                 <small>Pełne teksty modlitw odmawianych przy Różańcu</small>
               </span>
-              <FaChevronDown aria-hidden="true" />
+              <LuChevronDown aria-hidden="true" />
             </summary>
             <div className="rosary-reference-content">
               <dl className="rosary-prayer-guide">
@@ -312,7 +311,7 @@ export default function RosaryPage() {
                 <strong>Piętnaście obietnic za odmawianie Różańca Świętego</strong>
                 <small>Tradycyjny przekaz przypisywany bł. Alanowi de la Roche</small>
               </span>
-              <FaChevronDown aria-hidden="true" />
+              <LuChevronDown aria-hidden="true" />
             </summary>
             <div className="rosary-reference-content rosary-promises">
               {rosaryPromisesIntroduction.map((paragraph) => (
@@ -327,7 +326,7 @@ export default function RosaryPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Źródło: Modlitwa7 <FaArrowUpRightFromSquare aria-hidden="true" />
+                Źródło: Modlitwa7 <LuExternalLink aria-hidden="true" />
               </a>
             </div>
           </details>
@@ -348,7 +347,7 @@ export default function RosaryPage() {
             window.scrollTo(0, 0)
           }}
         >
-          <FaArrowLeft aria-hidden="true" /> {endingIndex > 0 ? 'Wróć do poprzedniej modlitwy' : 'Wróć do ostatniego kroku'}
+          <LuArrowLeft aria-hidden="true" /> {endingIndex > 0 ? 'Wróć do poprzedniej modlitwy' : 'Wróć do ostatniego kroku'}
         </button>
         <div className="prayer-sequence-text-size">
           <ContentFontSizeControl />
@@ -362,7 +361,7 @@ export default function RosaryPage() {
         </div>
         {ending.prayer.source && (
           <a className="source-link" href={ending.prayer.source} target="_blank" rel="noopener noreferrer">
-            Źródło <FaArrowUpRightFromSquare aria-hidden="true" />
+            Źródło <LuExternalLink aria-hidden="true" />
           </a>
         )}
         {nextEnding ? (
@@ -374,11 +373,11 @@ export default function RosaryPage() {
               window.scrollTo(0, 0)
             }}
           >
-            Dalej: {nextEnding.label} <FaArrowRight aria-hidden="true" />
+            Dalej: {nextEnding.label} <LuArrowRight aria-hidden="true" />
           </button>
         ) : (
           <button className="optional-rosary-ending-complete" onClick={complete}>
-            <FaCheck aria-hidden="true" /> Zakończ różaniec
+            <LuCheck aria-hidden="true" /> Zakończ różaniec
           </button>
         )}
       </div>

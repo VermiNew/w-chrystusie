@@ -1,4 +1,4 @@
-import { FaArrowRotateLeft, FaMinus, FaPlus } from 'react-icons/fa6'
+import { LuMinus, LuPlus, LuRotateCcw } from 'react-icons/lu'
 import { setThemePreference, useThemePreference, type ThemePreference } from '../data/useTheme'
 import {
   DEFAULT_FONT_SIZE,
@@ -53,7 +53,7 @@ export default function AppearanceSettings() {
             disabled={fontSize <= MIN_FONT_SIZE}
             onClick={() => setContentFontSize(fontSize - FONT_SIZE_STEP)}
           >
-            <FaMinus aria-hidden="true" />
+            <LuMinus aria-hidden="true" />
           </button>
           <output aria-live="polite">{fontSize}%</output>
           <button
@@ -62,7 +62,7 @@ export default function AppearanceSettings() {
             disabled={fontSize >= MAX_FONT_SIZE}
             onClick={() => setContentFontSize(fontSize + FONT_SIZE_STEP)}
           >
-            <FaPlus aria-hidden="true" />
+            <LuPlus aria-hidden="true" />
           </button>
           {fontSize !== DEFAULT_FONT_SIZE && (
             <button
@@ -72,7 +72,7 @@ export default function AppearanceSettings() {
               title="Przywróć 100%"
               onClick={() => setContentFontSize(DEFAULT_FONT_SIZE)}
             >
-              <FaArrowRotateLeft aria-hidden="true" />
+              <LuRotateCcw aria-hidden="true" />
             </button>
           )}
         </div>

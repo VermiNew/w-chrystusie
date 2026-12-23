@@ -1,6 +1,6 @@
+import { LuHistory, LuKeyboard, LuX } from 'react-icons/lu'
 import { Fragment, useEffect, useState, useMemo, useRef, type KeyboardEventHandler, type ReactNode, type Ref } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { FaClockRotateLeft, FaKeyboard, FaXmark } from 'react-icons/fa6'
 import { prayers } from '../data/prayers'
 import { songs } from '../data/songs'
 import { psalms } from '../data/psalms'
@@ -430,12 +430,12 @@ export default function SearchPage() {
         </label>
       </div>
       {!query.trim() && (
-        <p className="search-hint"><FaKeyboard /> Naciśnij <kbd>/</kbd> z dowolnej strony, aby szybko przejść do wyszukiwania.</p>
+        <p className="search-hint"><LuKeyboard /> Naciśnij <kbd>/</kbd> z dowolnej strony, aby szybko przejść do wyszukiwania.</p>
       )}
       {!query.trim() && history.length > 0 && (
         <section className="search-history" aria-labelledby="search-history-title">
           <div className="search-history-header">
-            <h2 id="search-history-title"><FaClockRotateLeft aria-hidden="true" /> Ostatnio szukane</h2>
+            <h2 id="search-history-title"><LuHistory aria-hidden="true" /> Ostatnio szukane</h2>
             <button type="button" className="search-history-clear" onClick={() => setHistory(clearSearchHistory())}>
               Wyczyść
             </button>
@@ -453,7 +453,7 @@ export default function SearchPage() {
                   title="Usuń z historii"
                   onClick={() => setHistory(removeSearchHistory(phrase))}
                 >
-                  <FaXmark aria-hidden="true" />
+                  <LuX aria-hidden="true" />
                 </button>
               </li>
             ))}

@@ -1,5 +1,5 @@
+import { LuArrowLeft, LuRotateCw } from 'react-icons/lu'
 import { Component, type ErrorInfo, type ReactNode } from 'react'
-import { FaArrowLeft, FaArrowRotateRight } from 'react-icons/fa6'
 
 interface Props {
   children: ReactNode
@@ -43,9 +43,9 @@ export default class ErrorBoundary extends Component<Props, State> {
         </p>
         <p>
           {/* Plain links force a full reload, which also picks up a fresh app version. */}
-          <a href={window.location.href} className="not-found-link"><FaArrowRotateRight /> Odśwież stronę</a>
+          <a href={window.location.href} className="not-found-link"><LuRotateCw /> Odśwież stronę</a>
         </p>
-        <a href="/" className="not-found-link"><FaArrowLeft /> Wróć na stronę główną</a>
+        <a href="/" className="not-found-link"><LuArrowLeft /> Wróć na stronę główną</a>
       </div>
     )
   }
