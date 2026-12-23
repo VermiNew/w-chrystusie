@@ -10,7 +10,7 @@
  * excerpts). The full text is loaded per entry when it is opened, and for the
  * whole collection only when somebody types in the list search.
  */
-import { LuArrowLeft, LuChevronDown, LuChevronLeft, LuChevronRight, LuClock, LuCopyright, LuTrash2, LuX } from 'react-icons/lu'
+import { LuArrowLeft, LuChevronDown, LuChevronLeft, LuChevronRight, LuClock, LuCopyright, LuFlag, LuTrash2, LuX } from 'react-icons/lu'
 import { StarFilledIcon } from './AppIcons'
 import { useMemo, useEffect, useState, type CSSProperties, type ReactNode } from 'react'
 import { useLocation, useParams, Link } from 'react-router-dom'
@@ -21,6 +21,7 @@ import ReadingModeToggle from './ReadingModeToggle'
 import { useContentLibrary, type ContentKind } from '../hooks/useContentLibrary'
 import ConfirmDialog from './ConfirmDialog'
 import SourceAttributionLink from './SourceAttributionLink'
+import ReportContentDialog from './ReportContentDialog'
 import { normalizeSearchText } from '../data/searchText'
 import { pluralPl } from '../data/plural'
 import NotFoundPage from '../pages/NotFoundPage'
@@ -135,6 +136,7 @@ export default function ContentCollectionPage({
   const [favoriteToRemove, setFavoriteToRemove] = useState<ListEntry | null>(null)
   const [loadedEntry, setLoadedEntry] = useState<MarkdownEntry | null>(null)
   const [entryFailed, setEntryFailed] = useState(false)
+  const [reportOpen, setReportOpen] = useState(false)
   const [fullEntries, setFullEntries] = useState<readonly MarkdownEntry[] | null>(null)
   const [clearHistoryOpen, setClearHistoryOpen] = useState(false)
   const [returnCategory] = useState(() => readStorage(categoryKey, 'session'))
@@ -313,9 +315,13 @@ export default function ContentCollectionPage({
             <Markdown>{entry.body}</Markdown>
           </div>
         )}
-        {entry.source && (
-          <SourceAttributionLink url={entry.source} />
-        )}
+        <div className="content-entry-footer">
+          {entry.source && <SourceAttributionLink url={entry.source} />}
+          <button type="button" className="content-report-button" onClick={() => setReportOpen(true)}>
+            <LuFlag aria-hidden="true" /> Zgłoś problem
+          </button>
+        </div>
+        <ReportContentDialog open={reportOpen} title={selected.title} onClose={() => setReportOpen(false)} />
         <nav className="content-sibling-nav" aria-label={labels.siblingNav}>
           {previousItem ? (
             <Link to={getItemPath(previousItem)}>
