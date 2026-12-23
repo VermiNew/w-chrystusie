@@ -49,3 +49,34 @@
 :root[data-theme='sepia-dark'] ::highlight(speech-word) {
   background-color: rgba(var(--color-primary-rgb), 0.5);
 }
+
+/* Main call-to-action button, in the accent colour */
+.button-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding: 0 1.5rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--color-on-primary);
+  background: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: filter 0.2s, transform 0.15s;
+}
+
+.button-primary:hover {
+  filter: brightness(1.08);
+}
+
+.button-primary:active {
+  transform: scale(0.98);
+}
+
+.button-primary:focus-visible {
+  outline: 3px solid rgba(var(--color-primary-rgb), 0.45);
+  outline-offset: 3px;
+}
