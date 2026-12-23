@@ -236,27 +236,13 @@
   }
 }
 
-@keyframes content-fade-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+/* Kept empty on purpose: content no longer slides or fades in piece by piece (the page
+   appeared to assemble itself). The whole page fades in once (page-fade-in in page.css). */
+@keyframes content-fade-in {}
 
-@keyframes list-item-in {
-  from {
-    opacity: 0;
-    transform: translateY(12px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
+/* Kept empty on purpose: content no longer slides or fades in piece by piece (the page
+   appeared to assemble itself). The whole page fades in once (page-fade-in in page.css). */
+@keyframes list-item-in {}
 
 /* Staggered entry delays for list items. Items 1–8 get individual delays;
    items 9+ share the last delay value to cap the total wait time. */
@@ -298,7 +284,6 @@
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: 8px;
-  animation: tile-slide-left 0.5s ease 0.3s both;
 }
 
 .liturgy-today-heading {
