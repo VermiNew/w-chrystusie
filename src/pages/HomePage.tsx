@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { LuArrowRight, LuChevronRight, LuSparkles, LuStar } from 'react-icons/lu'
+import { LuChevronRight, LuStar } from 'react-icons/lu'
 import { getIndexPrayerOfDay, prayerIndex, songIndex } from '../data/contentIndex'
 import { getHourForTime, hourNames, type HourId } from '../data/breviaryHours'
 import { colorNames, getLiturgicalDay, getNextCelebration } from '../data/liturgicalCalendar'
@@ -146,21 +146,18 @@ export default function HomePage() {
       <div className="home-layout">
         <div className="home-main">
           <section className="home-now" aria-labelledby="home-now-title">
-            <p className="home-now-time">{suggestion.time}</p>
             <h2 id="home-now-title" className="home-now-title">{suggestion.title}</h2>
-            <p className="home-now-note">{suggestion.note}</p>
+            <p className="home-now-note">{suggestion.time} · {suggestion.note}</p>
             <Link to={suggestion.to} className="button-primary home-now-action">
               {suggestion.action}
-              <LuArrowRight aria-hidden="true" />
             </Link>
           </section>
 
           {showContinue && (
             <Link className="home-continue" to={continueTarget.path}>
-              <span className="home-continue-icon"><LuSparkles aria-hidden="true" /></span>
               <span className="home-row-text">
-                <small>{continueTarget.label}</small>
                 <strong>{continueTarget.title}</strong>
+                <small>{continueTarget.label}</small>
               </span>
               <LuChevronRight className="home-row-chevron" aria-hidden="true" />
             </Link>
@@ -173,8 +170,8 @@ export default function HomePage() {
                 <li key={item.path}>
                   <Link to={item.path} className="home-row">
                     <span className="home-row-text">
-                      <small>{item.label}</small>
                       <strong>{item.title}</strong>
+                      <small>{item.label}</small>
                     </span>
                     <LuChevronRight className="home-row-chevron" aria-hidden="true" />
                   </Link>
@@ -208,8 +205,8 @@ export default function HomePage() {
               <Link to="/kalendarz" className="home-row">
                 <span className={`liturgy-color liturgy-color--${next.day.color}`} aria-hidden="true" />
                 <span className="home-row-text">
-                  <small>{formatShortDay(next.date)}</small>
                   <strong>{next.day.title}</strong>
+                  <small>{formatShortDay(next.date)}</small>
                 </span>
                 <LuChevronRight className="home-row-chevron" aria-hidden="true" />
               </Link>

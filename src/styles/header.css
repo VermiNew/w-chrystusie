@@ -4,10 +4,8 @@
   position: sticky;
   top: 0;
   z-index: 30;
-  background: color-mix(in srgb, var(--color-bg) 88%, transparent);
+  background: var(--color-bg);
   border-bottom: var(--border-width) solid var(--color-border);
-  backdrop-filter: saturate(1.4) blur(14px);
-  -webkit-backdrop-filter: saturate(1.4) blur(14px);
 }
 
 .header-bar {
@@ -25,7 +23,7 @@
   align-items: center;
   gap: 0.55rem;
   flex-shrink: 0;
-  font-family: var(--font-heading);
+  font-family: var(--font-title);
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--color-text);
@@ -152,10 +150,8 @@
   grid-template-columns: repeat(5, minmax(0, 1fr));
   height: var(--tabbar-height);
   padding: 4px max(0.4rem, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(0.4rem, env(safe-area-inset-left));
-  background: color-mix(in srgb, var(--color-surface) 92%, transparent);
+  background: var(--color-surface);
   border-top: var(--border-width) solid var(--color-border);
-  backdrop-filter: saturate(1.4) blur(14px);
-  -webkit-backdrop-filter: saturate(1.4) blur(14px);
 }
 
 .tabbar-item {

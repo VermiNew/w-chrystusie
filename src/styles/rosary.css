@@ -553,28 +553,18 @@
   background: var(--color-surface);
   border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-}
-
-.rosary-today::before {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto;
-  height: 5px;
-  background: var(--color-primary);
-}
-
-.rosary-today-label {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
 }
 
 .rosary-today-title {
-  margin-top: 0.25rem;
   font-family: var(--font-heading);
-  font-size: clamp(1.5rem, 1.2rem + 1vw, 1.9rem);
-  font-weight: 600;
+  font-size: clamp(1.4rem, 1.15rem + 0.9vw, 1.75rem);
+  font-weight: 700;
+}
+
+.rosary-today-label {
+  margin-top: 0.2rem;
+  color: var(--color-text-muted);
 }
 
 .rosary-today-mysteries {
@@ -657,9 +647,8 @@
 }
 
 .rosary-other-text strong {
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  font-weight: 600;
+  font-size: 1.02rem;
+  font-weight: 700;
 }
 
 .rosary-other-text small {
