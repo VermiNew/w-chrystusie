@@ -1,0 +1,88 @@
+/* "Wesprzyj projekt" page */
+
+.support-card {
+  max-width: 34rem;
+  padding: 1.35rem;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.support-card h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.support-amount {
+  margin: 0 0 0.75rem;
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+}
+
+.support-amount strong {
+  color: var(--color-text);
+  font-family: var(--font-title);
+  font-size: 1.9rem;
+  font-weight: 600;
+}
+
+/* Progress bar drawn in the app's style */
+.support-progress {
+  height: 0.75rem;
+  overflow: hidden;
+  background: rgba(var(--color-primary-rgb), 0.14);
+  border-radius: 999px;
+}
+
+.support-progress span {
+  display: block;
+  height: 100%;
+  min-width: 0;
+  background: var(--color-primary);
+  border-radius: inherit;
+  transition: width 0.6s ease;
+}
+
+.support-updated {
+  margin: 0.6rem 0 1.1rem;
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+}
+
+.support-button {
+  width: 100%;
+  text-decoration: none;
+}
+
+.support-button-external {
+  opacity: 0.75;
+}
+
+.support-soon {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+}
+
+.support-other {
+  max-width: 34rem;
+  margin-top: 2rem;
+}
+
+.support-other h2 {
+  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+}
+
+.support-other p {
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.support-inline-icon {
+  vertical-align: -0.12em;
+}

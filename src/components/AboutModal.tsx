@@ -1,9 +1,9 @@
-import { LuCloudDownload, LuDatabase, LuGithub, LuGlobe, LuHeart, LuInfo, LuLink, LuMegaphone, LuMusic, LuX } from 'react-icons/lu'
+import { LuCloudDownload, LuDatabase, LuGithub, LuGlobe, LuHeart, LuInfo, LuLink, LuX } from 'react-icons/lu'
 import { CrossMark } from './AppIcons'
 import { useEffect, useId, useRef, useState, useCallback } from 'react'
 import { Link } from 'react-router-dom'
 import { contentCounts } from '../data/contentCounts'
-import { announcements } from '../data/announcements'
+import { support } from '../data/support'
 import { useFocusTrap } from '../hooks/useFocusTrap'
 import { useSwipeToClose } from '../hooks/useSwipeToClose'
 import DataBackup from './DataBackup'
@@ -153,40 +153,25 @@ export default function AboutModal({ open, onClose }: Props) {
               <p className="about-desc">
                 Polska katolicka aplikacja — modlitwy, Pismo Święte, Liturgia Godzin,
                 pieśni kościelne, różaniec i koronka w jednym miejscu. Działa także bez internetu.
+                W bazie jest {contentCounts.prayers} modlitw i {contentCounts.songs} pieśni.
               </p>
 
               <section className="about-free" aria-labelledby={`${baseId}-free`}>
                 <LuHeart className="about-free-icon" aria-hidden="true" />
                 <div>
-                  <h3 id={`${baseId}-free`}>Zawsze w pełni darmowa</h3>
+                  <h3 id={`${baseId}-free`}>Darmowa i bez reklam</h3>
                   <p>
-                    Ta aplikacja jest i zawsze będzie bezpłatna — bez reklam, bez płatnych
-                    funkcji, bez kont i bez śledzenia. Modlitwa nie ma ceny.
+                    Nie trzeba zakładać konta, a aplikacja nie zbiera danych o tym, co czytasz.
+                    Utrzymanie strony kosztuje {support.goal} zł rocznie.{' '}
+                    <Link to="/wesprzyj" onClick={handleClose}>Wesprzyj projekt</Link>
                   </p>
                 </div>
               </section>
 
-              <div className="about-stats">
-                <div className="about-stat">
-                  <CrossMark className="about-stat-icon" aria-hidden="true" />
-                  <span className="about-stat-value">{contentCounts.prayers}</span>
-                  <span className="about-stat-label">modlitw</span>
-                </div>
-                <div className="about-stat">
-                  <LuMusic className="about-stat-icon" aria-hidden="true" />
-                  <span className="about-stat-value">{contentCounts.songs}</span>
-                  <span className="about-stat-label">pieśni</span>
-                </div>
-                <div className="about-stat">
-                  <LuMegaphone className="about-stat-icon" aria-hidden="true" />
-                  <span className="about-stat-value">{announcements.length}</span>
-                  <span className="about-stat-label">ogłoszeń</span>
-                </div>
-              </div>
 
               <blockquote className="about-quote">
-                <p>„Proście, a będzie wam dane; szukajcie, a znajdziecie; kołaczcie, a otworzą wam.”</p>
-                <cite>Mt 7,7–8</cite>
+                <p>„Proście, a będzie wam dano; szukajcie, a najdziecie; kołaczcie, a będzie wam otworzono.”</p>
+                <cite>Mt 7,7 (przekład ks. Jakuba Wujka)</cite>
               </blockquote>
 
               <section className="about-greeting" aria-labelledby={`${baseId}-greeting`}>
