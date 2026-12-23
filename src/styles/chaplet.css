@@ -7,7 +7,7 @@
 .prayer-sequence-controls {
   position: fixed;
   left: 50%;
-  bottom: 0;
+  bottom: var(--tabbar-height);
   z-index: 15;
   width: min(calc(100% - 4rem), 55ch);
   padding: 0.5rem 0 max(0.75rem, env(safe-area-inset-bottom));
