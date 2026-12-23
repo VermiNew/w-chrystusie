@@ -12,7 +12,7 @@ import { setAccessibilityMode, setLiturgicalAccent, useAppearance } from '../dat
 import { colorNames } from '../data/liturgicalCalendar'
 
 const THEME_OPTIONS: { value: ThemePreference; label: string }[] = [
-  { value: 'system', label: 'Jak w telefonie' },
+  { value: 'system', label: 'Automatycznie' },
   { value: 'light', label: 'Jasny' },
   { value: 'dark', label: 'Ciemny' },
   { value: 'sepia', label: 'Czytanie jasne' },
@@ -88,7 +88,7 @@ export default function AppearanceSettings() {
         <span className="appearance-switch-text">
           <span className="appearance-switch-label">Kolor okresu liturgicznego</span>
           <span className="appearance-switch-desc">
-            Akcent jak kolor szat dnia, dziś: {colorNames[appearance.todayColor]}
+            Kolor przycisków i wyróżnień zmienia się z okresem liturgicznym. Dziś: {colorNames[appearance.todayColor]}
           </span>
         </span>
         <span className={`reminders-toggle${appearance.liturgicalAccent ? ' reminders-toggle--on' : ''}`} aria-hidden="true">

@@ -36,7 +36,7 @@ const prayerTypes = [
 const otherPrayersType = 'Modlitwy'
 
 const types = {
-  label: 'Rodzaj modlitwy',
+  label: 'Rodzaj',
   typeOrder: [...prayerTypes.map(({ type }) => type), otherPrayersType],
   getType: (prayer: ContentCatalogEntry) => prayerTypes.find(({ prefixes }) => prefixes.some(
     (prefix) => prayer.title === prefix || prayer.title.startsWith(`${prefix} `),

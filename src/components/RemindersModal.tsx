@@ -219,7 +219,7 @@ export default function RemindersModal({ open, onClose }: Props) {
 
         <h3 className="appearance-settings-title">Przypomnienia</h3>
         <p className="reminders-dialog-desc">
-          Włącz przypomnienia, które pojawią się na ekranie gdy aplikacja jest otwarta.
+          Przypomnienie pojawi się o wybranej godzinie, gdy aplikacja jest otwarta.
         </p>
 
         <div className="reminders-bulk-actions">
@@ -233,7 +233,7 @@ export default function RemindersModal({ open, onClose }: Props) {
             className="reminders-bulk-btn reminders-bulk-btn--reset"
             onClick={resetAll}
           >
-            <LuRotateCcw /> Resetuj
+            <LuRotateCcw /> Przywróć domyślne
           </button>
         </div>
 
@@ -344,7 +344,7 @@ export default function RemindersModal({ open, onClose }: Props) {
         </ul>
 
         <p className="reminders-dialog-note">
-          <LuInfo /> Przypomnienia lokalne działają gdy aplikacja jest otwarta. Powiadomienia przeglądarki używają service workera w PWA, a gdy aplikacja jest całkowicie zamknięta, wymagają Web Push z serwerem.
+          <LuInfo /> Przypomnienia działają, gdy aplikacja jest otwarta, także w tle na innej karcie. Po jej zamknięciu się nie pojawią.
         </p>
       </div>
     </dialog>

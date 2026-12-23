@@ -385,7 +385,8 @@ export default function ContentCollectionPage({
         </details>
       )}
       {types && (
-        <div className="list-type-filter" role="group" aria-label={types.label}>
+        <div className="list-type-filter" role="group" aria-labelledby="list-type-label">
+          <span className="list-type-label" id="list-type-label">{types.label}</span>
           {['all', ...types.typeOrder].map((type) => {
             const count = type === 'all' ? items.length : typeCounts.get(type) ?? 0
             if (count === 0) return null
@@ -416,10 +417,10 @@ export default function ContentCollectionPage({
           />
         </label>
         <label>
-          Kategoria
+          Temat
           <span className="list-filter-select">
             <select value={selectedCategory} onChange={(event) => setSelectedCategory(event.target.value)}>
-              <option value="all">Wszystkie kategorie</option>
+              <option value="all">Wszystkie tematy</option>
               {categoryOrder.map((category) => (
                 <option key={category} value={category}>{category}</option>
               ))}

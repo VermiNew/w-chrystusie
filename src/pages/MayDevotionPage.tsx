@@ -1,4 +1,4 @@
-import { LuArrowLeft, LuChurch, LuHeart } from 'react-icons/lu'
+import { LuChurch, LuHeart } from 'react-icons/lu'
 import { Link } from 'react-router-dom'
 import Markdown from 'react-markdown'
 import { parseMarkdown } from '../data/markdown'
@@ -15,7 +15,6 @@ export default function MayDevotionPage() {
 
   return (
     <div className="page">
-      <Link to="/" className="back-button"><LuArrowLeft /> Strona główna</Link>
       <h1>Nabożeństwo Majowe</h1>
       <p className="page-lead">
         Maj jest miesiącem szczególnie poświęconym <strong>Najświętszej Maryi Pannie</strong>.

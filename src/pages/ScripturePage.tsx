@@ -74,9 +74,9 @@ export default function ScripturePage() {
     <div className="page">
       <h1>Pismo Święte</h1>
       <p className="scripture-copyright">
-        Katolicki kanon 73 ksiąg. Teksty udostępniane są kolejno w historycznym przekładzie Jakuba Wujka; zielony pasek pokazuje przeczytaną część rozdziału i całej księgi.
+        73 księgi katolickiego kanonu w przekładzie ks. Jakuba Wujka. Pasek pod księgą pokazuje, ile już przeczytano.
       </p>
-      <p className="scripture-availability">Gotowe teksty: {readyBooks.length} z {scriptureCatalog.length} ksiąg</p>
+      <p className="scripture-availability">Dostępne: {readyBooks.length} z {scriptureCatalog.length} ksiąg</p>
       {favorites.length > 0 && (
         <details className="prayer-category saved-content-category" open>
           <summary className="prayer-category-title">

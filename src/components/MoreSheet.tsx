@@ -128,7 +128,7 @@ export default function MoreSheet({ open, unreadAnnouncements, onClose, onOpenSe
         <div className="more-sheet-actions">
           <button type="button" className="more-sheet-action" onClick={() => { closeNow(); onOpenSettings() }}>
             <LuSlidersHorizontal aria-hidden="true" />
-            <span>Wygląd i przypomnienia</span>
+            <span>Ustawienia</span>
           </button>
           <button type="button" className="more-sheet-action" onClick={() => { closeNow(); onOpenAbout() }}>
             <LuInfo aria-hidden="true" />

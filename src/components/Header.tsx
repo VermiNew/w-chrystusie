@@ -73,8 +73,8 @@ export default function Header() {
               type="button"
               className="icon-button header-settings"
               onClick={() => setRemindersOpen(true)}
-              aria-label="Wygląd i przypomnienia"
-              title="Wygląd i przypomnienia"
+              aria-label="Ustawienia"
+              title="Ustawienia"
             >
               <LuSlidersHorizontal aria-hidden="true" />
               {hasReminders && <span className="header-settings-dot" aria-hidden="true" />}

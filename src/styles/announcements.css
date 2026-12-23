@@ -21,21 +21,17 @@
 
 .announcement-card {
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
   overflow: hidden;
   animation: list-item-in 0.35s ease both;
 }
 
 .announcement-card--pinned {
-  border-color: var(--color-primary);
-  border-width: 1.5px;
-}
-
-.announcement-card--unread {
-  background: color-mix(in srgb, var(--color-hover-bg) 50%, var(--color-surface));
   border-color: var(--color-hover-border);
 }
+
+/* Unread is shown by the red dot alone: with many new items, tinted cards would all look alike. */
 
 .announcement-unread-dot {
   width: 7px;

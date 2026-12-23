@@ -15,8 +15,6 @@
   color: var(--color-primary);
   font-size: 0.76rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .sources-eyebrow {
@@ -101,8 +99,6 @@
   color: var(--color-primary);
   font-size: 0.64rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   background: var(--color-hover-bg);
   border-radius: 4px;
 }
@@ -378,8 +374,6 @@
   color: var(--color-text-muted);
   font-size: 0.78rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
 }
 
 .prayer-completion h1 {

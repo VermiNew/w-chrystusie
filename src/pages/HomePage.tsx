@@ -67,31 +67,31 @@ interface NowSuggestion {
 function getNowSuggestion(now: Date, isEaster: boolean, rosaryName: string): NowSuggestion {
   const hour = now.getHours()
   const rosary: NowSuggestion = {
-    time: 'Różaniec na dziś',
-    title: rosaryName,
+    time: 'Dziś',
+    title: `Różaniec, ${rosaryName.toLowerCase()}`,
     note: 'Pięć dziesiątków, około 20 minut',
     to: '/rozaniec',
     action: 'Zacznij różaniec',
   }
 
   if (hour >= 5 && hour < 10) {
-    return { time: 'Rano', title: 'Jutrznia', note: 'Modlitwa Kościoła na początek dnia', to: hourPath('lauds'), action: 'Otwórz brewiarz' }
+    return { time: 'Rano', title: 'Jutrznia', note: 'Poranna modlitwa Kościoła', to: hourPath('lauds'), action: 'Otwórz brewiarz' }
   }
   if (hour === 12) {
     // In Eastertide the Regina Caeli is said in place of the Angelus.
     const id = isEaster && hasPrayer('Regina Caeli') ? 'Regina Caeli' : 'Anioł Pański'
     if (hasPrayer(id)) {
-      return { time: 'Południe', title: id, note: 'Modlitwa w samo południe', to: prayerPath(id), action: 'Módl się' }
+      return { time: 'Południe', title: id, note: 'Krótka modlitwa maryjna', to: prayerPath(id), action: 'Módl się' }
     }
   }
   if (hour === 15) {
-    return { time: 'Godzina 15:00', title: 'Koronka do Miłosierdzia Bożego', note: 'Godzina Miłosierdzia, około 10 minut', to: '/koronka', action: 'Zacznij koronkę' }
+    return { time: '15:00', title: 'Koronka do Miłosierdzia Bożego', note: 'Godzina Miłosierdzia, około 10 minut', to: '/koronka', action: 'Zacznij koronkę' }
   }
   if (hour >= 18 && hour < 21) {
-    return { time: 'Wieczorem', title: 'Nieszpory', note: 'Modlitwa Kościoła na wieczór', to: hourPath('vespers'), action: 'Otwórz brewiarz' }
+    return { time: 'Wieczór', title: 'Nieszpory', note: 'Wieczorna modlitwa Kościoła', to: hourPath('vespers'), action: 'Otwórz brewiarz' }
   }
   if (hour >= 21 || hour < 5) {
-    return { time: 'Przed snem', title: 'Kompleta', note: 'Ostatnia modlitwa dnia', to: hourPath('compline'), action: 'Otwórz brewiarz' }
+    return { time: 'Noc', title: 'Kompleta', note: 'Modlitwa przed snem', to: hourPath('compline'), action: 'Otwórz brewiarz' }
   }
   return rosary
 }
@@ -123,7 +123,7 @@ export default function HomePage() {
 
   const today: ContentTarget[] = [
     { path: prayerPath(prayerOfDay.id), label: 'Modlitwa dnia', title: prayerOfDay.title },
-    { path: hourPath(currentHour), label: 'Liturgia Godzin teraz', title: hourNames[currentHour] },
+    { path: hourPath(currentHour), label: 'Liturgia Godzin na tę porę', title: hourNames[currentHour] },
   ]
   if (suggestion.to !== '/rozaniec') {
     today.push({ path: '/rozaniec', label: 'Różaniec na dziś', title: rosarySet.name })
@@ -194,7 +194,7 @@ export default function HomePage() {
               </ul>
             ) : (
               <p className="home-empty">
-                <LuStar aria-hidden="true" /> Gwiazdka przy modlitwie lub pieśni doda ją tutaj.
+                <LuStar aria-hidden="true" /> Dotknij gwiazdki przy modlitwie lub pieśni, a pojawi się tutaj.
               </p>
             )}
           </section>

@@ -1,5 +1,4 @@
-import { LuArrowLeft, LuExternalLink, LuShoppingCart } from 'react-icons/lu'
-import { Link } from 'react-router-dom'
+import { LuExternalLink, LuShoppingCart } from 'react-icons/lu'
 import {
   contentSources,
   recommendedMaterials,
@@ -20,12 +19,7 @@ function formatVerificationDate(date: string) {
 export default function SourcesPage() {
   return (
     <div className="page sources-page">
-      <Link className="back-button" to="/">
-        <LuArrowLeft aria-hidden="true" /> Strona główna
-      </Link>
-
       <header className="sources-header">
-        <p className="sources-eyebrow">Transparentność treści</p>
         <h1>Źródła i materiały</h1>
         <p>
           Miejsca, z których korzystam przy opracowywaniu treści, oraz publikacje,
