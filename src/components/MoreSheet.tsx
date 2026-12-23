@@ -5,6 +5,7 @@ import {
   LuCalendarDays,
   LuFlower2,
   LuHandHeart,
+  LuHeart,
   LuInfo,
   LuLink,
   LuMegaphone,
@@ -35,6 +36,7 @@ const LINKS = [
   { to: '/nabozenstwo-majowe', label: 'Majówka', icon: LuFlower2 },
   { to: '/szukaj', label: 'Szukaj', icon: LuSearch },
   { to: '/zrodla', label: 'Źródła', icon: LuLink },
+  { to: '/wesprzyj', label: 'Wesprzyj projekt', icon: LuHeart },
 ]
 
 /** Bottom sheet behind the "Więcej" tab: the sections that do not fit in the tab bar, and settings. */

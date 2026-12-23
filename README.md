@@ -21,9 +21,12 @@ Serdeczne pozdrowienia dla Duszpasterstwa Akademickiego **Rotunda** prowadzonego
 - **Kalendarz liturgiczny** (`/kalendarz`) — miesiąc z kolorem szat i rangą każdego dnia, szczegóły wybranego dnia, lista uroczystości i świąt; liczony na urządzeniu, działa offline
 - **Ogłoszenia** — ogłoszenia z kategoriami i publikacją zaplanowaną na wskazany dzień
 - **Nabożeństwo majowe** i **Źródła i materiały**
+- **Wesprzyj projekt** (`/wesprzyj`) — roczny koszt utrzymania strony i pasek postępu zebranej kwoty
 - **Szukaj** — wyszukiwarka modlitw, pieśni, Pisma Świętego i ogłoszeń (skrót klawiszowy `/`, fraza zapisywana w adresie `?q=`)
 
 Dodatkowo: ulubione i ostatnio otwierane, przywracanie pozycji czytania, tryb skupienia, czytanie na głos (Web Speech API), przypomnienia o modlitwie, cztery motywy (jasny, ciemny, czytanie jasne, czytanie ciemne), kolor akcentu zgodny z kolorem szat liturgicznych dnia, tryb dostępności (większy tekst, wyraźne ramki, bez animacji) oraz działanie offline (service worker).
+
+Pod każdą modlitwą i pieśnią jest przycisk **Zgłoś problem**: czytelnik wybiera powód (błąd w tekście, brak autora lub źródła, naruszenie praw autorskich, inny), może dopisać opis, a aplikacja otwiera jego pocztę z gotową wiadomością na adres z `src/data/contact.ts` (albo kopiuje treść zgłoszenia). Aplikacja sama niczego nie wysyła.
 
 ## Uruchomienie
 
@@ -89,6 +92,8 @@ source: https://link-do-zrodla.pl
 
 Treść modlitwy.
 ```
+
+Wsparcie projektu ustawia się w `src/data/support.ts`: `url` (link do strony wpłat; pusty = brak przycisku), `goal` (roczny koszt w zł), `period` (rok), `collected` i `updatedAt`. Serwer nie liczy wpłat sam — po sprawdzeniu serwisu płatności wpisz zebraną kwotę i datę, a pasek na `/wesprzyj` pokaże dokładnie te liczby.
 
 Ogłoszenia mają dodatkowo pola `date` (dzień publikacji — wcześniej ogłoszenie jest ukryte), `pinned` i `category`.
 

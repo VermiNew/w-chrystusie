@@ -13,13 +13,14 @@ export const AnnouncementsPage = lazyPage(() => import('../pages/AnnouncementsPa
 export const MayDevotionPage = lazyPage(() => import('../pages/MayDevotionPage'))
 export const SearchPage = lazyPage(() => import('../pages/SearchPage'))
 export const SourcesPage = lazyPage(() => import('../pages/SourcesPage'))
+export const SupportPage = lazyPage(() => import('../pages/SupportPage'))
 export const CalendarPage = lazyPage(() => import('../pages/CalendarPage'))
 export const BreviaryPage = lazyPage(() => import('../pages/BreviaryPage'))
 export const NotFoundPage = lazyPage(() => import('../pages/NotFoundPage'))
 
 const ALL_PAGES = [
   HomePage, PrayersPage, ScripturePage, PsalmsPage, ScriptureBookPage, SongbookPage, RosaryPage, ChapletPage,
-  AnnouncementsPage, MayDevotionPage, SearchPage, SourcesPage, CalendarPage, BreviaryPage, NotFoundPage,
+  AnnouncementsPage, MayDevotionPage, SearchPage, SourcesPage, SupportPage, CalendarPage, BreviaryPage, NotFoundPage,
 ]
 
 /** The page component a path opens, mirroring the routes below. */
@@ -44,6 +45,7 @@ function pageForPath(pathname: string): LazyPage {
     brewiarz: BreviaryPage,
     szukaj: SearchPage,
     zrodla: SourcesPage,
+    wesprzyj: SupportPage,
   }
   return bySection[first] ?? NotFoundPage
 }

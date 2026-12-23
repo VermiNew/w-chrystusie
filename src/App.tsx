@@ -7,7 +7,7 @@ import ErrorBoundary from './components/ErrorBoundary'
 import './App.css'
 import {
   AnnouncementsPage, BreviaryPage, CalendarPage, ChapletPage, HomePage, MayDevotionPage, NotFoundPage, PrayersPage,
-  PsalmsPage, RosaryPage, ScriptureBookPage, ScripturePage, SearchPage, SongbookPage, SourcesPage,
+  PsalmsPage, RosaryPage, ScriptureBookPage, ScripturePage, SearchPage, SongbookPage, SourcesPage, SupportPage,
 } from './routing/pages'
 
 // The catalog slug of the Psalms is "psalmow", but they live under /pismo-swiete/psalmy.
@@ -100,6 +100,7 @@ function AppRoutes() {
               <Route path="/brewiarz" element={<Navigate to="/liturgia-godzin" replace />} />
               <Route path="/szukaj" element={<SearchPage />} />
               <Route path="/zrodla" element={<SourcesPage />} />
+              <Route path="/wesprzyj" element={<SupportPage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </Suspense>
