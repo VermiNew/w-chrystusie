@@ -2,7 +2,7 @@
   max-width: 960px;
   margin: 0 auto;
   padding: 2rem 2rem calc(var(--tabbar-height) + 2rem);
-  animation: page-fade-in 0.18s ease-out both;
+  animation: page-fade-in var(--duration-slow, 0.3s) var(--ease-out, ease-out) both;
   position: relative;
   z-index: 1;
 }
@@ -13,8 +13,7 @@
 }
 
 @keyframes page-fade-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from { opacity: 0; transform: translateY(8px); }
 }
 
 .page h1 {

@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Routes, Route, useLocation, useNavigate, useNavigationType, useParams } from 'react-router-dom'
-import { useEffect, useLayoutEffect, useRef, Suspense } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, Suspense } from 'react'
+import { flushSync } from 'react-dom'
 import Header from './components/Header'
 import ReminderToast from './components/ReminderToast'
 import SeoMetadata from './components/SeoMetadata'
@@ -8,7 +9,9 @@ import './App.css'
 import {
   AnnouncementsPage, BreviaryPage, CalendarPage, ChapletPage, HomePage, MayDevotionPage, NotFoundPage, PrayersPage,
   PsalmsPage, RosaryPage, ScriptureBookPage, ScripturePage, SearchPage, SongbookPage, SourcesPage, SupportPage,
+  preloadPage,
 } from './routing/pages'
+import { canAnimatePages, getPageDirection, runPageTransition } from './routing/pageTransition'
 
 // The catalog slug of the Psalms is "psalmow", but they live under /pismo-swiete/psalmy.
 function PsalmsSlugRedirect() {
@@ -17,10 +20,35 @@ function PsalmsSlugRedirect() {
 }
 
 function AppRoutes() {
-  const location = useLocation()
+  const currentLocation = useLocation()
   const navigate = useNavigate()
+  const currentNavigationType = useNavigationType()
 
-  const navigationType = useNavigationType()
+  // The page on screen can lag the address for one transition: the old page stays until the new
+  // one's code is ready, then both are swapped inside a view transition.
+  const [shown, setShown] = useState({ location: currentLocation, navigationType: currentNavigationType })
+  const animate = canAnimatePages() && currentLocation.pathname !== shown.location.pathname
+  if (currentLocation.key !== shown.location.key && !animate) {
+    setShown({ location: currentLocation, navigationType: currentNavigationType })
+  }
+
+  useEffect(() => {
+    if (!animate || currentLocation.key === shown.location.key) return
+    let cancelled = false
+    const next = { location: currentLocation, navigationType: currentNavigationType }
+    const direction = getPageDirection(shown.location.pathname, currentLocation.pathname, currentNavigationType === 'POP')
+    preloadPage(currentLocation.pathname)
+      .catch(() => undefined)
+      .then(() => {
+        if (!cancelled) runPageTransition(direction, () => flushSync(() => setShown(next)))
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [animate, currentLocation, currentNavigationType, shown.location])
+
+  const location = shown.location
+  const navigationType = shown.navigationType
   const scrollPositions = useRef(new Map<string, number>())
 
   // Remember how far each history entry was scrolled, to return there with Back.
