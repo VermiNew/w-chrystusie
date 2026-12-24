@@ -342,7 +342,6 @@
 
 .about-button:hover:not(:disabled) {
   border-color: var(--color-primary);
-  transform: translateY(-1px);
 }
 
 .about-button:focus-visible {
@@ -549,7 +548,6 @@
   font-weight: 600;
 }
 
-
 /* Touch screens: a grab handle hints that the dialog can be dragged down to close. */
 @media (pointer: coarse) {
   .about-dialog::before,
@@ -566,4 +564,12 @@
     background: var(--color-border-strong);
     border-radius: 2px;
   }
+}
+
+.offline-note {
+  margin: 0.75rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  text-align: left;
 }

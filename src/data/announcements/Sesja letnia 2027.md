@@ -1,6 +1,7 @@
 ---
 title: Letnia sesja i koniec roku akademickiego
 date: 2027-06-10
+until: 2027-07-15
 pinned: false
 category: Formacja
 ---

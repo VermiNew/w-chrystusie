@@ -6,7 +6,7 @@ const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 const outputDirectory = path.join(projectRoot, 'src', 'data', 'generated')
 // Full catalog with excerpts: prayer/song lists and their page metadata.
 const outputFile = path.join(outputDirectory, 'content-catalog.json')
-// Titles only: the home page ("Modlitwa dnia", "Kontynuuj") without the ~270 KB of excerpts.
+// Titles only: the home page ("Na dziś", "Kontynuuj") without the ~270 KB of excerpts.
 const indexFile = path.join(outputDirectory, 'content-index.json')
 // Just the numbers: the About dialog, which is part of the entry bundle.
 const countsFile = path.join(outputDirectory, 'content-counts.json')
@@ -49,7 +49,7 @@ async function loadCatalog(directoryName) {
     .filter((filename) => filename.endsWith('.md'))
     .sort((first, second) => first.localeCompare(second, 'pl'))
 
-  return Promise.all(filenames.map(async (filename) => {
+  const entries = await Promise.all(filenames.map(async (filename) => {
     const id = filename.replace(/\.md$/, '')
     const entry = parseMarkdown(id, await readFile(path.join(directory, filename), 'utf8'))
     return {
@@ -59,6 +59,9 @@ async function loadCatalog(directoryName) {
       excerpt: createExcerpt(entry.body),
     }
   }))
+  // Entries without text (e.g. waiting for the rights holder's permission) stay out of lists,
+  // counts and "Na dziś"; their own page still explains why the text is missing.
+  return entries.filter((entry) => entry.excerpt !== '')
 }
 
 const [prayers, songs] = await Promise.all([

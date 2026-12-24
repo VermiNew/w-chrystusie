@@ -66,7 +66,7 @@ const RULES: Rule[] = [
   { applies: month(11), reason: () => 'listopad, miesiąc modlitwy za zmarłych', prayerCategories: ['Modlitwy za zmarłych'] },
 
   // Every day outside Easter: the Angelus
-  { applies: (day) => day.season.id !== 'easter' && day.season.id !== 'triduum', reason: () => 'modlitwa dnia', prayers: [/^Anioł Pański$/] },
+  { applies: (day) => day.season.id !== 'easter' && day.season.id !== 'triduum', reason: () => 'rano, w południe i wieczorem', prayers: [/^Anioł Pański$/] },
 ]
 
 const MAX_PRAYERS = 4

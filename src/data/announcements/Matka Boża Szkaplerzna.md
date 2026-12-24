@@ -1,6 +1,7 @@
 ---
 title: Matka Boża Szkaplerzna — 16 lipca
 date: 2026-07-16
+until: 2026-07-16
 pinned: false
 category: Święta i wspomnienia
 ---

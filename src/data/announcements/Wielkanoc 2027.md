@@ -1,6 +1,7 @@
 ---
 title: Chrystus zmartwychwstał! — Wielkanoc
 date: 2027-03-27
+until: 2027-04-04
 pinned: false
 category: Święta i wspomnienia
 ---

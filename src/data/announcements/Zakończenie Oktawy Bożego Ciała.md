@@ -1,6 +1,7 @@
 ---
 title: Zakończenie Oktawy Bożego Ciała i błogosławieństwo dzieci
 date: 2026-06-11
+until: 2026-06-11
 pinned: false
 category: Nabożeństwa
 ---

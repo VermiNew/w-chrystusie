@@ -1,6 +1,7 @@
 ---
 title: Na przełomie roku — Te Deum i Veni Creator
 date: 2026-12-30
+until: 2027-01-01
 pinned: false
 category: Modlitwa
 ---

@@ -1,6 +1,7 @@
 ---
 title: Czerwiec z Najświętszym Sercem Pana Jezusa
 date: 2027-06-01
+until: 2027-06-30
 pinned: false
 category: Nabożeństwa
 ---

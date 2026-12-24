@@ -1,6 +1,7 @@
 ---
 title: Roraty — Msza o świcie z Maryją
 date: 2026-11-30
+until: 2026-12-24
 pinned: false
 category: Nabożeństwa
 ---

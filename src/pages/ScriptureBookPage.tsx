@@ -35,8 +35,8 @@ function ScriptureBookReader({ bookSlug, chapterNumber }: { bookSlug: string; ch
       />
 
       <header className="psalm-reader-header">
-        <p className="psalms-eyebrow">{book.name} · przekład Jakuba Wujka</p>
         <h1>Rozdział {chapter.number}</h1>
+        <p className="psalm-reader-meta">Przekład ks. Jakuba Wujka</p>
       </header>
 
       {book.sourceQuality === 'unverified' && (

@@ -1,6 +1,7 @@
 ---
 title: Niepokalane Poczęcie NMP 2027 — Godzina Łaski
 date: 2027-12-07
+until: 2027-12-08
 pinned: false
 category: Święta i wspomnienia
 ---

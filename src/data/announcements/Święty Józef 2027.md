@@ -1,6 +1,7 @@
 ---
 title: Uroczystość św. Józefa — 19 marca
 date: 2027-03-18
+until: 2027-03-19
 pinned: false
 category: Święta i wspomnienia
 ---

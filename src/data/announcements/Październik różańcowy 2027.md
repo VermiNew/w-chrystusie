@@ -1,6 +1,7 @@
 ---
 title: Październik — miesiąc Różańca Świętego
 date: 2027-09-30
+until: 2027-10-31
 pinned: false
 category: Nabożeństwa
 ---

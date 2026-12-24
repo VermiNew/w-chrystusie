@@ -1,6 +1,7 @@
 ---
 title: Niedziela Miłosierdzia Bożego i Zwiastowanie Pańskie
 date: 2027-04-02
+until: 2027-04-05
 pinned: false
 category: Święta i wspomnienia
 ---

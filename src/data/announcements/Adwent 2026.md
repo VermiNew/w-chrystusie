@@ -1,6 +1,7 @@
 ---
 title: Adwent — czas czuwania i nadziei
 date: 2026-11-28
+until: 2026-12-24
 pinned: false
 category: Okres liturgiczny
 ---

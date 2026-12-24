@@ -243,7 +243,7 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         onClick={toggleReadingMode}
       >
         {isActive ? <LuMinimize2 aria-hidden="true" /> : <LuMaximize2 aria-hidden="true" />}
-        <span>{isActive ? 'Zakończ' : 'Czytanie'}</span>
+        <span className="reserve-width" data-reserve="Zakończ">{isActive ? 'Zakończ' : 'Czytanie'}</span>
       </button>
 
       <button
@@ -277,7 +277,10 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         {speech.status === 'speaking' && <LuPause aria-hidden="true" />}
         {speech.status === 'paused' && <LuPlay aria-hidden="true" />}
         {speech.status === 'idle' && <LuVolume2 aria-hidden="true" />}
-        <span>{speech.status === 'speaking' ? 'Pauza' : speech.status === 'paused' ? 'Wznów' : 'Słuchaj'}</span>
+        {/* Keeps the width of the longest label, so the buttons next to it do not move */}
+        <span className="reserve-width" data-reserve="Słuchaj">
+          {speech.status === 'speaking' ? 'Pauza' : speech.status === 'paused' ? 'Wznów' : 'Słuchaj'}
+        </span>
       </button>
 
       {speech.status !== 'idle' && (

@@ -1,8 +1,8 @@
 import { LuArrowLeft, LuChevronDown, LuChevronUp, LuPin } from 'react-icons/lu'
-import { useState, useEffect } from 'react'
+import { Fragment, useState, useEffect } from 'react'
 import { useParams, Link, Navigate } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
-import { announcements, type Announcement } from '../data/announcements'
+import { announcements, isPastAnnouncement, unreadCandidateIds, type Announcement } from '../data/announcements'
 import { markAsRead, markAsUnread, useIsRead, useUnreadCount } from '../data/useReadAnnouncements'
 
 function formatDate(dateStr: string): string {
@@ -66,7 +66,7 @@ function AnnouncementCard({ announcement }: { announcement: Announcement }) {
               <LuPin size={12} /> Przypięte
             </span>
           )}
-          {!isRead && <span className="announcement-unread-dot"><span className="sr-only">Nieprzeczytane</span></span>}
+          {!isRead && unreadCandidateIds.includes(announcement.id) && <span className="announcement-unread-dot"><span className="sr-only">Nieprzeczytane</span></span>}
           <span className="announcement-category">{announcement.category}</span>
           <span className="announcement-card-date">{formatDate(announcement.date)}</span>
         </div>
@@ -98,13 +98,17 @@ const PAGE_SIZE = 20
 function AnnouncementList() {
   const [selectedCategory, setSelectedCategory] = useState('Wszystkie')
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
-  const unreadCount = useUnreadCount(announcements.map((announcement) => announcement.id))
+  const unreadCount = useUnreadCount(unreadCandidateIds)
   const categories = [...new Set(announcements.map((announcement) => announcement.category))]
     .sort((a, b) => a.localeCompare(b, 'pl'))
+  // Current first (pinned on top), then past ones under "Minione"; newest first within each
   const sorted = [...announcements].sort((a, b) => {
+    const pastA = isPastAnnouncement(a)
+    const pastB = isPastAnnouncement(b)
+    if (pastA !== pastB) return pastA ? 1 : -1
     if (a.pinned && !b.pinned) return -1
     if (!a.pinned && b.pinned) return 1
-    return new Date(b.date).getTime() - new Date(a.date).getTime()
+    return b.date.localeCompare(a.date)
   })
   const filtered = sorted
     .filter((announcement) => selectedCategory === 'Wszystkie' || announcement.category === selectedCategory)
@@ -114,7 +118,7 @@ function AnnouncementList() {
     <div className="page">
       <div className="announcement-heading">
         <h1>Ogłoszenia</h1>
-        <span>Nieprzeczytane: {unreadCount}</span>
+        {unreadCount > 0 && <span>Nowe: {unreadCount}</span>}
       </div>
       <div className="announcement-filters">
         <label htmlFor="announcement-category">Filtruj ogłoszenia</label>
@@ -128,8 +132,13 @@ function AnnouncementList() {
         </select>
       </div>
       <div className="announcement-list">
-        {filtered.slice(0, visibleCount).map((a) => (
-          <AnnouncementCard key={a.id} announcement={a} />
+        {filtered.slice(0, visibleCount).map((a, index, shown) => (
+          <Fragment key={a.id}>
+            {isPastAnnouncement(a) && (index === 0 || !isPastAnnouncement(shown[index - 1])) && (
+              <h2 className="announcement-past-heading">Minione</h2>
+            )}
+            <AnnouncementCard announcement={a} />
+          </Fragment>
         ))}
       </div>
       {hiddenCount > 0 && (
