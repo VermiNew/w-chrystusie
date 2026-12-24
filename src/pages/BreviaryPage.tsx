@@ -161,7 +161,7 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 function ProperNote({ what }: { what: string }) {
   return (
     <p className="brev-note">
-      {what} — teksty własne dnia znajdziesz w{' '}
+      {what}: teksty własne dnia znajdziesz w{' '}
       <a href={BREVIARZ_URL} target="_blank" rel="noopener noreferrer">brewiarz.pl <LuExternalLink aria-hidden="true" /></a>.
       Możesz też chwilę pomodlić się własnymi słowami.
     </p>
@@ -215,7 +215,7 @@ function HourView({ hour, context }: { hour: HourId; context: DayContext }) {
   if (hour === 'invitatory') {
     return (
       <>
-        <Rubric>Wezwanie rozpoczyna pierwszą modlitwę dnia — Godzinę czytań albo Jutrznię.</Rubric>
+        <Rubric>Wezwanie rozpoczyna pierwszą modlitwę dnia: Godzinę czytań albo Jutrznię.</Rubric>
         <Opening context={context} invitatory />
         <Section title="Psalm wezwania">
           <PassageView passage={invitatoryPsalm} />
@@ -315,7 +315,7 @@ function HourView({ hour, context }: { hour: HourId; context: DayContext }) {
   return (
     <>
       {plan.firstVespersOfWeek && (
-        <Rubric>I Nieszpory niedzieli — psalmy z {weekRoman[plan.firstVespersOfWeek]} tygodnia psałterza.</Rubric>
+        <Rubric>I Nieszpory niedzieli: psalmy z {weekRoman[plan.firstVespersOfWeek]} tygodnia psałterza.</Rubric>
       )}
       {hour === 'lauds' && <Rubric>Jeśli Jutrznia jest pierwszą modlitwą dnia, zaczyna się od Wezwania.</Rubric>}
       <Opening context={context} />
@@ -327,7 +327,7 @@ function HourView({ hour, context }: { hour: HourId; context: DayContext }) {
       {gospel}
       <Section title="Prośby">
         <p className="brev-note">
-          Przedstaw Bogu swoje prośby — za Kościół, za bliskich, za potrzebujących
+          Przedstaw Bogu swoje prośby: za Kościół, za bliskich, za potrzebujących
           {hour === 'vespers' ? ' i za zmarłych' : ' i o uświęcenie tego dnia'}.
         </p>
       </Section>
@@ -451,7 +451,7 @@ export default function BreviaryPage() {
         <p>
           Układ psalmów i pieśni odpowiada czterotygodniowemu psałterzowi Liturgii Godzin; tydzień
           psałterza jest liczony na urządzeniu według kalendarza liturgicznego. Psalmy i pieśni biblijne pochodzą
-          z Biblii ks. Jakuba Wujka (domena publiczna, transkrypcja Wikiźródeł) — ich brzmienie różni się więc
+          z Biblii ks. Jakuba Wujka (domena publiczna, transkrypcja Wikiźródeł), więc ich brzmienie różni się
           od współczesnego przekładu w oficjalnym brewiarzu. Ten przekład stosuje numerację Wulgaty
           (w nawiasie przy numerze psalmu), dlatego numery wersetów mogą się nieznacznie różnić.
         </p>

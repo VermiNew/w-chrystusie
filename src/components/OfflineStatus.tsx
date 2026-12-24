@@ -67,7 +67,7 @@ export default function OfflineStatus() {
     setStatus(nextStatus)
     setMessage(
       nextStatus.cached === nextStatus.total
-        ? 'Gotowe — cała aplikacja została pobrana ponownie.'
+        ? 'Gotowe. Cała aplikacja została pobrana ponownie.'
         : 'Części plików nie udało się pobrać. Spróbuj ponownie z internetem.',
     )
   }
@@ -82,7 +82,7 @@ export default function OfflineStatus() {
         <h3 id="offline-title">Praca bez internetu</h3>
         <p>
           Ta przeglądarka nie zapisała jeszcze aplikacji do pracy offline. Odśwież stronę
-          z internetem — kopia zapisze się sama w tle.
+          z internetem, a kopia zapisze się sama w tle.
         </p>
       </section>
     )
@@ -92,7 +92,7 @@ export default function OfflineStatus() {
     <section className="about-panel" aria-labelledby="offline-title">
       <h3 id="offline-title">Praca bez internetu</h3>
       <p>
-        Po pierwszym wejściu cała aplikacja — modlitwy, pieśni, Pismo Święte i brewiarz —
+        Po pierwszym wejściu cała aplikacja (modlitwy, pieśni, Pismo Święte i brewiarz)
         zapisuje się na tym urządzeniu i działa bez internetu.
       </p>
 

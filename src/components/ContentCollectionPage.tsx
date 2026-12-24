@@ -289,7 +289,7 @@ export default function ContentCollectionPage({
         {/* One way back: the list this entry came from, with its category for context. */}
         <Link to={basePath} className="back-button" onClick={prepareListReturn}>
           <LuArrowLeft aria-hidden="true" /> {labels.title}
-          <span className="back-button-context">· {detailCategory}</span>
+          <span className="back-button-context">({detailCategory})</span>
         </Link>
         <ReadingModeToggle
           contentKey={`${kind}:${selected.id}`}
@@ -301,8 +301,8 @@ export default function ContentCollectionPage({
         {entry.author && (
           <p className="content-rights-status">
             Autor: <strong>{entry.author}</strong>
-            {entry.rightsStatus === 'original' && <> · opracowanie własne</>}
-            {entry.rightsStatus === 'public-domain' && <> · domena publiczna</>}
+            {entry.rightsStatus === 'original' && <>, opracowanie własne</>}
+            {entry.rightsStatus === 'public-domain' && <>, domena publiczna</>}
           </p>
         )}
         {entry.rightsStatus === 'permission-required' ? (

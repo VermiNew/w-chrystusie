@@ -45,7 +45,7 @@ function TestamentBooks({ testament, title }: { testament: 'Old' | 'New'; title:
       <ul className="book-list" style={{ '--book-rows': rows } as CSSProperties}>
         {books.map((book, index) => {
           const progress = book.isAvailable ? getBookProgress(book.id, book.chapterCount) : 0
-          const label = book.isAvailable ? `${book.name}, ${formatChapterCount(book.chapterCount)}` : `${book.name} — tekst w przygotowaniu`
+          const label = book.isAvailable ? `${book.name}, ${formatChapterCount(book.chapterCount)}` : `${book.name}, tekst w przygotowaniu`
 
           return (
             <li key={book.id} className={index >= rows ? `book-list-right${index === rows ? ' book-list-right-first' : ''}` : undefined}>
