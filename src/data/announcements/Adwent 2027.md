@@ -1,6 +1,7 @@
 ---
 title: Adwent 2027 — przygotujmy drogę Panu
 date: 2027-11-26
+until: 2027-12-24
 pinned: false
 category: Okres liturgiczny
 ---

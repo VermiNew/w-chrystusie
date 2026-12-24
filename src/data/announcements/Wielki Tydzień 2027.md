@@ -1,6 +1,7 @@
 ---
 title: Wielki Tydzień i Triduum Paschalne
 date: 2027-03-20
+until: 2027-03-27
 pinned: false
 category: Okres liturgiczny
 ---

@@ -1,6 +1,7 @@
 ---
 title: Nowy rok akademicki z Bogiem
 date: 2027-09-28
+until: 2027-10-15
 pinned: false
 category: Inicjatywy
 ---

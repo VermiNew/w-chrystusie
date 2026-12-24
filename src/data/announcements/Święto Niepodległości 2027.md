@@ -1,6 +1,7 @@
 ---
 title: Modlitwa za Ojczyznę — 11 listopada
 date: 2027-11-10
+until: 2027-11-11
 pinned: false
 category: Modlitwa
 ---

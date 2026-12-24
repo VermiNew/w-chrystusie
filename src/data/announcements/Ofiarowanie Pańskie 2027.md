@@ -1,6 +1,7 @@
 ---
 title: Ofiarowanie Pańskie — Matki Bożej Gromnicznej
 date: 2027-01-30
+until: 2027-02-02
 pinned: false
 category: Święta i wspomnienia
 ---

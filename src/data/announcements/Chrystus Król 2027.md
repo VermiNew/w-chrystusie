@@ -1,6 +1,7 @@
 ---
 title: Uroczystość Jezusa Chrystusa, Króla Wszechświata
 date: 2027-11-19
+until: 2027-11-21
 pinned: false
 category: Święta i wspomnienia
 ---

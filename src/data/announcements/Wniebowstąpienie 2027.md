@@ -1,6 +1,7 @@
 ---
 title: Wniebowstąpienie Pańskie i nowenna do Ducha Świętego
 date: 2027-05-07
+until: 2027-05-16
 pinned: false
 category: Święta i wspomnienia
 ---

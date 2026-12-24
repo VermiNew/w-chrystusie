@@ -1,6 +1,7 @@
 ---
 title: Wigilia i Boże Narodzenie 2027
 date: 2027-12-22
+until: 2028-01-09
 pinned: false
 category: Święta i wspomnienia
 ---

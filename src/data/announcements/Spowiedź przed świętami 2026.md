@@ -1,6 +1,7 @@
 ---
 title: Spowiedź przed Bożym Narodzeniem
 date: 2026-12-14
+until: 2026-12-24
 pinned: false
 category: Formacja
 ---

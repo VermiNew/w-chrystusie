@@ -1,6 +1,7 @@
 ---
 title: Zesłanie Ducha Świętego — Pięćdziesiątnica
 date: 2027-05-15
+until: 2027-05-16
 pinned: false
 category: Święta i wspomnienia
 ---

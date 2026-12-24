@@ -1,6 +1,7 @@
 ---
 title: Wniebowzięcie Najświętszej Maryi Panny — Matki Bożej Zielnej
 date: 2027-08-13
+until: 2027-08-15
 pinned: false
 category: Święta i wspomnienia
 ---

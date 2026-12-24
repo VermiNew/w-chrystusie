@@ -1,6 +1,7 @@
 ---
 title: Ze świętym Krzysztofem w drogę
 date: 2026-07-25
+until: 2026-07-25
 pinned: false
 category: Święta i wspomnienia
 ---

@@ -1,6 +1,7 @@
 ---
 title: Droga Krzyżowa i Gorzkie Żale
 date: 2027-02-12
+until: 2027-03-27
 pinned: false
 category: Nabożeństwa
 ---
