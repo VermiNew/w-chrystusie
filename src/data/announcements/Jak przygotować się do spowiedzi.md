@@ -25,7 +25,7 @@ Spowiedź nie jest egzaminem z bezbłędnej pamięci. Jest spotkaniem z miłosie
 
 Skorzystaj z materiałów dostępnych w aplikacji:
 
-- [Przygotowanie do spowiedzi](/modlitwy/Przygotowanie%20do%20spowiedzi)
-- [Warunki dobrej spowiedzi](/modlitwy/Warunki%20dobrej%20spowiedzi)
+- [Przygotowanie do spowiedzi](/modlitwy/przygotowanie-do-spowiedzi)
+- [Warunki dobrej spowiedzi](/modlitwy/warunki-dobrej-spowiedzi)
 
 Nie odkładaj pojednania z Bogiem wyłącznie z lęku. Jego miłosierdzie jest większe niż każdy szczerze wyznany grzech.

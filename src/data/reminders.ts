@@ -1,3 +1,5 @@
+import { prayerPath } from './entryPaths'
+
 export interface Reminder {
   id: string
   /** Display name (Polish) */
@@ -16,7 +18,7 @@ export const REMINDERS: Reminder[] = [
     label: 'Anioł Pański',
     description: 'Modlitwa maryjna odmawiana trzy razy dziennie.',
     times: ['06:00', '12:00', '18:00'],
-    href: '/modlitwy/Anioł Pański',
+    href: prayerPath('Anioł Pański'),
   },
   {
     id: 'koronka',
@@ -51,6 +53,6 @@ export const REMINDERS: Reminder[] = [
     label: 'Duchowa adopcja dziecka poczętego',
     description: 'Codzienna modlitwa w intencji dziecka zagrożonego aborcją.',
     times: ['21:00'],
-    href: '/modlitwy/Duchowa adopcja dziecka poczętego - codzienna modlitwa',
+    href: prayerPath('Duchowa adopcja dziecka poczętego - codzienna modlitwa'),
   },
 ]

@@ -12,6 +12,6 @@ Wolność jest darem i zadaniem. Dobrym sposobem świętowania jest modlitwa za 
 
 ## Pomoc w modlitwie
 
-- [Litania Narodu Polskiego](/modlitwy/Litania%20Narodu%20Polskiego)
-- [Litania do bł. kardynała Stefana Wyszyńskiego](/modlitwy/Litania%20do%20b%C5%82.%20kardyna%C5%82a%20Stefana%20Wyszy%C5%84skiego)
-- [Litania do bł. Jerzego Popiełuszki](/modlitwy/Litania%20do%20b%C5%82.%20Jerzego%20Popie%C5%82uszki)
+- [Litania Narodu Polskiego](/modlitwy/litania-narodu-polskiego)
+- [Litania do bł. kardynała Stefana Wyszyńskiego](/modlitwy/litania-do-bl-kardynala-stefana-wyszynskiego)
+- [Litania do bł. Jerzego Popiełuszki](/modlitwy/litania-do-bl-jerzego-popieluszki)

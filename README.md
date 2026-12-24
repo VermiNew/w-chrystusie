@@ -93,6 +93,8 @@ source: https://link-do-zrodla.pl
 Treść modlitwy.
 ```
 
+Adres wpisu powstaje z nazwy pliku: małe litery, bez polskich znaków, słowa oddzielone myślnikami (`Litania do bł. Jerzego Popiełuszki.md` → `/modlitwy/litania-do-bl-jerzego-popieluszki`). Robi to `toSlug` w `src/data/slug.ts` (i jego kopia `scripts/slug.mjs` dla skryptów). Stare adresy z nazwą pliku przekierowują na nowe. Nazwa pliku zostaje kluczem ulubionych i historii, więc zmiana nazwy pliku zmienia też adres.
+
 Wsparcie projektu ustawia się w `src/data/support.ts`: `url` (link do strony wpłat; pusty = brak przycisku), `goal` (roczny koszt w zł), `period` (rok), `collected` i `updatedAt`. Serwer nie liczy wpłat sam — po sprawdzeniu serwisu płatności wpisz zebraną kwotę i datę, a pasek na `/wesprzyj` pokaże dokładnie te liczby.
 
 Ogłoszenia mają dodatkowo pola `date` (dzień publikacji — wcześniej ogłoszenie jest ukryte), `until` (ostatni dzień, kiedy jest aktualne — potem trafia pod „Minione”; bez tego pola zostaje na stałe), `pinned` i `category`. Jako nowe (czerwona kropka) liczą się tylko aktualne ogłoszenia z ostatnich 30 dni.

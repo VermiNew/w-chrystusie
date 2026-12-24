@@ -12,7 +12,7 @@ Za publiczne odśpiewanie Te Deum 31 grudnia oraz Veni Creator 1 stycznia można
 
 ## Teksty
 
-- [Te Deum — Ciebie Boga wysławiamy](/spiewnik/Te%20Deum%20%E2%80%93%20Ciebie%20Boga%20wys%C5%82awiamy)
-- [O Stworzycielu Duchu przyjdź](/spiewnik/O%20Stworzycielu%20Duchu%20przyjd%C5%BA)
+- [Te Deum — Ciebie Boga wysławiamy](/spiewnik/te-deum-ciebie-boga-wyslawiamy)
+- [O Stworzycielu Duchu przyjdź](/spiewnik/o-stworzycielu-duchu-przyjdz)
 
 1 stycznia to także **Światowy Dzień Pokoju** — pomódl się o pokój na świecie i w swojej rodzinie.

@@ -4,11 +4,13 @@ import { announcements } from '../data/announcements'
 import type { ContentCatalogEntry } from '../data/contentCatalog'
 import { scriptureBooksBySlug, scriptureCatalog } from '../data/scriptureCatalog'
 import { pluralPl } from '../data/plural'
+import { announcementPath, findByRouteKey } from '../data/entryPaths'
+import { toSlug } from '../data/slug'
 
 const SITE_NAME = 'W Chrystusie'
 const AVAILABLE_BOOK_COUNT = scriptureCatalog.filter((book) => book.isAvailable).length
 // Describes what public/og-image.jpg shows (the same picture on every page)
-const OG_IMAGE_ALT = 'Logo W Chrystusie: biała gołębica na niebieskim tle i napis „Polska aplikacja katolicka”'
+const OG_IMAGE_ALT = 'Napis „W Chrystusie” z krzyżem, pod nim: modlitwy, Pismo Święte, brewiarz, śpiewnik, różaniec i koronka'
 const DEFAULT_DESCRIPTION = 'Polska aplikacja katolicka: modlitwy, Pismo Święte w przekładzie ks. Jakuba Wujka, brewiarz, śpiewnik, różaniec i koronka. Bez reklam, działa też bez internetu.'
 const DEFAULT_IMAGE_PATH = '/og-image.jpg'
 
@@ -165,13 +167,13 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
     if (!route.entries) return { ...staticRoutes[route.listPath], canonicalPath: pathname }
 
     const routeId = decodeRouteId(pathname.slice(route.prefix.length))
-    const entry = route.entries.find((item) => item.id === routeId)
+    const entry = findByRouteKey(route.entries, routeId)
     if (!entry) return null
 
     return {
       title: createDetailTitle(entry.title, route.titleSuffix),
       description: createDescription(entry.title, entry.excerpt, route.contentType),
-      canonicalPath: `${route.prefix}${encodeURIComponent(entry.id)}`,
+      canonicalPath: `${route.prefix}${toSlug(entry.id)}`,
       type: 'article',
       section: entry.category ?? route.section,
     }
@@ -225,13 +227,13 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
 
   if (pathname.startsWith('/ogloszenia/')) {
     const routeId = decodeRouteId(pathname.slice('/ogloszenia/'.length))
-    const announcement = announcements.find((item) => item.id === routeId)
+    const announcement = findByRouteKey(announcements, routeId)
     if (!announcement) return null
 
     return {
       title: `${announcement.title} | ${SITE_NAME}`,
       description: createDescription(announcement.title, announcement.body, 'Ogłoszenie'),
-      canonicalPath: `/ogloszenia/${encodeURIComponent(announcement.id)}`,
+      canonicalPath: announcementPath(announcement.id),
       type: 'article',
       publishedAt: announcement.date,
       section: announcement.category,
@@ -362,7 +364,7 @@ export default function SeoMetadata() {
     setMeta('name', 'twitter:title', metadata.title)
     setMeta('name', 'twitter:description', metadata.description)
     setMeta('name', 'twitter:image', imageUrl)
-    setMeta('name', 'twitter:image:alt', `W Chrystusie — ${metadata.title}`)
+    setMeta('name', 'twitter:image:alt', OG_IMAGE_ALT)
 
     const publishedMeta = document.head.querySelector<HTMLMetaElement>('meta[property="article:published_time"]')
     const sectionMeta = document.head.querySelector<HTMLMetaElement>('meta[property="article:section"]')

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { getCatalogPrayerOfDay, prayerCatalog, type ContentCatalogEntry } from '../data/contentCatalog'
 import { loadAllPrayers, loadPrayerEntry } from '../data/contentLoaders'
 import ContentCollectionPage from '../components/ContentCollectionPage'
+import { prayerPath } from '../data/entryPaths'
 
 const categoryOrder = [
   'Modlitwy codzienne',
@@ -84,7 +85,7 @@ export default function PrayersPage() {
               <LuHandHeart aria-hidden="true" /> Koronka
             </Link>
             {selected.id !== prayerOfDay.id && (
-              <Link to={`/modlitwy/${encodeURIComponent(prayerOfDay.id)}`}>
+              <Link to={prayerPath(prayerOfDay.id)}>
                 <LuCalendarDays aria-hidden="true" /> Modlitwa na dziś
               </Link>
             )}

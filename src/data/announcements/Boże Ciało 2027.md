@@ -14,5 +14,5 @@ Udział w procesji to publiczne wyznanie wiary: Jezus jest prawdziwie obecny w E
 
 Przez **oktawę Bożego Ciała** (do 3 czerwca) w wielu parafiach odbywają się procesje do czterech ołtarzy wokół kościoła.
 
-- [Litania do Najświętszego Sakramentu](/modlitwy/Litania%20do%20Naj%C5%9Bwi%C4%99tszego%20Sakramentu)
-- [Akt Komunii Świętej duchowej](/modlitwy/Akt%20Komunii%20%C5%9Awi%C4%99tej%20duchowej)
+- [Litania do Najświętszego Sakramentu](/modlitwy/litania-do-najswietszego-sakramentu)
+- [Akt Komunii Świętej duchowej](/modlitwy/akt-komunii-swietej-duchowej)
