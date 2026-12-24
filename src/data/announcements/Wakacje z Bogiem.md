@@ -21,7 +21,7 @@ Nie chodzi o tworzenie rozbudowanego planu. Czasem wystarczy znak krzyża przed 
 
 Proś o bezpieczną drogę, roztropność i cierpliwość dla wszystkich podróżujących:
 
-- [Błogosławieństwo w podróży](/modlitwy/B%C5%82ogos%C5%82awie%C5%84stwo%20w%20podr%C3%B3%C5%BCy)
-- [Modlitwa o szczęśliwą podróż](/modlitwy/Modlitwa%20o%20szcz%C4%99%C5%9Bliw%C4%85%20podr%C3%B3%C5%BC)
+- [Błogosławieństwo w podróży](/modlitwy/blogoslawienstwo-w-podrozy)
+- [Modlitwa o szczęśliwą podróż](/modlitwy/modlitwa-o-szczesliwa-podroz)
 
 > Niech odpoczynek od codziennych obowiązków stanie się także czasem wdzięczności, pokoju i spotkania z Bogiem.

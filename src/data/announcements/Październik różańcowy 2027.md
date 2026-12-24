@@ -13,7 +13,7 @@ Różaniec to modlitwa prosta i głęboka zarazem: przesuwając paciorki, rozwa�
 ## W aplikacji
 
 - [Różaniec — przewodnik krok po kroku](/rozaniec)
-- [Jak prawdziwie z sercem odmówić różaniec](/modlitwy/Jak%20prawdziwie%20z%20sercem%20odm%C3%B3wi%C4%87%20r%C3%B3%C5%BCaniec)
-- [Litania Loretańska do Najświętszej Maryi Panny](/modlitwy/Litania%20Loreta%C5%84ska%20do%20Naj%C5%9Bwi%C4%99tszej%20Maryi%20Panny)
+- [Jak prawdziwie z sercem odmówić różaniec](/modlitwy/jak-prawdziwie-z-sercem-odmowic-rozaniec)
+- [Litania Loretańska do Najświętszej Maryi Panny](/modlitwy/litania-loretanska-do-najswietszej-maryi-panny)
 
 Zaproś do wspólnej modlitwy przyjaciół — „żywy różaniec” można stworzyć nawet na czacie.

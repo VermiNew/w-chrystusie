@@ -12,8 +12,8 @@ Wigilia Zesłania to dobry moment na wspólne czuwanie modlitewne — wiele wsp�
 
 ## Pomoc w modlitwie
 
-- [O Stworzycielu Duchu przyjdź](/spiewnik/O%20Stworzycielu%20Duchu%20przyjd%C5%BA)
-- [Oddanie się Duchowi Świętemu w Sercu Maryi](/modlitwy/Oddanie%20si%C4%99%20Duchowi%20%C5%9Awi%C4%99temu%20w%20Sercu%20Maryi)
-- [Modlitwa Jana Pawła II o dary Ducha Świętego](/modlitwy/Modlitwa%20Jana%20Paw%C5%82a%20II%20o%20dary%20Ducha%20%C5%9Awi%C4%99tego)
+- [O Stworzycielu Duchu przyjdź](/spiewnik/o-stworzycielu-duchu-przyjdz)
+- [Oddanie się Duchowi Świętemu w Sercu Maryi](/modlitwy/oddanie-sie-duchowi-swietemu-w-sercu-maryi)
+- [Modlitwa Jana Pawła II o dary Ducha Świętego](/modlitwy/modlitwa-jana-pawla-ii-o-dary-ducha-swietego)
 
 > Przyjdź, Duchu Święty, napełnij serca swoich wiernych i zapal w nich ogień swojej miłości.

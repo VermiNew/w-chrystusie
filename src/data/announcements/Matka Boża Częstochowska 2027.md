@@ -12,6 +12,6 @@ Codziennie o **21:00** na Jasnej Górze odbywa się **Apel Jasnogórski**. Może
 
 ## Pomoc w modlitwie
 
-- [Litania do Matki Bożej Jasnogórskiej](/modlitwy/Litania%20do%20Matki%20Bo%C5%BCej%20Jasnog%C3%B3rskiej)
-- [Litania Narodu Polskiego](/modlitwy/Litania%20Narodu%20Polskiego)
-- [Pod Twoją obronę](/modlitwy/Pod%20Twoj%C4%85%20Obron%C4%99)
+- [Litania do Matki Bożej Jasnogórskiej](/modlitwy/litania-do-matki-bozej-jasnogorskiej)
+- [Litania Narodu Polskiego](/modlitwy/litania-narodu-polskiego)
+- [Pod Twoją obronę](/modlitwy/pod-twoja-obrone)

@@ -19,7 +19,7 @@ Nie chodzi wyłącznie o wypełnienie praktyki. Pierwszy piątek jest zaproszeni
 
 ## Pomoc w modlitwie
 
-- [Litania do Najświętszego Serca Pana Jezusa](/modlitwy/Litania%20do%20Naj%C5%9Bwi%C4%99tszego%20Serca%20Pana%20Jezusa)
-- [Przygotowanie do spowiedzi](/modlitwy/Przygotowanie%20do%20spowiedzi)
+- [Litania do Najświętszego Serca Pana Jezusa](/modlitwy/litania-do-najswietszego-serca-pana-jezusa)
+- [Przygotowanie do spowiedzi](/modlitwy/przygotowanie-do-spowiedzi)
 
 Jezu cichy i pokornego Serca, uczyń serca nasze według Serca Twego.

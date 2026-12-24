@@ -12,7 +12,7 @@ W tym dniu w wielu parafiach odmawia się **Akt przyjęcia Jezusa Chrystusa za K
 
 ## Pomoc w modlitwie
 
-- [Litania do Chrystusa Króla Miłości](/modlitwy/Litania%20do%20Chrystusa%20Kr%C3%B3la%20Mi%C5%82o%C5%9Bci)
-- [Akt poświęcenia rodzaju ludzkiego Najświętszemu Sercu Pana Jezusa](/modlitwy/Akt%20po%C5%9Bwi%C4%99cenia%20rodzaju%20ludzkiego%20Naj%C5%9Bwi%C4%99tszemu%20Sercu%20Pana%20Jezusa)
+- [Litania do Chrystusa Króla Miłości](/modlitwy/litania-do-chrystusa-krola-milosci)
+- [Akt poświęcenia rodzaju ludzkiego Najświętszemu Sercu Pana Jezusa](/modlitwy/akt-poswiecenia-rodzaju-ludzkiego-najswietszemu-sercu-pana-jezusa)
 
 Tydzień później, **28 listopada**, zaczyna się Adwent.

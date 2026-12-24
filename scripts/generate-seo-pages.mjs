@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto'
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { toSlug } from './slug.mjs'
 import { loadEnv, runnerImport } from 'vite'
 import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
@@ -22,7 +23,7 @@ const { pluralPl } = pluralModule
 const distDirectory = path.join(projectRoot, 'dist')
 const siteName = 'W Chrystusie'
 // Describes what public/og-image.jpg shows (the same picture on every page)
-const OG_IMAGE_ALT = 'Logo W Chrystusie: biała gołębica na niebieskim tle i napis „Polska aplikacja katolicka”'
+const OG_IMAGE_ALT = 'Napis „W Chrystusie” z krzyżem, pod nim: modlitwy, Pismo Święte, brewiarz, śpiewnik, różaniec i koronka'
 const defaultDescription = 'Polska aplikacja katolicka: modlitwy, Pismo Święte w przekładzie ks. Jakuba Wujka, brewiarz, śpiewnik, różaniec i koronka. Bez reklam, działa też bez internetu.'
 const productionEnv = loadEnv('production', projectRoot, 'VITE_')
 const configuredSiteUrl = process.env.VITE_SITE_URL?.trim() || productionEnv.VITE_SITE_URL?.trim()
@@ -174,8 +175,13 @@ function createDetailTitle(title, suffix) {
 
 function createDetailPages(entries, options) {
   return entries.map((entry) => ({
-    path: `${options.prefix}/${encodeURIComponent(entry.id)}`,
-    outputSegments: [options.outputDirectory, entry.id],
+    path: `${options.prefix}/${toSlug(entry.id)}`,
+    outputSegments: [options.outputDirectory, toSlug(entry.id)],
+    // Before readable addresses the page lived under its file name; that address keeps a redirect.
+    // Not when the two differ only in letter case ("Barka" / "barka"): on a case-insensitive disk
+    // the redirect would overwrite the page itself. Such old links are moved by the app instead.
+    legacyOutputSegments:
+      toSlug(entry.id) === entry.id.toLowerCase() ? undefined : [options.outputDirectory, entry.id],
     title: createDetailTitle(entry.title, options.titleSuffix),
     heading: entry.title,
     description: createDescription(entry.title, entry.body, options.contentType),
@@ -360,7 +366,7 @@ function renderSeoTags(page) {
     <meta name="twitter:title" content="${escapeHtml(page.title)}" />
     <meta name="twitter:description" content="${escapeHtml(page.description)}" />
     <meta name="twitter:image" content="${escapeHtml(imageUrl)}" />
-    <meta name="twitter:image:alt" content="${escapeHtml(`W Chrystusie — ${page.title}`)}" />
+    <meta name="twitter:image:alt" content="${escapeHtml(OG_IMAGE_ALT)}" />
     ${articleTags}
     <script type="application/ld+json" data-seo-structured-data>${structuredData}</script>
     ${renderStaticStructuredData(page)}
@@ -501,8 +507,8 @@ const scripturePages = availableBooks
 // Lists on the section pages: every entry linked, so all of them can be found without JavaScript.
 const sectionContent = {
   '/': renderLinkList(sectionLinks),
-  '/modlitwy': renderLinkList(prayers.map((entry) => [`/modlitwy/${encodeURIComponent(entry.id)}`, entry.title])),
-  '/spiewnik': renderLinkList(songs.map((entry) => [`/spiewnik/${encodeURIComponent(entry.id)}`, entry.title])),
+  '/modlitwy': renderLinkList(prayers.map((entry) => [`/modlitwy/${toSlug(entry.id)}`, entry.title])),
+  '/spiewnik': renderLinkList(songs.map((entry) => [`/spiewnik/${toSlug(entry.id)}`, entry.title])),
   '/pismo-swiete': renderLinkList([
     ...availableBooks.filter((book) => book.id !== 'psa').map((book) => [`/pismo-swiete/${book.slug}`, book.name]),
     ['/pismo-swiete/psalmy', 'Księga Psalmów'],
@@ -523,7 +529,7 @@ const pages = [
     breadcrumbs: page.path === '/pismo-swiete/psalmy' ? [scriptureBreadcrumb] : [],
     content: `<p>${escapeHtml(page.description)}</p>${
       page.path === '/ogloszenia'
-        ? renderLinkList(publishedAnnouncements.map((entry) => [`/ogloszenia/${encodeURIComponent(entry.id)}`, entry.title]))
+        ? renderLinkList(publishedAnnouncements.map((entry) => [`/ogloszenia/${toSlug(entry.id)}`, entry.title]))
         : sectionContent[page.path] || ''
     }`,
   })),
@@ -577,11 +583,36 @@ const pages = [
   }),
 ]
 
+// A permanent move for old addresses (file names with spaces and Polish letters): an instant
+// refresh, which search engines treat as a redirect, plus the canonical address. Not in the sitemap.
+function renderRedirectPage(page) {
+  const target = `${page.path}/`
+  const absoluteTarget = new URL(target, siteUrl).href
+  return `<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<title>${escapeHtml(page.title)}</title>
+<meta name="robots" content="noindex" />
+<link rel="canonical" href="${escapeHtml(absoluteTarget)}" />
+<meta http-equiv="refresh" content="0; url=${escapeHtml(target)}" />
+<script>location.replace(${JSON.stringify(target)} + location.search + location.hash)</script>
+</head>
+<body><p>Ta strona ma nowy adres: <a href="${escapeHtml(target)}">${escapeHtml(page.heading)}</a>.</p></body>
+</html>
+`
+}
+
 await Promise.all(
   pages.map(async (page) => {
     const outputFile = getOutputFile(page)
     await mkdir(path.dirname(outputFile), { recursive: true })
     await writeFile(outputFile, renderPage(template, page), 'utf8')
+    if (page.legacyOutputSegments) {
+      const legacyFile = path.join(distDirectory, ...page.legacyOutputSegments, 'index.html')
+      await mkdir(path.dirname(legacyFile), { recursive: true })
+      await writeFile(legacyFile, renderRedirectPage(page), 'utf8')
+    }
   }),
 )
 

@@ -18,7 +18,7 @@ W niedzielę **29 listopada** rozpoczynamy **Adwent** i nowy rok liturgiczny. To
 
 ## Pieśni adwentowe
 
-- [Niebiosa, rosę spuście nam z góry](/spiewnik/Niebiosa%2C%20ros%C4%99%20spu%C5%9Bcie%20nam%20z%20g%C3%B3ry)
-- [Archanioł Boży Gabriel](/spiewnik/Archanio%C5%82%20Bo%C5%BCy%20Gabriel)
+- [Niebiosa, rosę spuście nam z góry](/spiewnik/niebiosa-rose-spuscie-nam-z-gory)
+- [Archanioł Boży Gabriel](/spiewnik/archaniol-bozy-gabriel)
 
 > Marana tha — Przyjdź, Panie Jezu!
