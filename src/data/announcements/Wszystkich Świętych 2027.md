@@ -6,9 +6,9 @@ pinned: false
 category: Święta i wspomnienia
 ---
 
-W poniedziałek **1 listopada** obchodzimy **Uroczystość Wszystkich Świętych** — dzień święty nakazany. Świętujemy tych, którzy już są w niebie — także tych, których imion nie zna kalendarz, a których znaliśmy osobiście.
+W poniedziałek **1 listopada** obchodzimy **Uroczystość Wszystkich Świętych**. To dzień święty nakazany. Świętujemy tych, którzy już są w niebie, także tych, których imion nie zna kalendarz, a których znaliśmy osobiście.
 
-**2 listopada** to **Dzień Zaduszny** — wspomnienie wszystkich wiernych zmarłych.
+**2 listopada** to **Dzień Zaduszny**, wspomnienie wszystkich wiernych zmarłych.
 
 ## Odpust za zmarłych
 

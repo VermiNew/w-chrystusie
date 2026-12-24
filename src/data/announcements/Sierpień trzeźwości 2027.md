@@ -1,5 +1,5 @@
 ---
-title: Sierpień — miesiąc trzeźwości
+title: Sierpień, miesiąc trzeźwości
 date: 2027-07-31
 until: 2027-08-31
 pinned: false
@@ -10,7 +10,7 @@ Od lat sierpień jest w Polsce **miesiącem abstynencji i trzeźwości**. To cza
 
 ## Jak możesz się włączyć?
 
-- podejmij abstynencję na cały sierpień — samemu albo z przyjaciółmi;
+- podejmij abstynencję na cały sierpień, sam albo z przyjaciółmi;
 - na spotkaniach towarzyskich zaproponuj napoje bezalkoholowe;
 - pomódl się za konkretną osobę, która zmaga się z uzależnieniem.
 

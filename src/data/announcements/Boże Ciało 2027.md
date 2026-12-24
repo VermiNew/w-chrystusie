@@ -1,12 +1,12 @@
 ---
-title: Boże Ciało — procesja eucharystyczna
+title: Boże Ciało
 date: 2027-05-25
 until: 2027-06-03
 pinned: false
 category: Nabożeństwa
 ---
 
-W czwartek **27 maja** przypada **Uroczystość Najświętszego Ciała i Krwi Chrystusa** — Boże Ciało, dzień święty nakazany. Po Mszy Świętej wychodzimy z Najświętszym Sakramentem na ulice, przy czterech ołtarzach słuchając Ewangelii.
+W czwartek **27 maja** przypada **Uroczystość Najświętszego Ciała i Krwi Chrystusa**, czyli Boże Ciało. To dzień święty nakazany. Po Mszy Świętej wychodzimy z Najświętszym Sakramentem na ulice, przy czterech ołtarzach słuchając Ewangelii.
 
 Udział w procesji to publiczne wyznanie wiary: Jezus jest prawdziwie obecny w Eucharystii i idzie razem z nami przez nasze miasta i codzienność.
 

@@ -6,7 +6,7 @@ pinned: false
 category: Święta i wspomnienia
 ---
 
-W niedzielę **21 listopada** obchodzimy **Uroczystość Jezusa Chrystusa, Króla Wszechświata** — ostatnią niedzielę roku liturgicznego. Chrystus jest Królem, który panuje nie siłą, lecz miłością — Jego tronem był krzyż.
+W niedzielę **21 listopada** obchodzimy **Uroczystość Jezusa Chrystusa, Króla Wszechświata**, w ostatnią niedzielę roku liturgicznego. Chrystus jest Królem, który panuje nie siłą, lecz miłością — Jego tronem był krzyż.
 
 W tym dniu w wielu parafiach odmawia się **Akt przyjęcia Jezusa Chrystusa za Króla i Pana**. To dobra okazja, by zapytać siebie: czy Jezus naprawdę jest Panem mojego życia, moich planów, mojego czasu?
 

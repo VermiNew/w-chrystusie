@@ -1,5 +1,5 @@
 ---
-title: Adwent 2027 — przygotujmy drogę Panu
+title: Adwent 2027
 date: 2027-11-26
 until: 2027-12-24
 pinned: false
@@ -11,9 +11,9 @@ W niedzielę **28 listopada** rozpoczynamy **Adwent** i nowy rok liturgiczny. Cz
 ## Na adwentową drogę
 
 - **Roraty** — Msza o świcie z lampionem, w dni powszednie Adwentu;
-- [Liturgia Godzin](/liturgia-godzin) — Jutrznia i Nieszpory to piękny rytm dnia;
-- spowiedź przed świętami — nie zostawiaj jej na ostatnią chwilę;
-- uczynek miłosierdzia — paczka dla potrzebujących, odwiedziny u samotnych.
+- [Liturgia Godzin](/liturgia-godzin): Jutrznia rano i Nieszpory wieczorem;
+- spowiedź przed świętami, najlepiej nie w ostatniej chwili;
+- uczynek miłosierdzia, na przykład paczka dla potrzebujących albo odwiedziny u kogoś samotnego.
 
 ## Pieśni adwentowe
 

@@ -6,7 +6,7 @@ pinned: false
 category: Formacja
 ---
 
-Najpiękniejszym przygotowaniem do świąt jest **czyste serce**. W ostatnich dniach Adwentu parafie organizują **spowiedź przedświąteczną** — warto sprawdzić godziny w swoim kościele i nie zostawiać jej na ostatnią chwilę.
+Najlepszym przygotowaniem do świąt jest **czyste serce**. W ostatnich dniach Adwentu parafie organizują **spowiedź przedświąteczną**. Sprawdź godziny w swoim kościele i nie zostawiaj jej na ostatnią chwilę.
 
 ## Jak się przygotować?
 

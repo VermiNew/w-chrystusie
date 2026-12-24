@@ -6,11 +6,11 @@ pinned: false
 category: Święta i wspomnienia
 ---
 
-W niedzielę **9 maja** obchodzimy **Uroczystość Wniebowstąpienia Pańskiego**. Jezus wraca do Ojca, ale nie zostawia nas sierotami — obiecuje Ducha Świętego.
+W niedzielę **9 maja** obchodzimy **Uroczystość Wniebowstąpienia Pańskiego**. Jezus wraca do Ojca, ale nie zostawia nas sierotami: obiecuje Ducha Świętego.
 
 ## Nowenna przed Zesłaniem Ducha Świętego
 
-Od **7 do 15 maja** trwa najstarsza nowenna Kościoła — tak jak Apostołowie z Maryją w Wieczerniku, prosimy o dary Ducha Świętego.
+Od **7 do 15 maja** trwa najstarsza nowenna Kościoła. Tak jak Apostołowie z Maryją w Wieczerniku, prosimy o dary Ducha Świętego.
 
 - [Nowenna przed Zesłaniem Ducha Świętego](/modlitwy/nowenna-przed-zeslaniem-ducha-swietego)
 - [Siedem darów Ducha Świętego](/modlitwy/siedem-darow-ducha-swietego)

@@ -1,5 +1,5 @@
 ---
-title: Uroczystość Niepokalanego Poczęcia NMP — 8 grudnia
+title: Uroczystość Niepokalanego Poczęcia NMP, 8 grudnia
 date: 2026-12-07
 until: 2026-12-08
 pinned: false
@@ -10,7 +10,7 @@ We wtorek **8 grudnia** obchodzimy **Uroczystość Niepokalanego Poczęcia Najś
 
 ## Godzina Łaski
 
-Tego dnia w samo południe, od **12:00 do 13:00**, wielu wiernych trwa na modlitwie w **Godzinie Łaski dla świata**. Można ją przeżyć w kościele albo w domu — w ciszy, z różańcem, z Psalmem 51.
+Tego dnia w samo południe, od **12:00 do 13:00**, wielu wiernych trwa na modlitwie w **Godzinie Łaski dla świata**. Można ją przeżyć w kościele albo w domu: w ciszy, z różańcem, z Psalmem 51.
 
 ## Pomoc w modlitwie
 

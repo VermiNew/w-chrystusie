@@ -15,7 +15,7 @@ Wakacyjny odpoczynek jest potrzebny. Zmiana miejsca i codziennego rytmu nie musi
 - pamiętaj o niedzielnej Eucharystii również podczas wyjazdu;
 - wieczorem podziękuj za dobro, ludzi i miejsca, które spotkałeś.
 
-Nie chodzi o tworzenie rozbudowanego planu. Czasem wystarczy znak krzyża przed drogą, krótka modlitwa w ciszy albo jedno szczere zdanie wypowiedziane do Boga.
+Plan nie musi być rozbudowany. Znak krzyża przed drogą albo krótka modlitwa w ciszy też się liczą.
 
 ## Przed podróżą
 
