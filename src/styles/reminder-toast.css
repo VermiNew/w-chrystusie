@@ -13,7 +13,7 @@
   padding: 1rem 1.25rem;
   background: var(--color-surface);
   border: 1.5px solid var(--color-primary);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
   box-shadow: 0 8px 32px rgba(var(--color-primary-rgb), 0.18), 0 2px 8px rgba(var(--color-shadow-rgb), 0.08);
   opacity: 0;
   transform: translateY(24px) scale(0.97);

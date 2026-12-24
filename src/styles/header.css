@@ -23,7 +23,8 @@
   align-items: center;
   gap: 0.55rem;
   flex-shrink: 0;
-  font-family: var(--font-title);
+  /* The name of the app is the one serif element of the interface */
+  font-family: var(--font-reading);
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--color-text);
@@ -342,7 +343,7 @@ body[data-immersive='true'] .tabbar {
   font-size: 1.3rem;
   color: var(--color-primary);
   background: var(--color-primary-soft);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
 }
 
 .more-sheet-link .nav-badge {

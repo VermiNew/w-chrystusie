@@ -101,19 +101,20 @@
 :root {
   color-scheme: light;
   /* Base colours */
-  --color-text: #1d1b22;
-  --color-text-muted: #5b5764;
-  --color-text-subtle: #5b5764;
+  --color-text: #1a1d23;
+  --color-text-muted: #545b66;
+  --color-text-subtle: #545b66;
   --color-white: #ffffff;
   --color-white-rgb: 255, 255, 255;
-  --color-bg: #f6f5f2;
+  /* Cool grey, not the warm cream every generated page uses; it also suits the deep blue accent */
+  --color-bg: #f2f4f7;
   --color-surface: #ffffff;
   --color-surface-raised: #ffffff;
-  --color-border: #e5e1da;
-  --color-border-strong: #cdc7bd;
+  --color-border: #dde1e7;
+  --color-border-strong: #c3c9d2;
   --color-danger: #b3261e;
   --color-success: #2e7d32;
-  --color-shadow-rgb: 35, 28, 45;
+  --color-shadow-rgb: 20, 30, 45;
   --color-darken: black;
 
   /* Accent (default: deep blue; replaced by the liturgical colour when enabled) */
@@ -130,19 +131,21 @@
   --color-header-bg-rgb: var(--color-primary-rgb);
   --color-nav-link: var(--color-text-muted);
 
-  /* Shape and depth */
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
-  --shadow-sm: 0 1px 2px rgba(var(--color-shadow-rgb), 0.06);
+  /* Shape and depth: modest corners; surfaces are told apart by borders, and only things that
+     float above the page (dialogs, the menu sheet) get a shadow */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: none;
   --shadow-md: 0 1px 2px rgba(var(--color-shadow-rgb), 0.05), 0 10px 30px rgba(var(--color-shadow-rgb), 0.08);
   --border-width: 1px;
 
   /* Fonts */
   --font-body: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  /* Interface headings stay in the sans; the serif is kept for page titles and prayer texts. */
+  /* The whole interface, titles included, is set in Atkinson Hyperlegible. The serif is kept for
+     what is read and prayed (prayers, the Bible, the breviary) and for the name of the app. */
   --font-heading: 'Atkinson Hyperlegible', system-ui, sans-serif;
-  --font-title: 'Literata', Georgia, serif;
+  --font-title: var(--font-heading);
   --font-reading: 'Literata', Georgia, serif;
   --font-serif: var(--font-reading);
   --font-ui: var(--font-body);
@@ -154,20 +157,20 @@
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --color-text: #eeecf2;
-  --color-text-muted: #b3afbb;
-  --color-text-subtle: #a7a2b0;
-  --color-bg: #121116;
-  --color-surface: #1c1b21;
-  --color-surface-raised: #24222a;
-  --color-border: #2e2c35;
-  --color-border-strong: #46434f;
+  --color-text: #eceef2;
+  --color-text-muted: #adb3bd;
+  --color-text-subtle: #a3a9b3;
+  --color-bg: #121418;
+  --color-surface: #1b1e23;
+  --color-surface-raised: #23272d;
+  --color-border: #2c3037;
+  --color-border-strong: #434852;
   --color-danger: #f2908a;
   --color-success: #8fd19a;
   --color-shadow-rgb: 0, 0, 0;
   --color-primary: #a9c2ea;
   --color-primary-rgb: 169, 194, 234;
-  --color-on-primary: #121116;
+  --color-on-primary: #121418;
   --shadow-sm: none;
   --shadow-md: none;
 }

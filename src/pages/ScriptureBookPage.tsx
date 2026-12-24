@@ -69,7 +69,7 @@ function ScriptureBookReader({ bookSlug, chapterNumber }: { bookSlug: string; ch
           <p>
             <strong>{book.translation}</strong>
             <br />
-            {book.sourceRights} · źródło cyfrowe: {book.sourceName}
+            {book.sourceRights}. Źródło cyfrowe: {book.sourceName}
           </p>
           <a href={chapter.sourceUrl} target="_blank" rel="noopener noreferrer">
             <span>URL źródła rozdziału</span>

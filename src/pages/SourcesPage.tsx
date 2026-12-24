@@ -47,7 +47,7 @@ export default function SourcesPage() {
                 </span>
                 <span className="source-card-description">{source.description}</span>
                 <span className="source-card-meta">
-                  {source.contentKinds.join(' · ')} · sprawdzono{' '}
+                  {source.contentKinds.join(', ')}. Sprawdzono{' '}
                   {formatVerificationDate(source.verifiedAt)}
                 </span>
               </span>

@@ -1,4 +1,4 @@
-import { LuArrowLeft, LuHandHeart, LuRotateCw } from 'react-icons/lu'
+import { LuArrowLeft, LuRotateCw } from 'react-icons/lu'
 
 interface PrayerCompletionProps {
   message: string
@@ -16,11 +16,8 @@ export default function PrayerCompletion({
   return (
     <div className="page prayer-completion-page">
       <section className="prayer-completion" aria-labelledby="prayer-completion-title">
-        <span className="prayer-completion-icon" aria-hidden="true">
-          <LuHandHeart />
-        </span>
-        <p className="prayer-completion-eyebrow">Modlitwa zakończona</p>
-        <h1 id="prayer-completion-title">Amen</h1>
+        {/* The last word of the prayer, as in a prayer book: no icon, no label above it */}
+        <h1 id="prayer-completion-title">Amen.</h1>
         <p className="prayer-completion-message">{message}</p>
         <p className="prayer-completion-silence">
           Zostań jeszcze przez chwilę w ciszy. Podziękuj Bogu i powierz Mu to,

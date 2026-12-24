@@ -1,5 +1,5 @@
 ---
-title: Pierwszy piątek miesiąca — blisko Serca Jezusa
+title: Pierwszy piątek miesiąca
 date: 2026-08-07
 pinned: false
 category: Nabożeństwa

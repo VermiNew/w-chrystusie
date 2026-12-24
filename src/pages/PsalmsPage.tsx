@@ -16,7 +16,7 @@ function PsalmSource({ psalm }: { psalm: Psalm }) {
         <p>
           <strong>{psalm.translation}</strong>
           <br />
-          Domena publiczna (wydanie); CC BY-SA 4.0 (transkrypcja Wikiźródeł) · źródło cyfrowe: {psalm.sourceName}
+          Domena publiczna (wydanie); CC BY-SA 4.0 (transkrypcja Wikiźródeł). Źródło cyfrowe: {psalm.sourceName}
         </p>
         <a href={psalm.sourceUrl} target="_blank" rel="noopener noreferrer">
           <span>URL źródła: {psalm.sourceUrl}</span>
@@ -49,7 +49,7 @@ function PsalmReader({ psalm }: { psalm: Psalm }) {
 
       <header className="psalm-reader-header">
         <h1>{psalm.title}</h1>
-        <p className="psalm-reader-meta">Księga Psalmów · przekład ks. Jakuba Wujka</p>
+        <p className="psalm-reader-meta">Księga Psalmów w przekładzie ks. Jakuba Wujka</p>
         {psalm.summary && <p className="psalm-reader-summary">{psalm.summary}</p>}
       </header>
 

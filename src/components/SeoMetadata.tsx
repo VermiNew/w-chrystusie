@@ -35,7 +35,7 @@ interface RouteMetadata {
 
 const staticRoutes: Record<string, RouteMetadata> = {
   '/': {
-    title: 'W Chrystusie — modlitwy, pieśni i różaniec',
+    title: 'W Chrystusie: modlitwy, Pismo Święte, brewiarz i śpiewnik',
     description: DEFAULT_DESCRIPTION,
     canonicalPath: '/',
   },
@@ -46,16 +46,16 @@ const staticRoutes: Record<string, RouteMetadata> = {
   },
   '/pismo-swiete': {
     title: 'Pismo Święte | W Chrystusie',
-    description: `Pismo Święte w przekładzie ks. Jakuba Wujka — ${AVAILABLE_BOOK_COUNT} ksiąg Starego i Nowego Testamentu, ze źródłem każdego rozdziału.`,
+    description: `Pismo Święte w przekładzie ks. Jakuba Wujka: ${AVAILABLE_BOOK_COUNT} ksiąg Starego i Nowego Testamentu, ze źródłem każdego rozdziału.`,
     canonicalPath: '/pismo-swiete',
   },
   '/pismo-swiete/psalmy': {
-    title: 'Psalmy — pełne teksty | W Chrystusie',
+    title: 'Psalmy, pełne teksty | W Chrystusie',
     description: 'Pełne teksty 150 Psalmów w przekładzie Jakuba Wujka, z odnośnikiem do źródła.',
     canonicalPath: '/pismo-swiete/psalmy',
   },
   '/psalmy': {
-    title: 'Psalmy — pełne teksty | W Chrystusie',
+    title: 'Psalmy, pełne teksty | W Chrystusie',
     description: 'Pełne teksty 150 Psalmów w przekładzie Jakuba Wujka, z odnośnikiem do źródła.',
     canonicalPath: '/pismo-swiete/psalmy',
     noIndex: true,
@@ -66,7 +66,7 @@ const staticRoutes: Record<string, RouteMetadata> = {
     canonicalPath: '/spiewnik',
   },
   '/rozaniec': {
-    title: 'Różaniec — tajemnice i modlitwy | W Chrystusie',
+    title: 'Różaniec, tajemnice i modlitwy | W Chrystusie',
     description: 'Interaktywny przewodnik po Różańcu Świętym: tajemnice, pełne teksty modlitw i piętnaście obietnic.',
     canonicalPath: '/rozaniec',
   },
@@ -86,7 +86,7 @@ const staticRoutes: Record<string, RouteMetadata> = {
     canonicalPath: '/nabozenstwo-majowe',
   },
   '/liturgia-godzin': {
-    title: 'Liturgia Godzin — brewiarz | W Chrystusie',
+    title: 'Liturgia Godzin (brewiarz) | W Chrystusie',
     description: 'Brewiarz na każdy dzień: Jutrznia, Nieszpory, Kompleta i pozostałe Godziny z psałterza czterotygodniowego, w przekładzie ks. Jakuba Wujka. Działa offline.',
     canonicalPath: '/liturgia-godzin',
   },
@@ -130,7 +130,7 @@ function normalizeText(value: string) {
 const MAX_TITLE_LENGTH = 65
 
 function createDetailTitle(title: string, suffix: string) {
-  const withSuffix = `${title} — ${suffix} | ${SITE_NAME}`
+  const withSuffix = `${title}, ${suffix} | ${SITE_NAME}`
   return withSuffix.length <= MAX_TITLE_LENGTH ? withSuffix : `${title} | ${SITE_NAME}`
 }
 
@@ -189,7 +189,7 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
     if (!Number.isInteger(psalmNumber) || psalmNumber < 1 || psalmNumber > 150) return null
 
     return {
-      title: `Psalm ${psalmNumber} — pełny tekst | ${SITE_NAME}`,
+      title: `Psalm ${psalmNumber}, pełny tekst | ${SITE_NAME}`,
       description: `Pełny tekst Psalmu ${psalmNumber} w przekładzie Jakuba Wujka, z odnośnikiem do źródła.`,
       canonicalPath: `/pismo-swiete/psalmy/${psalmNumber}`,
       type: 'article',
@@ -206,7 +206,7 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
 
     if (chapterSegment === undefined) {
       return {
-        title: `${book.name} — przekład Jakuba Wujka | ${SITE_NAME}`,
+        title: `${book.name} w przekładzie Jakuba Wujka | ${SITE_NAME}`,
         description: `${book.name} w przekładzie ks. Jakuba Wujka: ${book.chapterCount} ${pluralPl(book.chapterCount, 'rozdział', 'rozdziały', 'rozdziałów')} z pełnym tekstem i źródłem.`,
         canonicalPath: `/pismo-swiete/${book.slug}`,
         section: 'Pismo Święte',

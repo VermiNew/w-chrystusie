@@ -1,4 +1,4 @@
-import { LuCloudDownload, LuDatabase, LuGithub, LuGlobe, LuHeart, LuInfo, LuLink, LuX } from 'react-icons/lu'
+import { LuGithub, LuGlobe, LuHeart, LuLink, LuX } from 'react-icons/lu'
 import { CrossMark } from './AppIcons'
 import { useEffect, useId, useRef, useState, useCallback } from 'react'
 import { Link } from 'react-router-dom'
@@ -88,10 +88,10 @@ export default function AboutModal({ open, onClose }: Props) {
     return () => dialog.removeEventListener('cancel', handle)
   }, [handleClose])
 
-  const tabs: { id: AboutTab; label: string; icon: React.ReactNode }[] = [
-    { id: 'about', label: 'O aplikacji', icon: <LuInfo aria-hidden="true" /> },
-    { id: 'offline', label: 'Offline', icon: <LuCloudDownload aria-hidden="true" /> },
-    { id: 'data', label: 'Dane', icon: <LuDatabase aria-hidden="true" /> },
+  const tabs: { id: AboutTab; label: string }[] = [
+    { id: 'about', label: 'O aplikacji' },
+    { id: 'offline', label: 'Offline' },
+    { id: 'data', label: 'Dane' },
   ]
 
   // Arrow keys move between tabs, as in a native tab list.
@@ -117,8 +117,9 @@ export default function AboutModal({ open, onClose }: Props) {
         </button>
 
         <div className="about-hero">
-          <CrossMark className="about-hero-cross" aria-hidden="true" />
-          <h2 id={titleId} className="about-hero-title">W Chrystusie</h2>
+          <h2 id={titleId} className="about-hero-title">
+            <CrossMark className="about-hero-cross" aria-hidden="true" /> W Chrystusie
+          </h2>
           <p className="about-hero-tagline">Modlitewnik, śpiewnik i Pismo Święte</p>
         </div>
 
@@ -135,7 +136,6 @@ export default function AboutModal({ open, onClose }: Props) {
               tabIndex={activeTab === tab.id ? 0 : -1}
               onClick={() => setActiveTab(tab.id)}
             >
-              {tab.icon}
               <span>{tab.label}</span>
             </button>
           ))}
@@ -151,8 +151,8 @@ export default function AboutModal({ open, onClose }: Props) {
           {activeTab === 'about' && (
             <>
               <p className="about-desc">
-                Polska katolicka aplikacja — modlitwy, Pismo Święte, Liturgia Godzin,
-                pieśni kościelne, różaniec i koronka w jednym miejscu. Działa także bez internetu.
+                Polska aplikacja katolicka z modlitwami, Pismem Świętym, Liturgią Godzin,
+                pieśniami, różańcem i koronką. Działa także bez internetu.
                 W bazie jest {contentCounts.prayers} modlitw i {contentCounts.songs} pieśni.
               </p>
 

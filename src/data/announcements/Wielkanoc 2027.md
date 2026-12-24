@@ -1,12 +1,12 @@
 ---
-title: Chrystus zmartwychwstał! — Wielkanoc
+title: Wielkanoc
 date: 2027-03-27
 until: 2027-04-04
 pinned: false
 category: Święta i wspomnienia
 ---
 
-**Alleluja! Chrystus zmartwychwstał — prawdziwie zmartwychwstał!**
+**Chrystus zmartwychwstał! Prawdziwie zmartwychwstał! Alleluja!**
 
 W niedzielę **28 marca** świętujemy **Zmartwychwstanie Pańskie**. Dzień rozpoczyna radosna **Rezurekcja**. Śniadanie wielkanocne zacznijmy od modlitwy i podzielenia się poświęconym jajkiem.
 

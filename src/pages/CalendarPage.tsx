@@ -118,7 +118,7 @@ export default function CalendarPage() {
           </button>
           <p className="calendar-day-date">
             {formatLong(selected)}
-            {isSameDay(selected, today) && <span className="calendar-today-badge">dzisiaj</span>}
+            {isSameDay(selected, today) && <span className="calendar-today-badge">(dzisiaj)</span>}
           </p>
           <button type="button" onClick={() => shiftDays(1)} aria-label="Następny dzień">
             <LuChevronRight aria-hidden="true" />
@@ -196,7 +196,7 @@ export default function CalendarPage() {
         <p className="calendar-legend">
           <span><strong>U</strong> uroczystość</span>
           <span><strong>Ś</strong> święto</span>
-          <span>Kropka — kolor szat liturgicznych</span>
+          <span>Kropka pokazuje kolor szat liturgicznych.</span>
         </p>
       </section>
 
@@ -212,7 +212,7 @@ export default function CalendarPage() {
                     ? <LuBookOpen aria-hidden="true" />
                     : <LuMusic aria-hidden="true" />}
                   <span className="calendar-day-text-title">{text.title}</span>
-                  <span className="calendar-day-text-reason">{text.kind === 'prayer' ? 'modlitwa' : 'pieśń'} · {text.reason}</span>
+                  <span className="calendar-day-text-reason">{text.kind === 'prayer' ? 'Modlitwa' : 'Pieśń'}, {text.reason}</span>
                 </Link>
               </li>
             ))}
