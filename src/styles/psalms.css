@@ -8,14 +8,6 @@
   margin-bottom: 1.5rem;
 }
 
-.psalms-eyebrow {
-  margin: 0 0 0.35rem;
-  color: var(--color-primary);
-  font-size: 0.75rem;
-  font-weight: 700;
-  animation: content-fade-in 0.4s ease both;
-}
-
 .psalms-header h1 {
   margin-bottom: 0.5rem;
 }
@@ -123,7 +115,6 @@
 @media (hover: hover) and (pointer: fine) {
   .psalm-index-grid a:hover {
     border-color: var(--color-primary);
-    transform: translateY(-1px);
   }
 }
 
@@ -153,19 +144,23 @@
   margin-bottom: 1.5rem;
 }
 
+/* Left-aligned like every other entry page: title, then a quiet line about the translation */
 .psalm-reader-header {
-  margin: 2rem auto;
-  text-align: center;
-  animation: content-fade-in 0.5s ease both;
+  margin: 0 0 1.75rem;
 }
 
 .psalm-reader-header h1 {
-  margin: 0.35rem 0 0.75rem;
+  margin: 0 0 0.25rem;
 }
 
-.psalm-reader-header > p:last-child {
+.psalm-reader-meta {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.psalm-reader-summary {
   max-width: 38rem;
-  margin: 0 auto;
+  margin: 0.75rem 0 0;
   color: var(--color-text-muted);
   font-family: var(--font-serif);
   font-size: 1.05rem;
@@ -175,7 +170,7 @@
 
 .psalm-verses {
   max-width: 42rem;
-  margin: 0 auto 2rem;
+  margin: 0 0 2rem;
   font-family: var(--font-serif);
   font-size: calc(1.12rem * var(--content-reading-scale, 1));
   line-height: 1.8;
@@ -279,10 +274,6 @@
 @media (max-width: 650px) {
   .psalm-index-grid {
     grid-template-columns: 1fr;
-  }
-
-  .psalm-reader-header {
-    margin: 1.5rem auto;
   }
 
   .psalm-verses {
@@ -501,7 +492,6 @@
 .chapter-nav-button:hover {
   text-decoration: underline;
 }
-
 
 /* Books whose Wikisource transcription is not proofread yet (1839–1840 edition). */
 .scripture-unverified-notice > svg {

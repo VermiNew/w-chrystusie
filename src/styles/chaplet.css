@@ -153,7 +153,6 @@
     background: var(--color-hover-bg);
     border-color: var(--color-primary);
     box-shadow: 0 3px 12px rgba(var(--color-shadow-rgb), 0.1);
-    transform: translateY(-1px);
   }
 }
 
@@ -246,6 +245,5 @@
 .chaplet-intro-start:hover {
   background-color: color-mix(in srgb, var(--color-primary) 85%, var(--color-darken));
   box-shadow: 0 4px 16px rgba(var(--color-primary-rgb), 0.3);
-  translate: 0 -2px;
 }
 

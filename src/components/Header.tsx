@@ -55,7 +55,7 @@ export default function Header() {
               {DESKTOP_LINKS.map(({ to, label }) => (
                 <li key={to}>
                   <NavLink to={to} className="nav-desktop-link">
-                    {label}
+                    <span className="bold-safe" data-text={label}>{label}</span>
                     {to === '/ogloszenia' && unread > 0 && (
                       <span className="nav-badge"><span className="sr-only">(nieprzeczytane)</span></span>
                     )}

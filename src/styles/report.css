@@ -4,7 +4,6 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
   gap: 0.75rem;
   margin-top: 1.5rem;
 }
@@ -18,7 +17,6 @@
   align-items: center;
   gap: 0.4rem;
   min-height: 44px;
-  margin-left: auto;
   padding: 0 0.6rem;
   color: var(--color-text-muted);
   background: none;

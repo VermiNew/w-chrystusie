@@ -1,8 +1,8 @@
 /* Sources and recommended materials */
 
 .sources-page {
-  max-width: 880px;
-  margin: 0 auto;
+  /* Same width and left edge as the other pages */
+  max-width: none;
 }
 
 .sources-header {
@@ -20,7 +20,6 @@
 .sources-eyebrow {
   animation: content-fade-in 0.4s ease both;
 }
-
 
 .sources-section + .sources-section {
   margin-top: 3rem;
@@ -134,7 +133,6 @@
     background: var(--color-hover-bg);
     border-color: var(--color-primary);
     box-shadow: 0 6px 18px rgba(var(--color-shadow-rgb), 0.08);
-    transform: translateY(-2px);
   }
 }
 
@@ -267,7 +265,6 @@
 @media (hover: hover) {
   .material-buy-link:hover {
     box-shadow: 0 5px 18px rgba(var(--color-header-bg-rgb), 0.24);
-    transform: translateY(-1px);
   }
 }
 
@@ -422,7 +419,6 @@
 .prayer-completion-button:hover {
   border-color: var(--color-primary);
   background: var(--color-hover-bg);
-  transform: translateY(-1px);
 }
 
 .prayer-completion-button:focus-visible {

@@ -1,8 +1,10 @@
 /* Liturgy of the Hours (/liturgia-godzin). Day colours reuse .liturgy-color from home.css. */
 
 .brev-page {
+  /* Narrower reading column, but on the same left edge as the other pages,
+     so the title does not jump sideways when switching tabs */
   max-width: 46rem;
-  margin: 0 auto;
+  margin: 0;
 }
 
 .brev-eyebrow {
