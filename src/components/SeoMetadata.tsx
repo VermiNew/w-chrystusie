@@ -10,7 +10,7 @@ import { toSlug } from '../data/slug'
 const SITE_NAME = 'W Chrystusie'
 const AVAILABLE_BOOK_COUNT = scriptureCatalog.filter((book) => book.isAvailable).length
 // Describes what public/og-image.jpg shows (the same picture on every page)
-const OG_IMAGE_ALT = 'Logo W Chrystusie: biała gołębica na niebieskim tle i napis „Polska aplikacja katolicka”'
+const OG_IMAGE_ALT = 'Napis „W Chrystusie” z krzyżem, pod nim: modlitwy, Pismo Święte, brewiarz, śpiewnik, różaniec i koronka'
 const DEFAULT_DESCRIPTION = 'Polska aplikacja katolicka: modlitwy, Pismo Święte w przekładzie ks. Jakuba Wujka, brewiarz, śpiewnik, różaniec i koronka. Bez reklam, działa też bez internetu.'
 const DEFAULT_IMAGE_PATH = '/og-image.jpg'
 
@@ -364,7 +364,7 @@ export default function SeoMetadata() {
     setMeta('name', 'twitter:title', metadata.title)
     setMeta('name', 'twitter:description', metadata.description)
     setMeta('name', 'twitter:image', imageUrl)
-    setMeta('name', 'twitter:image:alt', `W Chrystusie — ${metadata.title}`)
+    setMeta('name', 'twitter:image:alt', OG_IMAGE_ALT)
 
     const publishedMeta = document.head.querySelector<HTMLMetaElement>('meta[property="article:published_time"]')
     const sectionMeta = document.head.querySelector<HTMLMetaElement>('meta[property="article:section"]')
