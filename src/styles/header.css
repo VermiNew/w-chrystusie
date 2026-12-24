@@ -126,9 +126,10 @@
 }
 
 .nav-desktop-link.active {
+  /* The pill and the colour mark the current page; the weight stays the same, so the text
+     never grows and stays centred in its pill */
   color: var(--color-primary);
   background: var(--color-primary-soft);
-  font-weight: 700;
 }
 
 /* Unread announcements dot */
@@ -198,10 +199,6 @@
   white-space: nowrap;
 }
 
-/* The label keeps the width of its bold form (see .bold-safe), so it does not twitch when active */
-.tabbar-label.bold-safe {
-  justify-items: center;
-}
 
 .tabbar-item:active .tabbar-icon {
   transform: scale(0.92);
@@ -209,7 +206,6 @@
 
 .tabbar-item.active {
   color: var(--color-primary);
-  font-weight: 700;
 }
 
 .tabbar-item.active .tabbar-icon {
