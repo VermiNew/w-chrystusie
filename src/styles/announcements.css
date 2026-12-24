@@ -16,7 +16,6 @@
 .announcement-list {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
 }
 
 .announcement-past-heading {
@@ -25,16 +24,13 @@
   font-size: 1.05rem;
 }
 
+/* One list with dividers, like a notice board, not a stack of separate cards */
 .announcement-card {
-  background: var(--color-surface);
-  border: var(--border-width) solid var(--color-border);
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  animation: list-item-in 0.35s ease both;
+  border-bottom: 1px solid var(--color-border);
 }
 
-.announcement-card--pinned {
-  border-color: var(--color-hover-border);
+.announcement-card:first-child {
+  border-top: 1px solid var(--color-border);
 }
 
 /* Unread is shown by the red dot alone: with many new items, tinted cards would all look alike. */
@@ -54,7 +50,7 @@
   align-items: center;
   gap: 0.5rem;
   width: 100%;
-  padding: 1rem 1.25rem;
+  padding: 0.9rem 0.25rem;
   background: none;
   border: none;
   cursor: pointer;
@@ -81,8 +77,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  color: var(--color-primary);
-  font-weight: 600;
+  color: var(--color-text-muted);
   font-size: 0.8rem;
 }
 
@@ -92,11 +87,11 @@
 
 .announcement-card-title {
   font-family: var(--font-heading);
-  font-size: 1.15rem;
-  font-weight: 600;
+  font-size: 1.1rem;
+  font-weight: 700;
   margin: 0;
   flex: 1;
-  color: var(--color-primary);
+  color: var(--color-text);
 }
 
 .announcement-card-toggle {
@@ -106,7 +101,7 @@
 }
 
 .announcement-card-body {
-  padding: 0 1.25rem 1.25rem;
+  padding: 0 0.25rem 1.25rem;
   font-family: var(--font-reading);
   line-height: 1.8;
   animation: content-fade-in 0.3s ease both;
@@ -220,7 +215,6 @@
   font-style: italic;
 }
 
-
 /* "Show older" button under the paged announcement list */
 .announcement-more {
   display: block;
@@ -231,7 +225,7 @@
   color: var(--color-primary);
   background: none;
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
   transition: border-color 0.2s, background-color 0.2s;
 }

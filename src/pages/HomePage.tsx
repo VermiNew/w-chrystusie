@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { LuChevronRight, LuStar } from 'react-icons/lu'
+import { LuChevronRight } from 'react-icons/lu'
 import { getIndexPrayerOfDay, prayerIndex, songIndex } from '../data/contentIndex'
 import { getHourForTime, hourNames, type HourId } from '../data/breviaryHours'
 import { colorNames, getLiturgicalDay, getNextCelebration } from '../data/liturgicalCalendar'
@@ -56,7 +56,6 @@ function readSavedPosition(storageKey: string): number {
 const hasPrayer = (id: string) => prayerIndex.some((entry) => entry.id === id)
 
 interface NowSuggestion {
-  time: string
   title: string
   note: string
   to: string
@@ -67,7 +66,6 @@ interface NowSuggestion {
 function getNowSuggestion(now: Date, isEaster: boolean, rosaryName: string): NowSuggestion {
   const hour = now.getHours()
   const rosary: NowSuggestion = {
-    time: 'Dziś',
     title: `Różaniec, ${rosaryName.toLowerCase()}`,
     note: 'Pięć dziesiątków, około 20 minut',
     to: '/rozaniec',
@@ -75,23 +73,23 @@ function getNowSuggestion(now: Date, isEaster: boolean, rosaryName: string): Now
   }
 
   if (hour >= 5 && hour < 10) {
-    return { time: 'Rano', title: 'Jutrznia', note: 'Liturgia Godzin', to: hourPath('lauds'), action: 'Otwórz brewiarz' }
+    return { title: 'Jutrznia', note: 'Liturgia Godzin', to: hourPath('lauds'), action: 'Otwórz brewiarz' }
   }
   if (hour === 12) {
     // In Eastertide the Regina Caeli is said in place of the Angelus.
     const id = isEaster && hasPrayer('Regina Caeli') ? 'Regina Caeli' : 'Anioł Pański'
     if (hasPrayer(id)) {
-      return { time: 'Południe', title: id, note: 'Krótka modlitwa maryjna', to: prayerPath(id), action: 'Módl się' }
+      return { title: id, note: 'Krótka modlitwa maryjna', to: prayerPath(id), action: 'Módl się' }
     }
   }
   if (hour === 15) {
-    return { time: '15:00', title: 'Koronka do Miłosierdzia Bożego', note: 'Godzina Miłosierdzia, około 10 minut', to: '/koronka', action: 'Zacznij koronkę' }
+    return { title: 'Koronka do Miłosierdzia Bożego', note: 'Godzina Miłosierdzia, około 10 minut', to: '/koronka', action: 'Zacznij koronkę' }
   }
   if (hour >= 18 && hour < 21) {
-    return { time: 'Wieczór', title: 'Nieszpory', note: 'Liturgia Godzin', to: hourPath('vespers'), action: 'Otwórz brewiarz' }
+    return { title: 'Nieszpory', note: 'Liturgia Godzin', to: hourPath('vespers'), action: 'Otwórz brewiarz' }
   }
   if (hour >= 21 || hour < 5) {
-    return { time: 'Noc', title: 'Kompleta', note: 'Modlitwa przed snem', to: hourPath('compline'), action: 'Otwórz brewiarz' }
+    return { title: 'Kompleta', note: 'Modlitwa przed snem', to: hourPath('compline'), action: 'Otwórz brewiarz' }
   }
   return rosary
 }
@@ -141,8 +139,8 @@ export default function HomePage() {
           {day.title}
         </h1>
         <p className="home-day-meta">
-          {day.season.name} · kolor szat {colorNames[day.color]}
-          {day.holyDayOfObligation && <> · <strong>dzień święty nakazany</strong></>}
+          {day.season.name}, kolor szat: {colorNames[day.color]}.
+          {day.holyDayOfObligation && <> <strong>Dzień święty nakazany.</strong></>}
         </p>
       </header>
 
@@ -150,7 +148,7 @@ export default function HomePage() {
         <div className="home-main">
           <section className="home-now" aria-labelledby="home-now-title">
             <h2 id="home-now-title" className="home-now-title">{suggestion.title}</h2>
-            <p className="home-now-note">{suggestion.time} · {suggestion.note}</p>
+            <p className="home-now-note">{suggestion.note}</p>
             <Link to={suggestion.to} className="button-primary home-now-action">
               {suggestion.action}
             </Link>
@@ -185,9 +183,10 @@ export default function HomePage() {
         </div>
 
         <aside className="home-side">
-          <section className="home-section" aria-labelledby="home-favorites-title">
-            <h2 id="home-favorites-title" className="home-section-title">Ulubione</h2>
-            {favoriteTargets.length > 0 ? (
+          {/* Shown once something is starred; the star sits in every prayer's and song's tools */}
+          {favoriteTargets.length > 0 && (
+            <section className="home-section" aria-labelledby="home-favorites-title">
+              <h2 id="home-favorites-title" className="home-section-title">Ulubione</h2>
               <ul className="home-chips">
                 {favoriteTargets.map((item) => (
                   <li key={item.path}>
@@ -195,12 +194,8 @@ export default function HomePage() {
                   </li>
                 ))}
               </ul>
-            ) : (
-              <p className="home-empty">
-                <LuStar aria-hidden="true" /> Dotknij gwiazdki przy modlitwie lub pieśni, a pojawi się tutaj.
-              </p>
-            )}
-          </section>
+            </section>
+          )}
 
           {next && (
             <section className="home-section" aria-labelledby="home-next-title">

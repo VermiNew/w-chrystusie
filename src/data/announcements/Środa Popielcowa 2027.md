@@ -1,12 +1,12 @@
 ---
-title: Środa Popielcowa — początek Wielkiego Postu
+title: Środa Popielcowa
 date: 2027-02-08
 until: 2027-02-14
 pinned: false
 category: Okres liturgiczny
 ---
 
-**10 lutego** to **Środa Popielcowa** — początek Wielkiego Postu. Przyjmując popiół na głowy, słyszymy: „Nawracajcie się i wierzcie w Ewangelię”.
+**10 lutego** to **Środa Popielcowa**, początek Wielkiego Postu. Przyjmując popiół na głowy, słyszymy: „Nawracajcie się i wierzcie w Ewangelię”.
 
 ## Post ścisły
 

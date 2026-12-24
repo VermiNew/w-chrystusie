@@ -316,7 +316,7 @@ export default function RemindersModal({ open, onClose }: Props) {
                       <input
                         type="time"
                         className="reminders-time-input"
-                        aria-label={`${reminder.label} — godzina ${i + 1}`}
+                        aria-label={`${reminder.label}, godzina ${i + 1}`}
                         value={time}
                         onChange={(e) => handleTimeChange(reminder.id, i, e.target.value)}
                       />

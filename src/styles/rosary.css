@@ -15,7 +15,7 @@
   color: var(--color-text-muted);
   background: rgba(var(--color-primary-rgb), 0.06);
   border: 1px solid rgba(var(--color-primary-rgb), 0.14);
-  border-radius: 9px;
+  border-radius: var(--radius-sm);
   font-size: 0.9rem;
   line-height: 1.6;
   animation: content-fade-in 0.45s ease 0.16s both;
@@ -48,7 +48,7 @@
   padding: 1rem 1.25rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   font-size: 1rem;
   font-family: inherit;
   color: var(--color-text);
@@ -104,7 +104,7 @@
   margin-bottom: 0.65rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   overflow: hidden;
 }
 
@@ -373,7 +373,7 @@
   padding: 0.75rem 0.9rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
   transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
@@ -421,7 +421,6 @@
 @media (hover: hover) {
   .rosary-optional-ending:hover {
     border-color: var(--color-primary);
-    box-shadow: 0 3px 12px rgba(var(--color-shadow-rgb), 0.08);
   }
 }
 
@@ -463,15 +462,12 @@
   font-weight: 600;
   background: var(--color-header-bg);
   border: 1px solid var(--color-header-bg);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
   transition: box-shadow 0.2s, transform 0.2s;
 }
 
 @media (hover: hover) {
-  .optional-rosary-ending-complete:hover {
-    box-shadow: 0 5px 18px rgba(var(--color-header-bg-rgb), 0.24);
-  }
 }
 
 .optional-rosary-ending-complete:active {

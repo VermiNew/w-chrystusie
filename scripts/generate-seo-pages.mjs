@@ -39,7 +39,7 @@ if (!configuredSiteUrl) {
 const staticPages = [
   {
     path: '/',
-    title: 'W Chrystusie — modlitwy, pieśni i różaniec',
+    title: 'W Chrystusie: modlitwy, Pismo Święte, brewiarz i śpiewnik',
     description: defaultDescription,
   },
   {
@@ -50,11 +50,11 @@ const staticPages = [
   {
     path: '/pismo-swiete',
     title: 'Pismo Święte | W Chrystusie',
-    description: `Pismo Święte w przekładzie ks. Jakuba Wujka — ${availableBooks.length} ksiąg Starego i Nowego Testamentu, ze źródłem każdego rozdziału.`,
+    description: `Pismo Święte w przekładzie ks. Jakuba Wujka: ${availableBooks.length} ksiąg Starego i Nowego Testamentu, ze źródłem każdego rozdziału.`,
   },
   {
     path: '/pismo-swiete/psalmy',
-    title: 'Psalmy — pełne teksty | W Chrystusie',
+    title: 'Psalmy, pełne teksty | W Chrystusie',
     description: 'Pełne teksty 150 Psalmów w przekładzie Jakuba Wujka, z odnośnikiem do źródła.',
   },
   {
@@ -64,7 +64,7 @@ const staticPages = [
   },
   {
     path: '/rozaniec',
-    title: 'Różaniec — tajemnice i modlitwy | W Chrystusie',
+    title: 'Różaniec, tajemnice i modlitwy | W Chrystusie',
     description: 'Interaktywny przewodnik po Różańcu Świętym: tajemnice, pełne teksty modlitw i piętnaście obietnic.',
   },
   {
@@ -84,7 +84,7 @@ const staticPages = [
   },
   {
     path: '/liturgia-godzin',
-    title: 'Liturgia Godzin — brewiarz | W Chrystusie',
+    title: 'Liturgia Godzin (brewiarz) | W Chrystusie',
     description: 'Brewiarz na każdy dzień: Jutrznia, Nieszpory, Kompleta i pozostałe Godziny z psałterza czterotygodniowego, w przekładzie ks. Jakuba Wujka. Działa offline.',
   },
   {
@@ -169,7 +169,7 @@ function createDescription(title, body, contentType) {
 const MAX_TITLE_LENGTH = 65
 
 function createDetailTitle(title, suffix) {
-  const withSuffix = `${title} — ${suffix} | ${siteName}`
+  const withSuffix = `${title}, ${suffix} | ${siteName}`
   return suffix && withSuffix.length <= MAX_TITLE_LENGTH ? withSuffix : `${title} | ${siteName}`
 }
 
@@ -475,7 +475,7 @@ const scripturePages = availableBooks
     return [
       {
         path: `/pismo-swiete/${book.slug}`,
-        title: `${book.name} — przekład Jakuba Wujka | ${siteName}`,
+        title: `${book.name} w przekładzie Jakuba Wujka | ${siteName}`,
         heading: book.name,
         description,
         section: 'Pismo Święte',

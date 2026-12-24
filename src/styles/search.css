@@ -5,7 +5,7 @@
   padding: 0.75rem 1rem;
   font-size: 1.1rem;
   border: 1px solid var(--color-border-strong);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   outline: none;
   background: var(--color-surface);
   color: var(--color-text);
@@ -103,7 +103,7 @@
   color: var(--color-text);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   outline: none;
   font: inherit;
   transition: border-color 0.2s, box-shadow 0.2s;
@@ -189,7 +189,7 @@
   color: var(--color-text);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   text-decoration: none;
 }
 
@@ -200,7 +200,6 @@
 
 .search-result-clickable:hover {
   border-color: var(--color-primary);
-  box-shadow: 0 2px 8px rgba(var(--color-shadow-rgb), 0.08);
 }
 
 .search-result-clickable:focus-visible {
@@ -259,7 +258,7 @@
   font-weight: 600;
   background: var(--color-surface);
   border: 1px solid var(--color-border-strong);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
 }
 
@@ -283,7 +282,6 @@
     grid-template-columns: 1fr;
   }
 }
-
 
 /* Recent phrases shown under the empty search field. */
 .search-history {

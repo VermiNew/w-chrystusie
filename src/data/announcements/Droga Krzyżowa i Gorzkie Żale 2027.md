@@ -6,7 +6,7 @@ pinned: false
 category: Nabożeństwa
 ---
 
-W Wielkim Poście zapraszamy na dwa tradycyjne nabożeństwa pasyjne:
+W Wielkim Poście parafie odprawiają dwa tradycyjne nabożeństwa pasyjne:
 
 - **Droga Krzyżowa** — w piątki, rozważanie czternastu stacji męki Pana Jezusa;
 - **Gorzkie Żale** — w niedziele, śpiewane rozmyślanie o cierpieniu Chrystusa i boleściach Jego Matki.
