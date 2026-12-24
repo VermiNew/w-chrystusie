@@ -9,7 +9,7 @@
 - [x] Wyszukiwarka globalna
 - [x] Strona główna (hero, kafelki sekcji, animacje)
 - [x] Responsywny hamburger menu (fullscreen, backdrop blur, staggered animations)
-- [x] Czcionki: Space Grotesk, Literata, Poppins (Google Fonts)
+- [x] Czcionki: Atkinson Hyperlegible i Literata (pliki w `public/fonts`)
 - [x] CSS variables — kolory i czcionki
 - [x] Migracja danych z JSON na Markdown z frontmatter
 - [x] Interaktywny różaniec — wybór tajemnic, krok po kroku, pasek postępu
@@ -47,7 +47,7 @@
 - [x] Jeden zestaw ikon (Lucide), bez ozdobników „w stylu AI” (rozmycia, etykiety nad tytułami, strzałki w przyciskach); listy rozwijane w stylu aplikacji
 - [x] Przegląd tekstów interfejsu („Automatycznie” zamiast „Jak w telefonie”, jedna nazwa koronki, prosty opis przypomnień)
 - [ ] Obrazy tajemnic różańca z domeny publicznej (Wikimedia Commons) — pobieranie z serwera było zablokowane limitem zapytań; do dodania z opisem autora i źródła
-- [ ] Do decyzji: usunięcie nieużywanych już plików (komponenty `DevotionChoiceDialog` i `LiturgyToday`, `nav-tool-buttons.css`, `theme-toggle.css`, fonty Poppins i Space Grotesk w `public/fonts`)
+- [ ] Do decyzji: usunięcie nieużywanych już plików (komponenty `DevotionChoiceDialog` i `LiturgyToday`, `nav-tool-buttons.css`, `theme-toggle.css`)
 
 ## Do zrobienia — refaktor
 
