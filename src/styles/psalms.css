@@ -354,18 +354,40 @@
 }
 
 .testament-heading {
-  margin-top: 1.5rem;
-  margin-bottom: 0.75rem;
-  color: var(--color-primary);
+  margin-top: 1.75rem;
+  margin-bottom: 0.6rem;
 }
 
+/* One grouped list with dividers instead of a separate card for each of the 73 books */
 .book-list {
   list-style: none;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-  margin-bottom: 1rem;
+  margin: 0 0 1rem;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.book-list li + li {
+  border-top: 1px solid var(--color-border);
+}
+
+@media (min-width: 820px) {
+  .book-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(var(--book-rows), auto);
+    grid-auto-flow: column;
+  }
+
+  .book-list-right {
+    border-left: 1px solid var(--color-border);
+  }
+
+  .book-list li.book-list-right-first {
+    border-top: 0;
+  }
 }
 
 .book-item {
@@ -376,14 +398,12 @@
   position: relative;
   overflow: hidden;
   width: 100%;
+  min-height: 48px;
   text-align: left;
-  padding: 0.75rem 1rem;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
+  padding: 0.6rem 1rem;
   font-size: 1rem;
   cursor: pointer;
-  transition: background-color 0.2s, border-color 0.2s;
+  transition: background-color 0.2s;
   color: inherit;
   text-decoration: none;
 }
@@ -397,12 +417,15 @@
 .book-item--pending {
   cursor: default;
   color: var(--color-text-muted);
-  background: rgba(var(--color-primary-rgb), 0.04);
 }
 
-.book-item:hover {
+a.book-item:hover {
   background-color: var(--color-hover-bg);
-  border-color: var(--color-hover-border);
+}
+
+a.book-item:focus-visible {
+  outline: 3px solid rgba(var(--color-primary-rgb), 0.28);
+  outline-offset: -3px;
 }
 
 .chapter-grid {
