@@ -47,7 +47,7 @@
   padding: 0.9rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   transition: background-color 0.2s, border-color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
 
@@ -55,7 +55,7 @@
   width: 58px;
   height: 58px;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
 }
 
 .source-card--wide-logo {
@@ -132,7 +132,6 @@
   .source-card:hover {
     background: var(--color-hover-bg);
     border-color: var(--color-primary);
-    box-shadow: 0 6px 18px rgba(var(--color-shadow-rgb), 0.08);
   }
 }
 
@@ -162,7 +161,7 @@
   overflow: hidden;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
   animation: list-item-in 0.5s ease both;
 }
 .material-card:nth-child(1) { animation-delay: 0.1s; }
@@ -227,7 +226,7 @@
   font-size: 0.88rem;
   font-weight: 600;
   background: var(--color-header-bg);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   transition: box-shadow 0.2s, transform 0.2s;
 }
 
@@ -263,9 +262,6 @@
 }
 
 @media (hover: hover) {
-  .material-buy-link:hover {
-    box-shadow: 0 5px 18px rgba(var(--color-header-bg-rgb), 0.24);
-  }
 }
 
 .materials-note {
@@ -329,43 +325,21 @@
 
 .prayer-completion {
   width: min(100%, 38rem);
-  padding: clamp(2rem, 6vw, 3.5rem);
+  padding: clamp(2rem, 6vw, 3.5rem) 0;
   text-align: center;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: 20px;
-  box-shadow: 0 16px 48px rgba(var(--color-shadow-rgb), 0.08);
   animation: content-fade-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.prayer-completion-icon {
-  display: grid;
-  place-items: center;
-  width: 4rem;
-  height: 4rem;
-  margin: 0 auto 1.25rem;
-  color: var(--color-primary);
-  background: rgba(var(--color-primary-rgb), 0.1);
-  border-radius: 50%;
-}
 
-.prayer-completion-icon svg {
-  display: block;
-  width: 1.75rem;
-  height: 1.75rem;
-}
 
-.prayer-completion-eyebrow {
-  margin: 0 0 0.4rem;
-  color: var(--color-text-muted);
-  font-size: 0.78rem;
-  font-weight: 600;
-}
 
 .prayer-completion h1 {
   margin-bottom: 1rem;
   color: var(--color-primary);
-  font-size: clamp(2.25rem, 8vw, 3.25rem);
+  /* Set like the prayer text it closes */
+  font-family: var(--font-reading);
+  font-weight: 600;
+  font-size: clamp(2.5rem, 9vw, 3.5rem);
   animation: none;
 }
 
@@ -402,7 +376,7 @@
   color: var(--color-primary);
   background: var(--color-surface);
   border: 1px solid var(--color-border-strong);
-  border-radius: 9px;
+  border-radius: var(--radius-sm);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -446,8 +420,7 @@
 
 @media (max-width: 480px) {
   .prayer-completion {
-    padding: 2rem 1.25rem;
-    border-radius: 14px;
+    padding: 2rem 0;
   }
 
   .prayer-completion-actions {

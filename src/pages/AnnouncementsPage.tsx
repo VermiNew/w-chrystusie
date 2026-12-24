@@ -71,8 +71,8 @@ function AnnouncementCard({ announcement }: { announcement: Announcement }) {
             </span>
           )}
           {!isRead && unreadCandidateIds.includes(announcement.id) && <span className="announcement-unread-dot"><span className="sr-only">Nieprzeczytane</span></span>}
-          <span className="announcement-category">{announcement.category}</span>
           <span className="announcement-card-date">{formatDate(announcement.date)}</span>
+          <span className="announcement-category">{announcement.category}</span>
         </div>
         <h2 className="announcement-card-title">{announcement.title}</h2>
         <span className="announcement-card-toggle">
