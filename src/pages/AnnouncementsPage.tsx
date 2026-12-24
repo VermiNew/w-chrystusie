@@ -1,4 +1,4 @@
-import { LuArrowLeft, LuChevronDown, LuChevronUp, LuPin } from 'react-icons/lu'
+import { LuArrowLeft, LuChevronDown, LuPin } from 'react-icons/lu'
 import { Fragment, useState, useEffect } from 'react'
 import { useParams, Link, Navigate } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
@@ -76,7 +76,7 @@ function AnnouncementCard({ announcement }: { announcement: Announcement }) {
         </div>
         <h2 className="announcement-card-title">{announcement.title}</h2>
         <span className="announcement-card-toggle">
-          {expanded ? <LuChevronUp size={12} /> : <LuChevronDown size={12} />}
+          <LuChevronDown size={12} aria-hidden="true" />
         </span>
       </button>
       {expanded && (

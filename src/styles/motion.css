@@ -1,0 +1,243 @@
+/* Motion: page transitions and small responses to what the reader does.
+   Only transform and opacity move, so nothing shifts the layout. Reduced motion and the
+   accessibility mode switch all of it off (see index.css). */
+
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --duration-fast: 140ms;
+  --duration: 220ms;
+  --duration-slow: 320ms;
+}
+
+/* ---- Page transitions (View Transitions API, started in App.tsx) ---- */
+
+/* Header and tab bar stay in place; only the page underneath changes */
+.header {
+  view-transition-name: site-header;
+}
+
+.tabbar {
+  view-transition-name: site-tabbar;
+}
+
+::view-transition-group(site-header),
+::view-transition-group(site-tabbar) {
+  animation: none;
+}
+
+::view-transition-old(site-header),
+::view-transition-new(site-header),
+::view-transition-old(site-tabbar),
+::view-transition-new(site-tabbar) {
+  animation-duration: var(--duration-fast);
+}
+
+/* Between tabs: the old page fades out, the new one rises softly */
+::view-transition-old(root) {
+  animation: page-out var(--duration-fast) var(--ease-in) both;
+}
+
+/* The new page starts as the old one is nearly gone, so the two texts barely overlap */
+::view-transition-new(root) {
+  animation: page-in var(--duration-slow) var(--ease-out) 90ms both;
+}
+
+/* Into a section (a prayer from the list) the new page comes from the right; back out, from the left */
+:root[data-page-transition='forward']::view-transition-old(root) {
+  animation-name: page-out-left;
+}
+
+:root[data-page-transition='forward']::view-transition-new(root) {
+  animation-name: page-in-right;
+}
+
+:root[data-page-transition='back']::view-transition-old(root) {
+  animation-name: page-out-right;
+}
+
+:root[data-page-transition='back']::view-transition-new(root) {
+  animation-name: page-in-left;
+}
+
+@keyframes page-out {
+  to { opacity: 0; transform: translateY(-4px); }
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(10px); }
+}
+
+@keyframes page-out-left {
+  to { opacity: 0; transform: translateX(-24px); }
+}
+
+@keyframes page-in-right {
+  from { opacity: 0; transform: translateX(32px); }
+}
+
+@keyframes page-out-right {
+  to { opacity: 0; transform: translateX(24px); }
+}
+
+@keyframes page-in-left {
+  from { opacity: 0; transform: translateX(-32px); }
+}
+
+/* Without the API the new page fades in by itself; with it, the transition does that */
+:root[data-page-transition] .main {
+  animation: none;
+}
+
+/* The parts of a page follow one another quickly (only the first few, so long texts do not wait) */
+.page > :nth-child(-n + 8) {
+  animation: page-part-in var(--duration-slow) var(--ease-out) both;
+}
+
+.page > :nth-child(2) { animation-delay: 30ms; }
+.page > :nth-child(3) { animation-delay: 60ms; }
+.page > :nth-child(4) { animation-delay: 90ms; }
+.page > :nth-child(5) { animation-delay: 120ms; }
+.page > :nth-child(6) { animation-delay: 150ms; }
+.page > :nth-child(7) { animation-delay: 180ms; }
+.page > :nth-child(8) { animation-delay: 210ms; }
+
+@keyframes page-part-in {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+/* ---- Responses to touch, click and keyboard ---- */
+
+button,
+summary,
+.button-primary,
+.home-chip,
+.list-type-chip,
+.icon-button,
+.nav-desktop-link,
+.tabbar-item,
+.more-sheet-link,
+.content-reading-toggle,
+.content-font-size-trigger,
+.rosary-other-button,
+.prayer-item,
+.song-item,
+.book-item,
+.search-result,
+.announcement-card-header {
+  transition:
+    background-color var(--duration-fast) ease,
+    border-color var(--duration-fast) ease,
+    color var(--duration-fast) ease,
+    opacity var(--duration-fast) ease,
+    transform var(--duration-fast) var(--ease-out);
+}
+
+/* A short press-in, so every tap is felt */
+button:not(:disabled):active,
+.button-primary:active,
+.home-chip:active,
+.list-type-chip:active,
+.more-sheet-link:active,
+.content-reading-toggle:active {
+  transform: scale(0.97);
+}
+
+/* Rows of a list move less than buttons */
+.prayer-item:active,
+.song-item:active,
+a.book-item:active,
+.search-result:active,
+.announcement-card-header:active,
+.prayer-category-title:active {
+  transform: scale(0.99);
+}
+
+/* The current page's marker fills in when a tab is chosen. In the header only the colour changes,
+   so the text does not grow; the tab bar's pill around the icon also widens a little. */
+.nav-desktop-link.active {
+  animation: marker-fill var(--duration) var(--ease-out) both;
+}
+
+/* The pill is drawn by a layer behind the icon, so it can widen without squeezing the icon */
+.tabbar-item.active .tabbar-icon {
+  background: transparent;
+}
+
+.tabbar-icon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--color-primary-soft);
+  opacity: 0;
+  transform: scaleX(0.6);
+  transition:
+    opacity var(--duration) ease,
+    transform var(--duration) var(--ease-out);
+}
+
+.tabbar-item.active .tabbar-icon::before {
+  opacity: 1;
+  transform: none;
+}
+
+.tabbar-icon {
+  isolation: isolate;
+}
+
+@keyframes marker-fill {
+  from { background-color: transparent; }
+}
+
+/* Star: a small pop when something becomes a favourite */
+.content-reading-toggle[aria-pressed='true'] svg {
+  animation: pop var(--duration-slow) var(--ease-out);
+}
+
+@keyframes pop {
+  40% { transform: scale(1.3); }
+}
+
+/* ---- Things that open ---- */
+
+/* Folded lists (prayer and song categories) open smoothly where the browser can animate height */
+@supports (interpolate-size: allow-keywords) {
+  .prayer-category {
+    interpolate-size: allow-keywords;
+  }
+
+  .prayer-category::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size var(--duration) var(--ease-out),
+      content-visibility var(--duration) allow-discrete;
+  }
+
+  .prayer-category[open]::details-content {
+    block-size: auto;
+  }
+}
+
+.prayer-category[open] > :not(summary),
+.announcement-card-body,
+.search-filters.is-open,
+.report-hint,
+.offline-note {
+  animation: reveal var(--duration) var(--ease-out) both;
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(-4px); }
+}
+
+/* One chevron that turns, instead of swapping icons */
+.announcement-card-toggle svg {
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.announcement-card-header[aria-expanded='true'] .announcement-card-toggle svg {
+  transform: rotate(180deg);
+}

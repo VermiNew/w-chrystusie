@@ -101,10 +101,17 @@
   list-style: none;
 }
 
+.nav-desktop li {
+  flex-shrink: 0;
+}
+
 .nav-desktop-link {
   position: relative;
   display: inline-flex;
   align-items: center;
+  /* Never squeezed: a squeezed link changes width when it turns bold and moves its neighbours */
+  flex-shrink: 0;
+  white-space: nowrap;
   min-height: 40px;
   padding: 0 0.8rem;
   font-size: 0.95rem;
@@ -119,9 +126,10 @@
 }
 
 .nav-desktop-link.active {
+  /* The pill and the colour mark the current page; the weight stays the same, so the text
+     never grows and stays centred in its pill */
   color: var(--color-primary);
   background: var(--color-primary-soft);
-  font-weight: 700;
 }
 
 /* Unread announcements dot */
@@ -191,13 +199,13 @@
   white-space: nowrap;
 }
 
+
 .tabbar-item:active .tabbar-icon {
   transform: scale(0.92);
 }
 
 .tabbar-item.active {
   color: var(--color-primary);
-  font-weight: 700;
 }
 
 .tabbar-item.active .tabbar-icon {
@@ -226,6 +234,51 @@
 
   .header-bar {
     padding: 0 2rem;
+  }
+}
+
+/* Narrow laptops: the eight links get a little less padding, so the whole bar fits without
+   squeezing any of them */
+@media (min-width: 1100px) and (max-width: 1299px) {
+  .header-bar {
+    gap: 0.5rem;
+    padding: 0 1.25rem;
+  }
+
+  .nav-desktop {
+    margin-left: 0.25rem;
+  }
+
+  .nav-desktop ul {
+    gap: 0;
+  }
+
+  .nav-desktop-link {
+    padding: 0 0.6rem;
+    font-size: 0.92rem;
+  }
+}
+
+@media (min-width: 1100px) and (max-width: 1199px) {
+  .nav-desktop-link {
+    padding: 0 0.5rem;
+  }
+}
+
+/* Accessibility mode has larger text: the eight links only fit from 1600 px, so below that the
+   tab bar stays, as on tablets */
+@media (min-width: 1100px) and (max-width: 1599px) {
+  [data-a11y="true"] {
+    --tabbar-height: calc(64px + env(safe-area-inset-bottom));
+  }
+
+  [data-a11y="true"] .nav-desktop,
+  [data-a11y="true"] .header-about {
+    display: none;
+  }
+
+  [data-a11y="true"] .tabbar {
+    display: grid;
   }
 }
 
