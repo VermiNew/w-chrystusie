@@ -13,9 +13,9 @@ Na zakończenie każdego dnia: Litania do Ducha Świętego.
 
 ## Dzień pierwszy — 14 maja
 
-Panie Jezu Chryste! W Dniu Wniebowstąpienia nakazałeś swym apostołom „nie odchodzić z Jerozolimy, ale oczekiwać obietnicy Ojca". Mówiłeś do nich: „Jan chrzcił wodą, ale wy wkrótce zostaniecie ochrzczeni Duchem Świętym… Gdy Duch Święty zstąpi na was, otrzymacie Jego moc i będziecie świadkami… aż po krańce ziemi" (Dz 1,4-8). Za przykładem apostołów, którzy z Maryją, Matką Twoją, i innymi Twoimi uczniami trwali 9 dni jednomyślnie na modlitwie, oczekując obietnicy Ojca, także i my pragniemy się przygotować przez wspólną modlitwę na przyjście Ducha Świętego.
+Panie Jezu Chryste! W Dniu Wniebowstąpienia nakazałeś swym apostołom „nie odchodzić z Jerozolimy, ale oczekiwać obietnicy Ojca”. Mówiłeś do nich: „Jan chrzcił wodą, ale wy wkrótce zostaniecie ochrzczeni Duchem Świętym… Gdy Duch Święty zstąpi na was, otrzymacie Jego moc i będziecie świadkami… aż po krańce ziemi” (Dz 1,4-8). Za przykładem apostołów, którzy z Maryją, Matką Twoją, i innymi Twoimi uczniami trwali 9 dni jednomyślnie na modlitwie, oczekując obietnicy Ojca, także i my pragniemy się przygotować przez wspólną modlitwę na przyjście Ducha Świętego.
 
-Wierzymy, że On nieustannie zstępuje na Kościół, udziela mu swoich darów, ożywia go i przenika swoją mocą i miłością. Wierzymy, że to On objawia światu Boga Ojca, i Ciebie, naszego Pana i Zbawiciela wszystkich ludzi. Pragniemy zatem otrzymać moc Ducha Świętego i dzięki niej być Twoimi świadkami w naszej rodzinie, w naszym kraju i gdziekolwiek nas poślesz. Dlatego prosimy Cię: „Ześlij na nas Ducha Twego".
+Wierzymy, że On nieustannie zstępuje na Kościół, udziela mu swoich darów, ożywia go i przenika swoją mocą i miłością. Wierzymy, że to On objawia światu Boga Ojca, i Ciebie, naszego Pana i Zbawiciela wszystkich ludzi. Pragniemy zatem otrzymać moc Ducha Świętego i dzięki niej być Twoimi świadkami w naszej rodzinie, w naszym kraju i gdziekolwiek nas poślesz. Dlatego prosimy Cię: „Ześlij na nas Ducha Twego”.
 
 Panie Jezu, który jesteś Prawdą, Mądrością i Odblaskiem Ojca, ześlij Twoją światłość i prawdę, abyśmy zawsze słowem i czynem byli Twoimi świadkami wobec wszystkich ludzi.
 
@@ -51,9 +51,9 @@ Prosimy Cię, Boże, niech Duch Święty zapali nas tym ogniem, który Nasz Pan 
 
 ## Dzień drugi — 15 maja
 
-Panie Jezu Chryste! Podczas ostatniej Wieczerzy apostołom, zasmuconym zapowiedzią Twego bliskiego odejścia ze świata, obiecałeś Pocieszyciela, Ducha Świętego. Powiedziałeś wtedy: „Ja będę prosił Ojca, a innego Pocieszyciela da wam, aby z wami był na zawsze – Ducha Prawdy, którego świat przyjąć nie może, ponieważ Go nie widzi ani nie zna. Ale wy Go znacie, ponieważ w was przebywa i w was będzie" (J 14,16-17).
+Panie Jezu Chryste! Podczas ostatniej Wieczerzy apostołom, zasmuconym zapowiedzią Twego bliskiego odejścia ze świata, obiecałeś Pocieszyciela, Ducha Świętego. Powiedziałeś wtedy: „Ja będę prosił Ojca, a innego Pocieszyciela da wam, aby z wami był na zawsze – Ducha Prawdy, którego świat przyjąć nie może, ponieważ Go nie widzi ani nie zna. Ale wy Go znacie, ponieważ w was przebywa i w was będzie” (J 14,16-17).
 
-Twoja obietnica się spełniła: Duch Święty w pięćdziesiątym dniu po Zmartwychwstaniu zstąpił na Kościół i zamieszkał w nim na zawsze. Napełnia Kościół i rządzi nim, zespala go i jednoczy, zstępując nieustannie przez sakramenty, uświęcając chleb i wino, aby się stały Ciałem i Krwią Twoją, i uświęcając tych, którzy je przyjmują. On utrzymuje Kościół w ciągłej młodości. Wierzymy, że Duch Święty, który mieszka w Twoim świętym człowieczeństwie, mieszka i w nas, i jednoczy z Tobą i Ojcem, czyni nas jednym Ciałem. Niechaj Jego łaska nieustannie uświęca Twój Kościół i prowadzi do pełnej jedności z Ojcem. Dlatego wołamy: „Uświęć nas w Duchu Świętym, Panie Jezu".
+Twoja obietnica się spełniła: Duch Święty w pięćdziesiątym dniu po Zmartwychwstaniu zstąpił na Kościół i zamieszkał w nim na zawsze. Napełnia Kościół i rządzi nim, zespala go i jednoczy, zstępując nieustannie przez sakramenty, uświęcając chleb i wino, aby się stały Ciałem i Krwią Twoją, i uświęcając tych, którzy je przyjmują. On utrzymuje Kościół w ciągłej młodości. Wierzymy, że Duch Święty, który mieszka w Twoim świętym człowieczeństwie, mieszka i w nas, i jednoczy z Tobą i Ojcem, czyni nas jednym Ciałem. Niechaj Jego łaska nieustannie uświęca Twój Kościół i prowadzi do pełnej jedności z Ojcem. Dlatego wołamy: „Uświęć nas w Duchu Świętym, Panie Jezu”.
 
 Ześlij, Panie, Ducha Twego, którego miałeś posłać, aby Kościół Twój nieustannie odnawiał się i odmładzał.
 
@@ -85,9 +85,9 @@ Boże, który zesłałeś Ducha Świętego na swoich Apostołów, spełnij ufne 
 
 ## Dzień trzeci — 16 maja
 
-Panie Jezu Chryste! Niegdyś w świątyni jerozolimskiej wołałeś do ludu: „Jeśli ktoś jest spragniony, a wierzy we mnie – niech przyjdzie do mnie i pije! Jak rzekło Pismo: Strumienie wody żywej popłyną z Jego wnętrza" (J 7,37-38). A powiedziałeś to o Duchu, którego mieli otrzymać wierzący w Ciebie.
+Panie Jezu Chryste! Niegdyś w świątyni jerozolimskiej wołałeś do ludu: „Jeśli ktoś jest spragniony, a wierzy we mnie – niech przyjdzie do mnie i pije! Jak rzekło Pismo: Strumienie wody żywej popłyną z Jego wnętrza” (J 7,37-38). A powiedziałeś to o Duchu, którego mieli otrzymać wierzący w Ciebie.
 
-W każdym z nas, obmytym wodą chrztu, powtarza się ten cud, który zapowiedziałeś: Wytryska z głębi naszych dusz strumień życia nadprzyrodzonego, którego źródłem jest Duch Święty. To On oświeca nas światłem wiary, budzi nadzieję zmartwychwstania, rozlewa w sercach miłość. Z Jego hojności otrzymujemy siedem darów, których pełnia jest w Tobie. Z Jego łaski pochodzą cnoty i dobre uczynki, które Twój Apostoł nazywa owocami Ducha Świętego: „Owocem zaś Ducha jest: miłość, radość, pokój, cierpliwość, uprzejmość, dobroć, wierność, łagodność, opanowanie" (Ga 5,22-23). To Duch Święty uczy nas modlitwy, „gdy nie umiemy się modlić tak, jak trzeba, sam Duch przyczynia się za nami w błaganiach, których nie można wyrazić słowami" (Rz 8,26). Cała nasza świętość, nasze osobiste podobieństwo do Ciebie, Chryste, ma źródło w Duchu Świętym, który w nas mieszka. Dlatego wierząc w to wołamy:
+W każdym z nas, obmytym wodą chrztu, powtarza się ten cud, który zapowiedziałeś: Wytryska z głębi naszych dusz strumień życia nadprzyrodzonego, którego źródłem jest Duch Święty. To On oświeca nas światłem wiary, budzi nadzieję zmartwychwstania, rozlewa w sercach miłość. Z Jego hojności otrzymujemy siedem darów, których pełnia jest w Tobie. Z Jego łaski pochodzą cnoty i dobre uczynki, które Twój Apostoł nazywa owocami Ducha Świętego: „Owocem zaś Ducha jest: miłość, radość, pokój, cierpliwość, uprzejmość, dobroć, wierność, łagodność, opanowanie” (Ga 5,22-23). To Duch Święty uczy nas modlitwy, „gdy nie umiemy się modlić tak, jak trzeba, sam Duch przyczynia się za nami w błaganiach, których nie można wyrazić słowami” (Rz 8,26). Cała nasza świętość, nasze osobiste podobieństwo do Ciebie, Chryste, ma źródło w Duchu Świętym, który w nas mieszka. Dlatego wierząc w to wołamy:
 
 Niech Twoje słowo, Chryste, zamieszka w nas w obfitości, abyśmy składali Tobie dziękczynienie w psalmach, hymnach i pieśniach pełnych ducha.
 
@@ -125,7 +125,7 @@ Spraw, prosimy Cię, wszechmogący Boże, niech zajaśnieje nad nami blask Twoje
 
 *(rozważanie jak w dniu pierwszym)*
 
-Panie Jezu Chryste! W Dniu Wniebowstąpienia nakazałeś swym apostołom „nie odchodzić z Jerozolimy, ale oczekiwać obietnicy Ojca". Mówiłeś do nich: „Jan chrzcił wodą, ale wy wkrótce zostaniecie ochrzczeni Duchem Świętym… Gdy Duch Święty zstąpi na was, otrzymacie Jego moc i będziecie świadkami… aż po krańce ziemi" (Dz 1,4-8). Wierzymy, że On nieustannie zstępuje na Kościół, udziela mu swoich darów, ożywia go i przenika swoją mocą i miłością. Pragniemy zatem otrzymać moc Ducha Świętego i dzięki niej być Twoimi świadkami w naszej rodzinie, w naszym kraju i gdziekolwiek nas poślesz. Dlatego prosimy Cię: „Ześlij na nas Ducha Twego".
+Panie Jezu Chryste! W Dniu Wniebowstąpienia nakazałeś swym apostołom „nie odchodzić z Jerozolimy, ale oczekiwać obietnicy Ojca”. Mówiłeś do nich: „Jan chrzcił wodą, ale wy wkrótce zostaniecie ochrzczeni Duchem Świętym… Gdy Duch Święty zstąpi na was, otrzymacie Jego moc i będziecie świadkami… aż po krańce ziemi” (Dz 1,4-8). Wierzymy, że On nieustannie zstępuje na Kościół, udziela mu swoich darów, ożywia go i przenika swoją mocą i miłością. Pragniemy zatem otrzymać moc Ducha Świętego i dzięki niej być Twoimi świadkami w naszej rodzinie, w naszym kraju i gdziekolwiek nas poślesz. Dlatego prosimy Cię: „Ześlij na nas Ducha Twego”.
 
 Panie Jezu, który jesteś Prawdą, Mądrością i Odblaskiem Ojca, ześlij Twoją światłość i prawdę.
 
@@ -163,7 +163,7 @@ Prosimy Cię, Boże, niech Duch Święty zapali nas tym ogniem, który Nasz Pan 
 
 *(rozważanie jak w dniu drugim)*
 
-Panie Jezu Chryste! Podczas ostatniej Wieczerzy apostołom, zasmuconym zapowiedzią Twego bliskiego odejścia, obiecałeś Pocieszyciela, Ducha Świętego. Twoja obietnica się spełniła: Duch Święty w pięćdziesiątym dniu po Zmartwychwstaniu zstąpił na Kościół i zamieszkał w nim na zawsze. Napełnia Kościół i rządzi nim, zespala go i jednoczy, zstępując nieustannie przez sakramenty. On utrzymuje Kościół w ciągłej młodości. Niechaj Jego łaska nieustannie uświęca Twój Kościół i prowadzi do pełnej jedności z Ojcem. Dlatego wołamy: „Uświęć nas w Duchu Świętym, Panie Jezu".
+Panie Jezu Chryste! Podczas ostatniej Wieczerzy apostołom, zasmuconym zapowiedzią Twego bliskiego odejścia, obiecałeś Pocieszyciela, Ducha Świętego. Twoja obietnica się spełniła: Duch Święty w pięćdziesiątym dniu po Zmartwychwstaniu zstąpił na Kościół i zamieszkał w nim na zawsze. Napełnia Kościół i rządzi nim, zespala go i jednoczy, zstępując nieustannie przez sakramenty. On utrzymuje Kościół w ciągłej młodości. Niechaj Jego łaska nieustannie uświęca Twój Kościół i prowadzi do pełnej jedności z Ojcem. Dlatego wołamy: „Uświęć nas w Duchu Świętym, Panie Jezu”.
 
 Ześlij, Panie, Ducha Twego, aby Kościół Twój nieustannie odnawiał się i odmładzał.
 
@@ -197,7 +197,7 @@ Boże, który zesłałeś Ducha Świętego na swoich Apostołów, spełnij ufne 
 
 *(rozważanie jak w dniu trzecim)*
 
-Panie Jezu Chryste! Niegdyś w świątyni jerozolimskiej wołałeś: „Jeśli ktoś jest spragniony, a wierzy we mnie – niech przyjdzie do mnie i pije! Strumienie wody żywej popłyną z Jego wnętrza" (J 7,37-38). W każdym z nas, obmytym wodą chrztu, wytryska z głębi duszy strumień życia nadprzyrodzonego, którego źródłem jest Duch Święty. To On oświeca nas światłem wiary, budzi nadzieję zmartwychwstania, rozlewa w sercach miłość. Z Jego łaski pochodzą cnoty i owoce Ducha Świętego: „miłość, radość, pokój, cierpliwość, uprzejmość, dobroć, wierność, łagodność, opanowanie" (Ga 5,22-23). Dlatego wołamy:
+Panie Jezu Chryste! Niegdyś w świątyni jerozolimskiej wołałeś: „Jeśli ktoś jest spragniony, a wierzy we mnie – niech przyjdzie do mnie i pije! Strumienie wody żywej popłyną z Jego wnętrza” (J 7,37-38). W każdym z nas, obmytym wodą chrztu, wytryska z głębi duszy strumień życia nadprzyrodzonego, którego źródłem jest Duch Święty. To On oświeca nas światłem wiary, budzi nadzieję zmartwychwstania, rozlewa w sercach miłość. Z Jego łaski pochodzą cnoty i owoce Ducha Świętego: „miłość, radość, pokój, cierpliwość, uprzejmość, dobroć, wierność, łagodność, opanowanie” (Ga 5,22-23). Dlatego wołamy:
 
 Niech Twoje słowo, Chryste, zamieszka w nas w obfitości, abyśmy składali Tobie dziękczynienie w psalmach, hymnach i pieśniach pełnych ducha.
 
@@ -235,7 +235,7 @@ Spraw, prosimy Cię, wszechmogący Boże, niech zajaśnieje nad nami blask Twoje
 
 *(rozważanie jak w dniu pierwszym)*
 
-Panie Jezu Chryste! W Dniu Wniebowstąpienia nakazałeś swym apostołom „nie odchodzić z Jerozolimy, ale oczekiwać obietnicy Ojca". „Gdy Duch Święty zstąpi na was, otrzymacie Jego moc i będziecie świadkami… aż po krańce ziemi" (Dz 1,4-8). Wierzymy, że On nieustannie zstępuje na Kościół, udziela mu swoich darów, ożywia go i przenika swoją mocą i miłością. Wierzymy, że to On objawia światu Boga Ojca, i Ciebie, naszego Pana i Zbawiciela. Dlatego prosimy Cię: „Ześlij na nas Ducha Twego".
+Panie Jezu Chryste! W Dniu Wniebowstąpienia nakazałeś swym apostołom „nie odchodzić z Jerozolimy, ale oczekiwać obietnicy Ojca”. „Gdy Duch Święty zstąpi na was, otrzymacie Jego moc i będziecie świadkami… aż po krańce ziemi” (Dz 1,4-8). Wierzymy, że On nieustannie zstępuje na Kościół, udziela mu swoich darów, ożywia go i przenika swoją mocą i miłością. Wierzymy, że to On objawia światu Boga Ojca, i Ciebie, naszego Pana i Zbawiciela. Dlatego prosimy Cię: „Ześlij na nas Ducha Twego”.
 
 Panie Jezu, który jesteś Prawdą, Mądrością i Odblaskiem Ojca, ześlij Twoją światłość i prawdę.
 
@@ -273,7 +273,7 @@ Prosimy Cię, Boże, niech Duch Święty zapali nas tym ogniem, który Nasz Pan 
 
 *(rozważanie jak w dniu drugim)*
 
-Panie Jezu Chryste! Podczas ostatniej Wieczerzy obiecałeś apostołom Pocieszyciela, Ducha Świętego, który z wami będzie na zawsze – Ducha Prawdy (J 14,16-17). Twoja obietnica się spełniła. Duch Święty napełnia Kościół i rządzi nim, zespala go i jednoczy, zstępując nieustannie przez sakramenty. On utrzymuje Kościół w ciągłej młodości. Niechaj Jego łaska nieustannie uświęca Twój Kościół i prowadzi do pełnej jedności z Ojcem. Dlatego wołamy: „Uświęć nas w Duchu Świętym, Panie Jezu".
+Panie Jezu Chryste! Podczas ostatniej Wieczerzy obiecałeś apostołom Pocieszyciela, Ducha Świętego, który z wami będzie na zawsze – Ducha Prawdy (J 14,16-17). Twoja obietnica się spełniła. Duch Święty napełnia Kościół i rządzi nim, zespala go i jednoczy, zstępując nieustannie przez sakramenty. On utrzymuje Kościół w ciągłej młodości. Niechaj Jego łaska nieustannie uświęca Twój Kościół i prowadzi do pełnej jedności z Ojcem. Dlatego wołamy: „Uświęć nas w Duchu Świętym, Panie Jezu”.
 
 Ześlij, Panie, Ducha Twego, aby Kościół Twój nieustannie odnawiał się i odmładzał.
 
@@ -305,7 +305,7 @@ Boże, który zesłałeś Ducha Świętego na swoich Apostołów, spełnij ufne 
 
 ## Dzień dziewiąty — 22 maja
 
-Panie Jezu Chryste! Niegdyś w świątyni jerozolimskiej wołałeś: „Jeśli ktoś jest spragniony, a wierzy we mnie – niech przyjdzie do mnie i pije! Strumienie wody żywej popłyną z Jego wnętrza" (J 7,37-38). W każdym z nas, obmytym wodą chrztu, wytryska z głębi duszy strumień życia nadprzyrodzonego, którego źródłem jest Duch Święty. To On oświeca nas światłem wiary, budzi nadzieję zmartwychwstania, rozlewa w sercach miłość. Z Jego hojności otrzymujemy siedem darów Ducha Świętego, których pełnia jest w Tobie. To Duch Święty uczy nas modlitwy, „gdy nie umiemy się modlić tak, jak trzeba, sam Duch przyczynia się za nami w błaganiach, których nie można wyrazić słowami" (Rz 8,26). Cała nasza świętość, nasze osobiste podobieństwo do Ciebie, Chryste, ma źródło w Duchu Świętym, który w nas mieszka. Dlatego wierząc w to wołamy:
+Panie Jezu Chryste! Niegdyś w świątyni jerozolimskiej wołałeś: „Jeśli ktoś jest spragniony, a wierzy we mnie – niech przyjdzie do mnie i pije! Strumienie wody żywej popłyną z Jego wnętrza” (J 7,37-38). W każdym z nas, obmytym wodą chrztu, wytryska z głębi duszy strumień życia nadprzyrodzonego, którego źródłem jest Duch Święty. To On oświeca nas światłem wiary, budzi nadzieję zmartwychwstania, rozlewa w sercach miłość. Z Jego hojności otrzymujemy siedem darów Ducha Świętego, których pełnia jest w Tobie. To Duch Święty uczy nas modlitwy, „gdy nie umiemy się modlić tak, jak trzeba, sam Duch przyczynia się za nami w błaganiach, których nie można wyrazić słowami” (Rz 8,26). Cała nasza świętość, nasze osobiste podobieństwo do Ciebie, Chryste, ma źródło w Duchu Świętym, który w nas mieszka. Dlatego wierząc w to wołamy:
 
 Niech Twoje słowo, Chryste, zamieszka w nas w obfitości, abyśmy składali Tobie dziękczynienie w psalmach, hymnach i pieśniach pełnych ducha.
 

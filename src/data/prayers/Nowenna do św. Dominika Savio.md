@@ -19,7 +19,7 @@ Na zakończenie każdego dnia: Chwała Ojcu...
 
 ## Dzień 3
 
-Św. Dominiku Savio, który poprzez heroiczne postanowienie „Raczej umrzeć niż zgrzeszyć" ustrzegłeś niezachwianej, anielskiej czystości, wyproś dla nas łaskę naśladowania cię w wystrzeganiu się złych rozrywek i okazji do grzechu, aby zachować tę piękną cnotę.
+Św. Dominiku Savio, który poprzez heroiczne postanowienie „Raczej umrzeć niż zgrzeszyć” ustrzegłeś niezachwianej, anielskiej czystości, wyproś dla nas łaskę naśladowania cię w wystrzeganiu się złych rozrywek i okazji do grzechu, aby zachować tę piękną cnotę.
 
 ## Dzień 4
 
@@ -43,7 +43,7 @@ Na zakończenie każdego dnia: Chwała Ojcu...
 
 ## Dzień 9
 
-Św. Dominiku Savio, w szkole ks. Bosko powiedziałeś: „Chcę zostać świętym" i tę świętość w młodzieńczym wieku osiągnąłeś. Wyproś nam wierność w dobrych postanowieniach, byśmy dusze nasze uczynili żywymi świątyniami Ducha Świętego i osiągnęli wieczną radość w Niebie.
+Św. Dominiku Savio, w szkole ks. Bosko powiedziałeś: „Chcę zostać świętym” i tę świętość w młodzieńczym wieku osiągnąłeś. Wyproś nam wierność w dobrych postanowieniach, byśmy dusze nasze uczynili żywymi świątyniami Ducha Świętego i osiągnęli wieczną radość w Niebie.
 
 ## Modlitwa końcowa
 

@@ -17,13 +17,13 @@ Ojcze nasz... Zdrowaś Maryjo... Chwała Ojcu...
 
 ## Dzień pierwszy – Patron ubogich
 
-„Biednych, którzy byli w Domu Zarobkowym i należeli do niego, nie opuściłem i jeśli Pan Bóg pozwoli, nie opuszczę."
+„Biednych, którzy byli w Domu Zarobkowym i należeli do niego, nie opuściłem i jeśli Pan Bóg pozwoli, nie opuszczę.”
 
 Błogosławiony Ignacy, ty pomagałeś biednym i ubogim, otaczałeś ich szczególną opieką. Polecamy ci dziś wszystkich potrzebujących pomocy materialnej, a także prosimy o łaskę…, o którą z wiarą błagamy.
 
 ## Dzień drugi – Opiekun sierot
 
-„Ciężka jest, bardzo ciężka dola sieroty. Ale szczęśliwsza jest sierota od swego opiekuna, który się dla niej poświęcił. Ona swej doli nie widzi, a ten ją odczuwa boleśnie. Patrzeć na nędzę, a nie być w stanie pomóc, czy to mała boleść? Wtedy niczym jest podzielić się, a nawet oddać ostatni kawałek chleba."
+„Ciężka jest, bardzo ciężka dola sieroty. Ale szczęśliwsza jest sierota od swego opiekuna, który się dla niej poświęcił. Ona swej doli nie widzi, a ten ją odczuwa boleśnie. Patrzeć na nędzę, a nie być w stanie pomóc, czy to mała boleść? Wtedy niczym jest podzielić się, a nawet oddać ostatni kawałek chleba.”
 
 Błogosławiony Ignacy, pomoc sierotom była dla ciebie wielką radością. Przygarniałeś ich do siebie i dawałeś dach nad głową. Polecamy ci wszystkie sieroty naszych czasów na ulicach całego świata i prosimy o łaskę…, o którą z wiarą błagamy.
 
@@ -41,13 +41,13 @@ Błogosławiony Ignacy, powierzamy Twojemu orędownictwu wszystkich kapłanów, 
 
 ## Dzień piąty – Gorliwy spowiednik
 
-„Ponieważ spowiednik zastępuje miejsce Pana Jezusa, musi on, tak jak Pan Jezus, spełniać poczwórny urząd. Ma być dla grzeszników: ojcem, lekarzem, nauczycielem i sędzią."
+„Ponieważ spowiednik zastępuje miejsce Pana Jezusa, musi on, tak jak Pan Jezus, spełniać poczwórny urząd. Ma być dla grzeszników: ojcem, lekarzem, nauczycielem i sędzią.”
 
 Błogosławiony Ignacy, gorliwy spowiedniku, otocz opieką wszystkich spowiedników, aby byli wyrozumiali dla swych penitentów i prowadzili ich do nieba. A nam wyproś łaskę…, o którą z wiarą błagamy.
 
 ## Dzień szósty – Założyciel zgromadzenia zakonnego
 
-„Zawsze będę wam Ojcem… Największą troską moją jesteście wy, siostry, abyście były święte. Która będzie święta, ta będzie najbardziej jaśniała w koronie mej chwały w niebie."
+„Zawsze będę wam Ojcem… Największą troską moją jesteście wy, siostry, abyście były święte. Która będzie święta, ta będzie najbardziej jaśniała w koronie mej chwały w niebie.”
 
 Błogosławiony Ignacy, polecamy ci siostry loretanki, które powołałeś do służby w Kościele, i prosimy, abyś orędował za nimi i otaczał je swoją opieką, tak by wytrwały na drodze powołania do świętości. Prosimy Cię też o łaskę…, o którą z wiarą błagamy.
 
@@ -59,12 +59,12 @@ Błogosławiony Ignacy, polecamy Twojej szczególnej opiece wszystkich czcicieli
 
 ## Dzień ósmy – Zakochany w Eucharystii
 
-„Kiedy zginam kolana przed tabernakulum, już nie sam modlę się; Bóg się modli ze mną i udoskonala modlitwę moją… Staraj się codziennie być na Mszy świętej i pobożnie w niej uczestniczyć."
+„Kiedy zginam kolana przed tabernakulum, już nie sam modlę się; Bóg się modli ze mną i udoskonala modlitwę moją… Staraj się codziennie być na Mszy świętej i pobożnie w niej uczestniczyć.”
 
 Błogosławiony Ignacy, ucz nas miłości do Eucharystii, abyśmy tak jak ty czcili w niej prawdziwego Boga. Otaczaj szczególną opieką wszystkich czcicieli Eucharystii i członków bractw eucharystycznych, aby Najświętszy Sakrament otaczali niezwykłą czcią i miłością. Prosimy Cię też o łaskę…, o którą z wiarą błagamy.
 
 ## Dzień dziewiąty – Wielki orędownik przed Bogiem
 
-„Świętość jest dla każdego człowieka dostępna i stanowi Jego prawdziwą wielkość! Z nieba będę wam pomagał." Już za życia otaczała go sława świętości. Po jego śmierci wierni, którzy prosili go o orędownictwo, otrzymywali wiele niezwykłych łask.
+„Świętość jest dla każdego człowieka dostępna i stanowi Jego prawdziwą wielkość! Z nieba będę wam pomagał.” Już za życia otaczała go sława świętości. Po jego śmierci wierni, którzy prosili go o orędownictwo, otrzymywali wiele niezwykłych łask.
 
 Błogosławiony Ignacy, wzorze świętości i wielki orędowniku, polecamy ci nasze wszystkie intencje i wszystkie troski, które niepokoją nasze serca. Wyproś nam szczególnie tą łaskę…, o którą szczególnie błagamy.

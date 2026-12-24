@@ -45,7 +45,7 @@ Wypraszaj nam wszystkim łaskę, byśmy byli żywymi członkami Kościoła Chrys
 
 Święty Bracie Albercie, Ojcze ubogich i bezdomnych, który talent artysty-malarza poświęciłeś odnawianiu znieważonego w ludziach Chrystusa Ecce Homo, dopomóż nam dostrzegać w każdym człowieku Chrystusa i służyć mu miłosiernym czynem.
 
-Przyczyniaj się za nami, byśmy pomni na słowa Chrystusa: „Wszystko, co uczyniliście jednemu z tych braci Moich najmniejszych, Mnieście uczynili" (Mt 25, 40), wyzwalali się z egoizmu i otwierali oczy oraz serca na potrzeby bliźnich.
+Przyczyniaj się za nami, byśmy pomni na słowa Chrystusa: „Wszystko, co uczyniliście jednemu z tych braci Moich najmniejszych, Mnieście uczynili” (Mt 25, 40), wyzwalali się z egoizmu i otwierali oczy oraz serca na potrzeby bliźnich.
 
 ## DZIEŃ PIĄTY
 

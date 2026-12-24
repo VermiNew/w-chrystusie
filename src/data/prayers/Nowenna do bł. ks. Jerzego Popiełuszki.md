@@ -15,7 +15,7 @@ Prosimy, aby serca wszystkich Polaków były przepełnione mocą Ducha Święteg
 
 Prosimy o nadzieję, która przetrwa wszelkie trudności, o ducha solidarności ludzkich serc i o radość, która jest skuteczną bronią przeciwko nieprzyjacielowi naszego zbawienia. Niech życie każdego wierzącego będzie oparte na Chrystusie i Jego Ewangelii. Naród polski, zjednoczony z Jezusem i Jego nauką, niechaj zawsze będzie wierny Bogu, Kościołowi i Ojczyźnie.
 
-I na koniec błagamy Twoimi słowami: „oby godzina prawdy jak najszybciej wróciła na wielkiej tarczy, bohaterskiej tarczy naszego narodu, by prawda odniosła ostateczny triumf w naszej Ojczyźnie". Amen.
+I na koniec błagamy Twoimi słowami: „oby godzina prawdy jak najszybciej wróciła na wielkiej tarczy, bohaterskiej tarczy naszego narodu, by prawda odniosła ostateczny triumf w naszej Ojczyźnie”. Amen.
 
 Ojcze nasz... Zdrowaś Maryjo... Chwała Ojcu...
 
@@ -27,7 +27,7 @@ Męczenniku za naród polski — módl się za nami.
 
 Rozważanie
 
-„Tak Bóg umiłował świat, że Syna Swego Jednorodzonego dał, aby każdy, kto w Niego wierzy, nie umarł, ale miał życie wieczne...". Tak Bóg umiłował człowieka, że uczynił go swoim dzieckiem, podniósł go do godności dziecka Bożego.
+„Tak Bóg umiłował świat, że Syna Swego Jednorodzonego dał, aby każdy, kto w Niego wierzy, nie umarł, ale miał życie wieczne...”. Tak Bóg umiłował człowieka, że uczynił go swoim dzieckiem, podniósł go do godności dziecka Bożego.
 
 Zachować godność człowieka to pozostać wewnętrznie wolnym, nawet przy zewnętrznym zniewoleniu. Pozostać sobą — żyć w prawdzie — to jakieś minimum, aby nie zamazać w sobie obrazu dziecka Bożego.
 
@@ -69,13 +69,13 @@ Modlitwa: Błogosławiony Jerzy...
 
 Rozważanie
 
-W okresie niechlubnego dla całej ludzkości procesu Jezusa Chrystusa Piłat postawił pytanie, które było, jest i będzie ciągle aktualne: „Co to jest prawda?".
+W okresie niechlubnego dla całej ludzkości procesu Jezusa Chrystusa Piłat postawił pytanie, które było, jest i będzie ciągle aktualne: „Co to jest prawda?”.
 
-Dla chrześcijanina odpowiedź na to pytanie jest dość prosta. Dał nam ją sam Chrystus, kiedy powiedział o sobie: „Ja jestem drogą, prawdą i życiem". Chrystus jest więc Prawdą. I wszystko, co On głosił, jest prawdą.
+Dla chrześcijanina odpowiedź na to pytanie jest dość prosta. Dał nam ją sam Chrystus, kiedy powiedział o sobie: „Ja jestem drogą, prawdą i życiem”. Chrystus jest więc Prawdą. I wszystko, co On głosił, jest prawdą.
 
 Żyć w prawdzie to być w zgodzie ze swoim sumieniem. Prawda zawsze ludzi jednoczy i zespala. Prawda jest jednak nieśmiertelna, a kłamstwo ginie szybką śmiercią.
 
-Jesteśmy powołani do prawdy, jesteśmy powołani do świadczenia o Prawdzie swoim życiem. „Poznajcie prawdę — woła Chrystus — poznajcie prawdę, a prawda was wyzwoli".
+Jesteśmy powołani do prawdy, jesteśmy powołani do świadczenia o Prawdzie swoim życiem. „Poznajcie prawdę — woła Chrystus — poznajcie prawdę, a prawda was wyzwoli”.
 
 Modlitwa: Błogosławiony Jerzy...
 
@@ -89,7 +89,7 @@ Sprawiedliwość nakazuje zawsze kierować się dobrą wolą i miłością w sto
 
 Człowiek sprawiedliwy to ten, który kieruje się prawdą i miłością. Bo im więcej jest w człowieku prawdy i miłości, tym więcej i sprawiedliwości. Sprawiedliwość musi iść w parze z miłością, bo bez miłości nie można być w pełni sprawiedliwym.
 
-Tylko pamiętając Chrystusowe słowa, że nasza sprawiedliwość powinna być większa niż uczonych i faryzeuszów (por. Mt 5, 20), można będzie przyjąć do siebie słowa błogosławieństwa: „Błogosławieni, którzy łakną i pragną sprawiedliwości, albowiem oni będą nasyceni" (Mt 5, 6).
+Tylko pamiętając Chrystusowe słowa, że nasza sprawiedliwość powinna być większa niż uczonych i faryzeuszów (por. Mt 5, 20), można będzie przyjąć do siebie słowa błogosławieństwa: „Błogosławieni, którzy łakną i pragną sprawiedliwości, albowiem oni będą nasyceni” (Mt 5, 6).
 
 Modlitwa: Błogosławiony Jerzy...
 
@@ -139,7 +139,7 @@ Jezus Chrystus, chociaż był posłany do całego świata, to jednak miał swoj�
 
 Ojczyzna to wspólnota rodzimej kultury, jej dzieje, historia bardziej radosna lub bolesna. To bogactwo języka, bogactwo dzieł sztuki i kultury muzycznej, to jej religia i obyczaje.
 
-Naród polski, od ponad tysiąca lat zjednoczony z Chrystusem i Jego nauką, zawsze był wierny Bogu, Kościołowi i Ojczyźnie. Hasło „Bóg i Ojczyzna" było nierozdzielnym elementem dziejów naszego narodu.
+Naród polski, od ponad tysiąca lat zjednoczony z Chrystusem i Jego nauką, zawsze był wierny Bogu, Kościołowi i Ojczyźnie. Hasło „Bóg i Ojczyzna” było nierozdzielnym elementem dziejów naszego narodu.
 
 Mocny jest lud, gdy w swoim życiu i w swojej Ojczyźnie buduje na prawdzie, miłości, w modlitewnym zjednoczeniu ze źródłem tych wartości — Bogiem przedwiecznym.
 

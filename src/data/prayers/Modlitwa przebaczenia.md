@@ -47,7 +47,7 @@ Panie, przebaczam też wszystkim **specjalistom**, którzy w jakikolwiek sposób
 
 Jezu, przebaczam mojemu **pracodawcy** to, że nie płacił mi wystarczająco, nie doceniał mojej pracy, nie chwalił za osiągnięcia.
 
-Panie Jezu, przebaczam moim **nauczycielom i wykładowcom**, zarówno dawnym jak i obecnym, tym, którzy mnie karali, upokarzali, obrażali, traktowali niesprawiedliwie, wyśmiewali, nazywali „tępym" lub „głupim", zmuszali, żebym zostawał po szkole.
+Panie Jezu, przebaczam moim **nauczycielom i wykładowcom**, zarówno dawnym jak i obecnym, tym, którzy mnie karali, upokarzali, obrażali, traktowali niesprawiedliwie, wyśmiewali, nazywali „tępym” lub „głupim”, zmuszali, żebym zostawał po szkole.
 
 Jezu, przebaczam moim **przyjaciołom**, którzy mnie zawiedli, zerwali ze mną kontakt, nie wspierali mnie i byli nieosiągalni, gdy ich potrzebowałem, pożyczali pieniądze i nigdy nie oddali, plotkowali o mnie.
 

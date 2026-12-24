@@ -11,4 +11,4 @@ Cnoty Boskie (teologalne) — wlane przez Boga w duszę człowieka:
 2. Nadzieja
 3. Miłość
 
-Por. 1 Kor 13, 13: „Tak więc trwają wiara, nadzieja, miłość – te trzy: z nich zaś największa jest miłość."
+Por. 1 Kor 13, 13: „Tak więc trwają wiara, nadzieja, miłość – te trzy: z nich zaś największa jest miłość.”

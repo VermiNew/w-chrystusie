@@ -65,9 +65,9 @@ Boże, któryś dla wyznania prawdziwej wiary św. Andrzeja, rozlicznymi mękami
 
 ## Dzień 1 — MODLITWA O ROZSZERZENIE I JEDNOŚĆ KOŚCIOŁA ŚWIĘTEGO
 
-Boski Założycielu Kościoła świętego, któryś go uczynił „kolumną i utwierdzeniem prawdy", bo poza nim niepewność i zwątpienie; któryś chciał wszystkich ludzi, Krwią Twoją Najświętszą odkupionych jako Dobry Pasterz w jednej zgromadzić owczarni; któryś Kościół Święty w Ciało swe mistyczne ukształtował, by wszyscy z Tobą, Głową tego ciała, złączeni, owoc przynosili na żywot wieczny.
+Boski Założycielu Kościoła świętego, któryś go uczynił „kolumną i utwierdzeniem prawdy”, bo poza nim niepewność i zwątpienie; któryś chciał wszystkich ludzi, Krwią Twoją Najświętszą odkupionych jako Dobry Pasterz w jednej zgromadzić owczarni; któryś Kościół Święty w Ciało swe mistyczne ukształtował, by wszyscy z Tobą, Głową tego ciała, złączeni, owoc przynosili na żywot wieczny.
 
-Spójrz: oto tak wiele dusz nie zna jeszcze nawet Imienia Twego, żyjąc w niewiedzy, że jest Ewangelia. Spójrz: oto miliony oderwanych od „krzewu winnego", którym Ty sam jesteś, więdnie i schnie, jak „winne latorośle" odcięte.
+Spójrz: oto tak wiele dusz nie zna jeszcze nawet Imienia Twego, żyjąc w niewiedzy, że jest Ewangelia. Spójrz: oto miliony oderwanych od „krzewu winnego”, którym Ty sam jesteś, więdnie i schnie, jak „winne latorośle” odcięte.
 
 Nie darmo jednak przelałeś Krew swoją Najświętszą na krzyżu. Obficie przelał swą krew za Twój Kościół nieustraszony w wierze bojownik, Święty Andrzej Bobola. Niechże ta krew męczeńska stanie się nasieniem chrześcijan! Niech narody świata tchnieniem Twojej łaski zgromadzą się w Twoim królestwie! Niech na dźwięk Twego świętego Imienia zegnie się każde kolano. Niech się spełni jak najprędzej Twoje gorące pragnienie: by wszyscy, którzy wierzą w Ciebie, byli jedno.
 
@@ -83,7 +83,7 @@ Nasz Patronie, świadku naszych utrapień, męczeński drogowskazie naszego naro
 
 ## Dzień 3 — MODLITWA O ŻYWĄ WIARĘ DLA KAŻDEGO Z NAS
 
-„Każdy, który wzywa Imienia Pańskiego, będzie zbawiony" — dlatego wzywamy ku pomocy trzykroć święte Imię Twoje. Boże, któryś nas policzył w poczet synów Twego Kościoła — bądź uwielbiony życiem, trudem, śmiercią i chwałą Twojego Andrzeja, a naszą miłością po wszystkie czasy!
+„Każdy, który wzywa Imienia Pańskiego, będzie zbawiony” — dlatego wzywamy ku pomocy trzykroć święte Imię Twoje. Boże, któryś nas policzył w poczet synów Twego Kościoła — bądź uwielbiony życiem, trudem, śmiercią i chwałą Twojego Andrzeja, a naszą miłością po wszystkie czasy!
 
 Błagamy Cię dziś najpokorniej i najszczerszej nie tylko o chleb powszedni, nie tylko o pomyślność doczesną i ziemskie powodzenie — ale przede wszystkim o skarb najdroższy, o skarb, którym Ty sam jesteś, Boże nasz. Utwierdzaj, podtrzymuj i umacniaj w umyśle każdego z nas wiarę i mocne przekonanie w naszej świętej religii! Budź i ożywiaj w każdym z nas Twego Ducha! Miłość Twą zapalaj w każdym sercu!
 

@@ -17,7 +17,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Odrzucenie Boga*
 
-„O dusza moja, błogosław na każdy dzień tego Boga wielkiego! Jak to być może, by kto przeciwko Niemu powstawał? O jakże srogim potępieniem będzie sama wielkość łaski dla tych, którzy ją odrzucili! Ty sam, Boże mój, racz temu nieszczęściu zaradzić! O synowie człowieczy, dopókiż twardego serca będziecie? Dopókiż nieczułością waszą odpychać będziecie tego najsłodszego Jezusa?"
+„O dusza moja, błogosław na każdy dzień tego Boga wielkiego! Jak to być może, by kto przeciwko Niemu powstawał? O jakże srogim potępieniem będzie sama wielkość łaski dla tych, którzy ją odrzucili! Ty sam, Boże mój, racz temu nieszczęściu zaradzić! O synowie człowieczy, dopókiż twardego serca będziecie? Dopókiż nieczułością waszą odpychać będziecie tego najsłodszego Jezusa?”
 
 *Jezu, na śmierć skazany, naucz nas modlić się.*
 
@@ -31,7 +31,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Pomóżmy Jezusowi dźwigać krzyż*
 
-„Jak niezmiernie wiele na tym zależy, by dusza wstępująca na drogę modlitwy wewnętrznej od samego początku oderwała się sercem od wszelkiego rodzaju przyjemności własnych i wstąpiła w szranki z tym jedynie postanowieniem, że chce Chrystusowi Panu pomagać w noszeniu krzyża Jego, jak mężny rycerz, który bez żołdu chce służyć Królowi wiedząc, że go nagroda nie minie."
+„Jak niezmiernie wiele na tym zależy, by dusza wstępująca na drogę modlitwy wewnętrznej od samego początku oderwała się sercem od wszelkiego rodzaju przyjemności własnych i wstąpiła w szranki z tym jedynie postanowieniem, że chce Chrystusowi Panu pomagać w noszeniu krzyża Jego, jak mężny rycerz, który bez żołdu chce służyć Królowi wiedząc, że go nagroda nie minie.”
 
 *Jezu, przyjmujący krzyż, naucz nas modlić się.*
 
@@ -59,7 +59,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Najświętsza Panna na drodze Zbawienia*
 
-„Wiadomo dobrze Boskiej wielmożności Jego, że jedynie w miłosierdziu Jego mogę pokładać nadzieję i kiedy już nie mogę być inna niż jestem, nic mi nie pozostaje innego, jeno uchwycić się mocno tej jedynej nadziei i uciec z ufnością do zasług Syna Jego i Najświętszej Panny, Matki Jego, której habit pospołu z wami, niegodna noszę."
+„Wiadomo dobrze Boskiej wielmożności Jego, że jedynie w miłosierdziu Jego mogę pokładać nadzieję i kiedy już nie mogę być inna niż jestem, nic mi nie pozostaje innego, jeno uchwycić się mocno tej jedynej nadziei i uciec z ufnością do zasług Syna Jego i Najświętszej Panny, Matki Jego, której habit pospołu z wami, niegodna noszę.”
 
 *Jezu, spotykający Matkę, naucz nas modlić się.*
 
@@ -185,7 +185,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Martwe ciało Boga źródłem nadziei*
 
-„Czuwaj pilnie — wszystko prędko przemija, choć tęsknota twoja wątpliwym ci czyni to, co jest pewne i czas krótki — długim. Pomnij, że im więcej walk tu przetrwasz, tym lepiej dowiedziesz, jak miłujesz twego Boga! Tym hojniej też potem z Umiłowanym będziesz się cieszyła rozkoszą i szczęśliwością, którym nie będzie końca."
+„Czuwaj pilnie — wszystko prędko przemija, choć tęsknota twoja wątpliwym ci czyni to, co jest pewne i czas krótki — długim. Pomnij, że im więcej walk tu przetrwasz, tym lepiej dowiedziesz, jak miłujesz twego Boga! Tym hojniej też potem z Umiłowanym będziesz się cieszyła rozkoszą i szczęśliwością, którym nie będzie końca.”
 
 *Jezu, z krzyża zdjęty, naucz nas modlić się.*
 

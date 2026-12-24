@@ -29,7 +29,7 @@ Krzyż to ciężar. Są ciężary fizyczne i ciężary duchowe. Są ciężary pr
 
 ## Stacja III: Pierwszy upadek Chrystusa Pana
 
-Bóg nigdy nie upada. Człowiek upada. Chrystus dlatego upadł, gdyż dźwigał ludzkie upadki. To tak jak z kobietą pochwyconą na cudzołóstwie, którą chciano ukamienować: „Kto z was jest bez grzechu niech pierwszy rzuci na nią kamień" — mówi Jezus. „Idź" — mówi Jezus — „i od tej chwili już nie grzesz!" To jest właśnie owa przedziwna nadzieja dla wszystkich ludzi: krzyż jest ciężarem, który można podnieść, który należy podnieść. Bóg chce, aby go podnieść. Gdy powstał z upadku, pokazał, że nie chce śmierci grzesznika, lecz chce, aby on powstał i żył.
+Bóg nigdy nie upada. Człowiek upada. Chrystus dlatego upadł, gdyż dźwigał ludzkie upadki. To tak jak z kobietą pochwyconą na cudzołóstwie, którą chciano ukamienować: „Kto z was jest bez grzechu niech pierwszy rzuci na nią kamień” — mówi Jezus. „Idź” — mówi Jezus — „i od tej chwili już nie grzesz!” To jest właśnie owa przedziwna nadzieja dla wszystkich ludzi: krzyż jest ciężarem, który można podnieść, który należy podnieść. Bóg chce, aby go podnieść. Gdy powstał z upadku, pokazał, że nie chce śmierci grzesznika, lecz chce, aby on powstał i żył.
 
 *Przywróć mi Panie serce czyste i odnów we mnie moc Ducha.*
 
@@ -45,7 +45,7 @@ Miłość zawsze łączy się ze współcierpieniem. Brak współcierpienia, wsp
 
 ## Stacja V: Szymon z Cyreny pomaga nieść krzyż Panu Jezusowi
 
-Mając krzyż za narzędzie, Chrystus zbawia świat. Czy człowiek może przyłożyć swą rękę do dzieła zbawienia? Cyrenejczyk jest znakiem pomocy zewnętrznej. A gdzie Chrystus ma szukać pomocy dzisiaj w dźwiganiu swego krzyża, na który złożono tyle lekkomyślności i lekceważenia spraw odwiecznych? Przechodzisz obojętnie wobec zła, nie reagujesz, wykręcasz się: „To nie moja sprawa... co z tego, że w kiosku na rogu sprzedają dzieciakom pornografię, że cała szyba oblepiona jest nieskromnymi czasopismami, ja chcę iść dalej, nie mam czasu..."
+Mając krzyż za narzędzie, Chrystus zbawia świat. Czy człowiek może przyłożyć swą rękę do dzieła zbawienia? Cyrenejczyk jest znakiem pomocy zewnętrznej. A gdzie Chrystus ma szukać pomocy dzisiaj w dźwiganiu swego krzyża, na który złożono tyle lekkomyślności i lekceważenia spraw odwiecznych? Przechodzisz obojętnie wobec zła, nie reagujesz, wykręcasz się: „To nie moja sprawa... co z tego, że w kiosku na rogu sprzedają dzieciakom pornografię, że cała szyba oblepiona jest nieskromnymi czasopismami, ja chcę iść dalej, nie mam czasu...”
 
 *Przywróć mi Panie serce czyste i odnów we mnie moc Ducha.*
 
@@ -53,7 +53,7 @@ Mając krzyż za narzędzie, Chrystus zbawia świat. Czy człowiek może przyło
 
 ## Stacja VI: Święta Weronika ociera twarz Jezusowi
 
-Panie, kiedy otarliśmy Ci twarz? Święta Weronika uczyniła to w czasie Twej drogi krzyżowej. Otarła skutki fizycznego cierpienia. Czy jednak na Twej twarzy nie ma skutków duchowego cierpienia, spowodowanego grzesznością ludzką — moim grzechem? Ile razy przestajemy widzieć w twarzy drugiej osoby twarzy Chrystusa. Jezus uczy nas: „Cokolwiek uczyniliście jednemu z braci moich najmniejszych, Mnieście uczynili".
+Panie, kiedy otarliśmy Ci twarz? Święta Weronika uczyniła to w czasie Twej drogi krzyżowej. Otarła skutki fizycznego cierpienia. Czy jednak na Twej twarzy nie ma skutków duchowego cierpienia, spowodowanego grzesznością ludzką — moim grzechem? Ile razy przestajemy widzieć w twarzy drugiej osoby twarzy Chrystusa. Jezus uczy nas: „Cokolwiek uczyniliście jednemu z braci moich najmniejszych, Mnieście uczynili”.
 
 *Przywróć mi Panie serce czyste i odnów we mnie moc Ducha.*
 
@@ -69,7 +69,7 @@ Tyle razy ciekawość wzięła górę, oczy bez wstydu patrzyły na drugą osob�
 
 ## Stacja VIII: Pan Jezus spotyka płaczące niewiasty
 
-„Płaczcie nad synami waszymi." Rzewne uczucia, jakkolwiek pożyteczne, nie są najważniejsze. Chrystus jako przedmiot wzruszenia musi się w naszej świadomości zmienić w podmiot zbawienia. Czy tak naprawdę nie musimy płakać nad umęczonym Jezusem, ale nad tym, co człowiek robi z własną godnością, cielesnością, jak bardzo przez nieczystość zaciera w sobie obraz Dziecka Bożego, jak bardzo poraniony i zniszczony jest ten obraz we wnętrzach wielu rodzin, ojców, synów, matek i córek.
+„Płaczcie nad synami waszymi.” Rzewne uczucia, jakkolwiek pożyteczne, nie są najważniejsze. Chrystus jako przedmiot wzruszenia musi się w naszej świadomości zmienić w podmiot zbawienia. Czy tak naprawdę nie musimy płakać nad umęczonym Jezusem, ale nad tym, co człowiek robi z własną godnością, cielesnością, jak bardzo przez nieczystość zaciera w sobie obraz Dziecka Bożego, jak bardzo poraniony i zniszczony jest ten obraz we wnętrzach wielu rodzin, ojców, synów, matek i córek.
 
 *Przywróć mi Panie serce czyste i odnów we mnie moc Ducha.*
 
@@ -93,7 +93,7 @@ Nagi Chrystus, stojący na Golgocie, nie ma już nic swojego, nie ma żadnych pr
 
 ## Stacja XI: Przybicie do krzyża
 
-Gwoździe przybijają ciało. Przybijają także duszę. Odtąd bowiem Jezus będzie już całkowicie bierny, zdany na obcą siłę. Tak będzie aż do zmartwychwstania. Ale jakże mylą się ci, którzy zabijają ciało, a duszy zabić nie mogą. Ci, którzy wbijają gwoździe: unieruchamiając ciało, a wyswabadzając duszę, zabijając człowieka, rozpalają płomień Jego Ewangelii. „Nikt nie ma większej miłości od tej, gdy ktoś życie swoje oddaje za przyjaciół swoich".
+Gwoździe przybijają ciało. Przybijają także duszę. Odtąd bowiem Jezus będzie już całkowicie bierny, zdany na obcą siłę. Tak będzie aż do zmartwychwstania. Ale jakże mylą się ci, którzy zabijają ciało, a duszy zabić nie mogą. Ci, którzy wbijają gwoździe: unieruchamiając ciało, a wyswabadzając duszę, zabijając człowieka, rozpalają płomień Jego Ewangelii. „Nikt nie ma większej miłości od tej, gdy ktoś życie swoje oddaje za przyjaciół swoich”.
 
 *Przywróć mi Panie serce czyste i odnów we mnie moc Ducha.*
 
@@ -121,7 +121,7 @@ Zdejmują martwe ciało z krzyża prosto w ręce Matki — Matki Bolesnej. Ileż
 
 ## Stacja XIV: Pan Jezus złożony w grobie
 
-Ziemia nasza każdego dnia coraz bardziej zapełnia się grobami. Każdego dnia ziemia spełnia Boży nakaz: „w proch się obrócisz". Od momentu, w którym Chrystus Pan został złożony w grobie mamy prawo twierdzić, że grób nie jest klęską życia i początkiem nicości, ale jest otwarciem ku zmartwychwstaniu. Chrystusowy grób wskazuje, że nie nicość, ale przejście paschalne jest ludzkim przeznaczeniem. Jego grób jest nadzieją naszych grobów.
+Ziemia nasza każdego dnia coraz bardziej zapełnia się grobami. Każdego dnia ziemia spełnia Boży nakaz: „w proch się obrócisz”. Od momentu, w którym Chrystus Pan został złożony w grobie mamy prawo twierdzić, że grób nie jest klęską życia i początkiem nicości, ale jest otwarciem ku zmartwychwstaniu. Chrystusowy grób wskazuje, że nie nicość, ale przejście paschalne jest ludzkim przeznaczeniem. Jego grób jest nadzieją naszych grobów.
 
 *Przywróć mi Panie serce czyste i odnów we mnie moc Ducha.*
 

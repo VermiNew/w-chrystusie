@@ -15,7 +15,7 @@ Ale Twoja Najdroższa Krew przypomina nam, że kochasz wszystkich — bez wyjąt
 Zapłaciłeś też za tych, od których chcemy uciec, których odtrącamy.
 
 Sami otrzymaliśmy już tyle razy przebaczenie.
-Codziennie prosimy o odpuszczenie: „jak i my odpuszczamy naszym winowajcom".
+Codziennie prosimy o odpuszczenie: „jak i my odpuszczamy naszym winowajcom”.
 
 Dlatego, Panie, błagamy o Twojego Ducha.
 Niech oczyści nasze serca, naszą miłość i nasze spojrzenie na innych.

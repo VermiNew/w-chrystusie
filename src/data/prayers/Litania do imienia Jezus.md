@@ -85,6 +85,6 @@ Baranku Boży, który gładzisz grzechy świata, — zmiłuj się nad nami.
 Jezu, usłysz nas! Jezu, wysłuchaj nas!
 
 Módlmy się:
-Panie, Jezu Chryste, któryś rzekł: „Proście, a otrzymacie; szukajcie, a znajdziecie; kołaczcie, a będzie wam otworzone" — daj nam, prosimy, uczucie swej Boskiej miłości, abyśmy Cię z całego serca, usty i uczynkiem miłowali i nigdy nie przestawali wielbić. Racz nas obdarzyć, Panie, ustawiczną bojaźnią i miłością świętego Imienia Twojego, albowiem nigdy nie odmawiasz Twej opieki tym, których utwierdzasz w Twej miłości. Który żyjesz i królujesz na wieki wieków.
+Panie, Jezu Chryste, któryś rzekł: „Proście, a otrzymacie; szukajcie, a znajdziecie; kołaczcie, a będzie wam otworzone” — daj nam, prosimy, uczucie swej Boskiej miłości, abyśmy Cię z całego serca, usty i uczynkiem miłowali i nigdy nie przestawali wielbić. Racz nas obdarzyć, Panie, ustawiczną bojaźnią i miłością świętego Imienia Twojego, albowiem nigdy nie odmawiasz Twej opieki tym, których utwierdzasz w Twej miłości. Który żyjesz i królujesz na wieki wieków.
 
 Amen.

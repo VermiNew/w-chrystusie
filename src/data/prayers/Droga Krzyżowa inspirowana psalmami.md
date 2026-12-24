@@ -5,7 +5,7 @@ source: https://dolinamodlitwy.pl/droga-krzyzowa-inspirowana-psalmami/
 rightsStatus: attributed
 ---
 
-„Eli, Eli, lema sabachthani" — czyli: „Boże mój, Boże, czemuś mnie opuścił?" — to słowa Jezusa konającego na krzyżu. Wbrew pozorom nie jest to okrzyk zwątpienia i rozpaczy, ale zaufania i wiary. Dlaczego? Bo to pierwsze słowa Psalmu 22, który mówi o tym, że Bóg wybawia udręczonego psychicznie i fizycznie człowieka z sytuacji bez wyjścia i przemienia ją w czas chwały i zwycięstwa.
+„Eli, Eli, lema sabachthani” — czyli: „Boże mój, Boże, czemuś mnie opuścił?” — to słowa Jezusa konającego na krzyżu. Wbrew pozorom nie jest to okrzyk zwątpienia i rozpaczy, ale zaufania i wiary. Dlaczego? Bo to pierwsze słowa Psalmu 22, który mówi o tym, że Bóg wybawia udręczonego psychicznie i fizycznie człowieka z sytuacji bez wyjścia i przemienia ją w czas chwały i zwycięstwa.
 
 Już pierwsi chrześcijanie interpretowali słowa Jezusa z krzyża jako początek Psalmu 22 i tak patrzyli na ten moment Jego życia: oto sprawiedliwy błaga Boga o pomoc z pewnością, że zostanie wysłuchany. Ta interpretacja jest bardzo logiczna: w Ewangelii Jezus bardzo często cytuje wersety różnych psalmów i bez wahania można powiedzieć, że jako pobożny Żyd nimi właśnie się modli i nimi żyje. Oto rozważania drogi krzyżowej, inspirowane psalmami, które towarzyszyły Jezusowi przez całe ziemskie życie.
 
@@ -16,7 +16,7 @@ Już pierwsi chrześcijanie interpretowali słowa Jezusa z krzyża jako począte
 *Panie, jak liczni są moi przeciwnicy,*
 *jak wielu przeciw mnie powstało!*
 *Wielu mówi o mnie:*
-*„W Bogu nie ma dla niego zbawienia!"*
+*„W Bogu nie ma dla niego zbawienia!”*
 *Ale Ty, Panie, jesteś moją tarczą.*
 *Nie lękam się tysięcy ludzi,*
 *chociaż mnie osaczyli.*
@@ -164,7 +164,7 @@ To, w czym uznałeś, że taki jesteś, taka jesteś i już. I nic się nie zmie
 *i nie znieważa sąsiada.*
 *(Ps 15, 1-3)*
 
-Te kobiety chciały Mu usłużyć; jak pogrzebowe płaczki, choć jeszcze nie umarł i nie miał pogrzebu. A Jezus się zatrzymuje. I mówi do nich. Skazaniec marnuje oddech, tak cenny, gdy go prawie już brak. Ktoś skazany na haniebną śmierć osądza innych. Bo przecież Jezus mówi do kobiet: „Nie płaczcie nade Mną! Płaczcie raczej nad sobą i nad waszymi dziećmi! Bo jeśli tak czynią z drzewem zielonym, to co stanie się z uschniętym?"
+Te kobiety chciały Mu usłużyć; jak pogrzebowe płaczki, choć jeszcze nie umarł i nie miał pogrzebu. A Jezus się zatrzymuje. I mówi do nich. Skazaniec marnuje oddech, tak cenny, gdy go prawie już brak. Ktoś skazany na haniebną śmierć osądza innych. Bo przecież Jezus mówi do kobiet: „Nie płaczcie nade Mną! Płaczcie raczej nad sobą i nad waszymi dziećmi! Bo jeśli tak czynią z drzewem zielonym, to co stanie się z uschniętym?”
 
 Tobie też się zdarza ignorować to, co Bóg do ciebie mówi, prawda? Myślisz sobie: to mnie nie dotyczy. Współczujesz Mu, gdy przeżywasz drogę krzyżową, ale ty tak ogólnie jesteś w porządku. Inni grzeszą. Ale ty tu jesteś tylko jako wsparcie. Nie masz udziału.
 
@@ -184,7 +184,7 @@ Uznałeś, że to nie było ani o tobie, ani do ciebie. Co to za słowa? Kto je 
 *Oświeć moje oczy,*
 *bym na śmierć nie zasnął.*
 *Niech nie mówi mój nieprzyjaciel:*
-*„Pokonałem go!"*
+*„Pokonałem go!”*
 *(Ps 13, 2. 4-5)*
 
 To już jest prawie koniec. W zasadzie nie wiadomo, jak Jezus może jeszcze iść. Ci, co się spodziewali, że dokona jakiegoś cudu, że się uratuje w ostatniej chwili, że zwycięży — widzą przegranego.
@@ -242,7 +242,7 @@ Ale gdy wybierzesz Jego, będzie Cię wspierał, by udało ci się wytrwać z da
 *Boże mój, Boże, czemuś mnie opuścił?*
 *Daleko jesteś, mój Wybawco, chociaż jękę w bólu. Boże mój, wołam w ciągu dnia, a nie odpowiadasz, i nocą, a nie zaznam spokoju! A przecież Ty mieszkasz w świątyni, Chwało Izraela! Tobie ufali nasi przodkowie, ufali, a Ty ich wybawiłeś. Do Ciebie wołali i się nie zawiedli.*
 
-*Ja zaś jestem robakiem, a nie człowiekiem, wyszydzonym przez ludzi, i przez lud wzgardzonym. Drwią ze mnie wszyscy, którzy na mnie patrzą, wykrzywiają usta i potrząsają głowami: „Zaufał Panu, niechże go ocali, niech go wybawi, jeśli go kocha!"*
+*Ja zaś jestem robakiem, a nie człowiekiem, wyszydzonym przez ludzi, i przez lud wzgardzonym. Drwią ze mnie wszyscy, którzy na mnie patrzą, wykrzywiają usta i potrząsają głowami: „Zaufał Panu, niechże go ocali, niech go wybawi, jeśli go kocha!”*
 
 *Nie oddalaj się ode mnie, bo blisko jest udręka, a ja nie mam nikogo, kto by mnie wspomagał. Rozwarli na mnie swe paszcze, rycząc jak lwy drapieżne. Siły uszły ze mnie jak woda, rozluźniły się wszystkie moje kości. Jak wosk stało się moje serce, topnieje w moim wnętrzu. Moje gardło wyschło jak skorupa, język mi przywarł do podniebienia. Obalasz mnie w proch śmierci. Obległa mnie zgraja złoczyńców, przebili moje ręce i nogi, policzyć mogę wszystkie moje kości. Oni zaś patrzą na mnie pogardliwie. Dzielą między siebie moje ubranie, a o moją szatę rzucają losy. Ty zaś, Panie, nie stój w oddali! Pomocy moja, spiesz mi na ratunek!*
 
