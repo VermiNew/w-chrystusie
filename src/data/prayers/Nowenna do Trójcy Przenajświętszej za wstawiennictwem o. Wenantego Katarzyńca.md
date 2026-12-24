@@ -26,10 +26,10 @@ Ojcze nasz... Zdrowaś Maryjo... Chwała Ojcu...
 
 ## Dzień 2 – Łaska
 
-„Łaska poświęcająca to dar Boży. My sami własnymi siłami ani odrobiny jej sobie powiększyć nie możemy. Ale Bóg dobry pozwala, że my nasze dobre uczynki skłaniamy, by nam łaski swej udzielił. Dobre uczynki są tedy nowym środkiem do pomnożenia łaski. A jak one liczne, ileż to sposobności mamy codziennie, by jakiś dobry uczynek wypełnić."
+„Łaska poświęcająca to dar Boży. My sami własnymi siłami ani odrobiny jej sobie powiększyć nie możemy. Ale Bóg dobry pozwala, że my nasze dobre uczynki skłaniamy, by nam łaski swej udzielił. Dobre uczynki są tedy nowym środkiem do pomnożenia łaski. A jak one liczne, ileż to sposobności mamy codziennie, by jakiś dobry uczynek wypełnić.”
 (o. Wenanty Katarzyniec, Kazanie na Niedzielę po Nowym Roku)
 
-Dobre życie bez pomocy Boga, bez Jego przychylności – jednym słowem – bez Jego łaski, byłoby niemożliwe. Bóg jest w nas źródłem „chcenia i działania zgodnie z Jego wolą" (por. Flp 2,13). Bóg jest źródłem każdego dobra, każdego dobrego uczynku. Jeśli zapomnimy o tej prawdzie, zaczynamy upatrywać źródło mądrości i dobra tylko w sobie, a od tego już krok do upadku. O. Wenanty Katarzyniec nie zapomniał o tej prawdzie. Mocą łaski Bożej czynił dobro i niósł pociechę innym, nawet w trudnym czasie wojny.
+Dobre życie bez pomocy Boga, bez Jego przychylności – jednym słowem – bez Jego łaski, byłoby niemożliwe. Bóg jest w nas źródłem „chcenia i działania zgodnie z Jego wolą” (por. Flp 2,13). Bóg jest źródłem każdego dobra, każdego dobrego uczynku. Jeśli zapomnimy o tej prawdzie, zaczynamy upatrywać źródło mądrości i dobra tylko w sobie, a od tego już krok do upadku. O. Wenanty Katarzyniec nie zapomniał o tej prawdzie. Mocą łaski Bożej czynił dobro i niósł pociechę innym, nawet w trudnym czasie wojny.
 
 Módlmy się: Boże w Trójcy Jedyny, naucz nas szukać pomocy przede wszystkim w Twojej łasce i stwórz w nas serca pokorne, które wiedzą, że bez Ciebie nic nie możemy uczynić. Przez Chrystusa Pana naszego. Amen.
 
@@ -59,7 +59,7 @@ Ojcze nasz... Zdrowaś Maryjo... Chwała Ojcu...
 
 ## Dzień 5 – Wiara
 
-„Wiara jest to cnota, która w nas sprawia, że uznajemy za prawdę to wszystko, co Bóg objawił, a Kościół św. katolicki podaje do wierzenia. Otóż kto ma tę cnotę wiary, kto silnie i głęboko jest przejęty prawdami, które Bóg nam objawił, ten posiada wielki skarb – temu już nawet obecne życie ziemskie jest znośniejsze i lżejsze."
+„Wiara jest to cnota, która w nas sprawia, że uznajemy za prawdę to wszystko, co Bóg objawił, a Kościół św. katolicki podaje do wierzenia. Otóż kto ma tę cnotę wiary, kto silnie i głęboko jest przejęty prawdami, które Bóg nam objawił, ten posiada wielki skarb – temu już nawet obecne życie ziemskie jest znośniejsze i lżejsze.”
 (o. Wenanty Katarzyniec, Kazanie na XXIII Niedzielę po Świątkach)
 
 Wiara to dar, który otrzymaliśmy na Chrzcie Świętym. Ten skarb wiary przypomina nam, że Bóg jest naszym Ojcem, a my Jego dziećmi. Wiara pobudza nas, byśmy w swoim życiu odnaleźli tę najprawdziwszą prawdę o sobie – tożsamość dziecka Bożego. Cnota wiary w sposób heroiczny zajaśniała w Słudze Bożym o. Wenantym Katarzyńcu, który jak dziecko wierzył we wszystko, co Bóg objawił mu o Sobie i o jego przeznaczeniu. Sam też stał się tym, który z pasją przekazywał wiarę innym.

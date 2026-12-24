@@ -171,7 +171,7 @@
   border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  animation: guided-step-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation: guided-step-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
 }
 
 .guided-prayer-card--tappable {

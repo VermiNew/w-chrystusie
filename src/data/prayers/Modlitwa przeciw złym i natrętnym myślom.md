@@ -15,7 +15,7 @@ Wyzwól od nocnych koszmarów.
 
 Spełnij, o Panie, swoją obietnicę, którą dałeś Kościołowi w Wieczerniku
 i którą ponawiasz wobec nas podczas każdej Mszy świętej:
-*„Pokój zostawiam wam, pokój mój wam daję. Nie tak jak daje świat, Ja wam daję."*
+*„Pokój zostawiam wam, pokój mój wam daję. Nie tak jak daje świat, Ja wam daję.”*
 
 Jeśli zaś w napastliwych, natrętnych myślach, które zadają mi tyle cierpień,
 jest udział złego ducha, proszę pokornie:

@@ -11,7 +11,7 @@ Na zakończenie każdego dnia: **Jezu, oddaję się Tobie, Ty zatroszcz się o w
 
 ## Dzień 1
 
-„Z jakiego powodu wzburzony ulegasz zamętowi? Oddaj Mi swoje sprawy, a wszystko się uspokoi. Zaprawdę powiadam wam, każdy akt prawdziwego, ślepego, pełnego oddania się Mi przyniesie owoc jakiego pragniecie i rozwiąże najbardziej napięte sytuacje".
+„Z jakiego powodu wzburzony ulegasz zamętowi? Oddaj Mi swoje sprawy, a wszystko się uspokoi. Zaprawdę powiadam wam, każdy akt prawdziwego, ślepego, pełnego oddania się Mi przyniesie owoc jakiego pragniecie i rozwiąże najbardziej napięte sytuacje”.
 
 Jezu, oddaję się Tobie, Ty zatroszcz się o wszystko (10 razy)
 
@@ -31,9 +31,9 @@ Jezu, oddaję się Tobie, Ty zatroszcz się o wszystko (10 razy)
 
 W cierpieniu prosisz, żebym oddalił je od ciebie, ale w taki sposób, jak ty sobie tego życzysz. Nie bądź jak chory, który prosząc lekarza o pomoc, sugeruje mu leczenie. Nie postępuj tak, ale módl się tak, jak was nauczyłem w Ojcze Nasz:
 
-„Święć się imię Twoje" – to znaczy: bądź uwielbiony w tej mojej potrzebie;
-„Przyjdź Królestwo Twoje" – to znaczy: niech wszystko przyczynia się do chwały Królestwa Twojego w nas i na świecie;
-„Bądź wola Twoja" – to znaczy: Ty decyduj.
+„Święć się imię Twoje” – to znaczy: bądź uwielbiony w tej mojej potrzebie;
+„Przyjdź Królestwo Twoje” – to znaczy: niech wszystko przyczynia się do chwały Królestwa Twojego w nas i na świecie;
+„Bądź wola Twoja” – to znaczy: Ty decyduj.
 
 Jeśli to powiesz, Ja wkroczę z całą Moją wszechmocą i rozwiążę najtrudniejsze sytuacje."
 

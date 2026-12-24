@@ -41,7 +41,7 @@ Kłaniamy Ci się, Jezu Chryste, i błogosławimy Tobie, żeś przez Krzyż i M�
 
 Pierwszy upadek Jezusa jest dowodem wyczerpania, utraty sił fizycznych, spowodowanych okrutną dotychczasową torturą.
 
-Z encykliki *Humanae vitae*: „Powołanie do życia chrześcijańskiego, zrodzone przez chrzest, zostało rozwinięte i umocnione w sakramencie małżeństwa. Ten bowiem sakrament daje małżonkom moc i niejako ich konsekruje, by wiernie wypełniali swe obowiązki, by swe powołanie doprowadzili do właściwej mu doskonałości." Droga do świętości dla małżonków biegnie poprzez małżeństwo, a nie obok niego czy wbrew niemu.
+Z encykliki *Humanae vitae*: „Powołanie do życia chrześcijańskiego, zrodzone przez chrzest, zostało rozwinięte i umocnione w sakramencie małżeństwa. Ten bowiem sakrament daje małżonkom moc i niejako ich konsekruje, by wiernie wypełniali swe obowiązki, by swe powołanie doprowadzili do właściwej mu doskonałości.” Droga do świętości dla małżonków biegnie poprzez małżeństwo, a nie obok niego czy wbrew niemu.
 
 Niestety, na tej małżeńskiej drodze sami często upadamy. Często też przyczyniamy się do upadku współmałżonka — osłabiamy jego siły poprzez narzekanie, ciągłe niezadowolenie, pogardliwe spojrzenie, drwinę czy brak wsparcia.
 
@@ -81,7 +81,7 @@ Kłaniamy Ci się, Jezu Chryste, i błogosławimy Tobie, żeś przez Krzyż i M�
 
 Weronika nie zrobiła nic wielkiego. Nie zatrzymała krzyża. Nie zmieniła wyroku. Po prostu podeszła i otarła twarz.
 
-W małżeństwie też często nie chodzi o wielkie rzeczy. Nie zawsze umiemy rozwiązać problemy. Nie cofniemy trudnych słów. Nie zabierzemy zmęczenia po ciężkim dniu. Ale możemy podejść bliżej. Zamiast się odsunąć — zostać. Zamiast wypominać — zapytać: „Co się stało?" Zamiast milczeć — powiedzieć: „Jestem."
+W małżeństwie też często nie chodzi o wielkie rzeczy. Nie zawsze umiemy rozwiązać problemy. Nie cofniemy trudnych słów. Nie zabierzemy zmęczenia po ciężkim dniu. Ale możemy podejść bliżej. Zamiast się odsunąć — zostać. Zamiast wypominać — zapytać: „Co się stało?” Zamiast milczeć — powiedzieć: „Jestem.”
 
 Czasem to wystarczy. Mały gest. Czułość. Zwykła obecność.
 
@@ -111,7 +111,7 @@ Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.
 
 Kłaniamy Ci się, Jezu Chryste, i błogosławimy Tobie, żeś przez Krzyż i Mękę swoją świat odkupić raczył.
 
-Kiedy widzimy ludzkie cierpienie, często wzruszamy się i opłakujemy czyjś los. Na drodze krzyżowej Jezusa stoją kobiety, które płaczą nad Jego losem. A jednak Jezus zatrzymuje się i mówi coś zaskakującego: „Nie płaczcie nade Mną, lecz nad sobą i nad waszymi dziećmi."
+Kiedy widzimy ludzkie cierpienie, często wzruszamy się i opłakujemy czyjś los. Na drodze krzyżowej Jezusa stoją kobiety, które płaczą nad Jego losem. A jednak Jezus zatrzymuje się i mówi coś zaskakującego: „Nie płaczcie nade Mną, lecz nad sobą i nad waszymi dziećmi.”
 
 Te słowa mogą niepokoić. Dlaczego Jezus odwraca uwagę od swojego cierpienia? Być może dlatego, że łatwo jest wzruszyć się losem innych, a trudniej zobaczyć prawdę o własnym życiu. Łatwo współczuć komuś z daleka, a trudniej dostrzec cierpienie tych, którzy są najbliżej nas.
 
@@ -161,7 +161,7 @@ Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.
 
 Kłaniamy Ci się, Jezu Chryste, i błogosławimy Tobie, żeś przez Krzyż i Mękę swoją świat odkupić raczył.
 
-Bezradność — znasz ten stan? Co to w ogóle oznacza dla Ciebie? Może kiedykolwiek w małżeństwie było dane Ci doświadczyć „dojścia do ściany" — sytuacji bez wyjścia, bez rozwiązania, bez opcji?
+Bezradność — znasz ten stan? Co to w ogóle oznacza dla Ciebie? Może kiedykolwiek w małżeństwie było dane Ci doświadczyć „dojścia do ściany” — sytuacji bez wyjścia, bez rozwiązania, bez opcji?
 
 Bezradność jest stanem bezsilności, rezygnacją, zaniechaniem działań. To bez wątpienia trudny moment dla związku małżeńskiego. Prawdą jest jednak, że w bezradności objawia się nasze ograniczenie — to właśnie ta chwila, w której po ludzku już NIC nie da się zrobić. Zostaje tylko jedno: na nowo zaufać Bogu i uwierzyć, że dla Niego nie ma rzeczy niemożliwych, że On już dawno zna rozwiązanie tej sytuacji.
 
@@ -179,11 +179,11 @@ Kłaniamy Ci się, Jezu Chryste, i błogosławimy Tobie, żeś przez Krzyż i M�
 
 Wykonało się. Umarła Miłość. Czy nie ma już nadziei?
 
-Mężu, Żono — pamiętasz to pytanie: „Czy chcecie wytrwać w tym związku w zdrowiu i chorobie, w dobrej i złej doli, aż do końca życia?" A słowa przysięgi małżeńskiej: „...oraz to, że Cię nie opuszczę aż do śmierci"?
+Mężu, Żono — pamiętasz to pytanie: „Czy chcecie wytrwać w tym związku w zdrowiu i chorobie, w dobrej i złej doli, aż do końca życia?” A słowa przysięgi małżeńskiej: „...oraz to, że Cię nie opuszczę aż do śmierci”?
 
-„Nikt nie ma większej miłości od tej, gdy ktoś życie swoje oddaje za przyjaciół swoich."
+„Nikt nie ma większej miłości od tej, gdy ktoś życie swoje oddaje za przyjaciół swoich.”
 
-Jest nadzieja. Możesz zaufać, że On umarł za ciebie. Że ty nie musisz umierać. „To jest moje przykazanie, abyście się wzajemnie miłowali, tak jak Ja was umiłowałem. (...) Ja was wybrałem i przeznaczyłem was na to, abyście szli i owoc przynosili, i by owoc wasz trwał" (J 15,12.16).
+Jest nadzieja. Możesz zaufać, że On umarł za ciebie. Że ty nie musisz umierać. „To jest moje przykazanie, abyście się wzajemnie miłowali, tak jak Ja was umiłowałem. (...) Ja was wybrałem i przeznaczyłem was na to, abyście szli i owoc przynosili, i by owoc wasz trwał” (J 15,12.16).
 
 Żono, Mężu — poproś teraz Jezusa, aby pomimo trudności, zranień, zdrady czy kłamstwa nie umarła w was Miłość Chrystusa.
 

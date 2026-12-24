@@ -346,6 +346,29 @@ textarea {
   touch-action: manipulation;
 }
 
+/* Hidden until a keyboard user reaches it with Tab */
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 200;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary, #fff);
+  font-weight: 700;
+  text-decoration: none;
+  translate: 0 calc(-100% - 1rem);
+}
+
+.skip-link:focus-visible {
+  translate: none;
+}
+
+.main:focus {
+  outline: none;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;

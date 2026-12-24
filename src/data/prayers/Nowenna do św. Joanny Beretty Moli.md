@@ -36,7 +36,7 @@ Chwała Ojcu...
 
 ## Modlitwa czwarta — o ochronę życia
 
-O Boże, Stworzycielu i Wielbicielu ludzkości, byłeś blisko Św. Gianny Beretta, kiedy dotknięta chorobą, przeżywała bolesny dylemat wyboru między własnym życiem a życiem dziecka, które nosiła w sobie — darze długo oczekiwanym. Poprzez zawierzenie i świadomość Twojego przykazania dotyczącego ochrony ludzkiego życia, Gianna znalazła odwagę do wypełnienia obowiązku matki i powiedzenia „TAK" życiu swojego dziecka — tym samym szlachetnie uświęcając własne.
+O Boże, Stworzycielu i Wielbicielu ludzkości, byłeś blisko Św. Gianny Beretta, kiedy dotknięta chorobą, przeżywała bolesny dylemat wyboru między własnym życiem a życiem dziecka, które nosiła w sobie — darze długo oczekiwanym. Poprzez zawierzenie i świadomość Twojego przykazania dotyczącego ochrony ludzkiego życia, Gianna znalazła odwagę do wypełnienia obowiązku matki i powiedzenia „TAK” życiu swojego dziecka — tym samym szlachetnie uświęcając własne.
 
 Przez wstawiennictwo Maryi, Matki Jezusa, i przykład św. Gianny, natchnij wszystkie matki do przyjęcia z miłością powstałego w nich życia. Pomóż nam wszystkim obdarzać wielkim szacunkiem ludzkie życie. Daj nam łaskę, której oczekujemy, i radość znalezienia pomocy w św. Giannie, która będąc wzorem małżonki i matki, za przykładem Chrystusa, ofiarowała swoje życie za życie innych.
 

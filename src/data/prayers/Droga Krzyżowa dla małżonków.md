@@ -13,7 +13,7 @@ Każdy sakrament zanurza nas w tajemnicy śmierci i zmartwychwstaniu Jezusa Chry
 
 *Żono, chcę ci dziś powiedzieć, jak bardzo ważne są w naszym życiu słowa, które do siebie wypowiadamy.*
 
-Gdy mówisz prawdziwie i szczerze najpiękniejsze słowo „kocham", wiedz, że dodaje mi ono siły, a niemożliwe czyni możliwym.
+Gdy mówisz prawdziwie i szczerze najpiękniejsze słowo „kocham”, wiedz, że dodaje mi ono siły, a niemożliwe czyni możliwym.
 
 Ale gdy mówisz: jesteś żałosny, zawsze jesteś taki, do niczego się nie nadajesz, nigdy się nie zmienisz, idź do diabła — a czasem ten potok narzekań nie ma końca — wtedy wydajesz wyrok.
 
@@ -103,9 +103,9 @@ Ale nawet wtedy nie próbuj mnie zastąpić, wyeliminować, budować nasz świat
 
 Powoli podkopują dom naszej miłości. Z małej drzazgi wyrasta belka, którą trudno unieść.
 
-Jak groźne są te sytuacje, kiedy nie ma między nami wyjaśnienia i przeproszenia! Niby wszystko „rozeszło się po kościach", ale jeśli nie ma pojednania, pozostaje osad, który stopniowo narasta i tworzy ukryty mur niechęci, obojętności, a potem wrogości.
+Jak groźne są te sytuacje, kiedy nie ma między nami wyjaśnienia i przeproszenia! Niby wszystko „rozeszło się po kościach”, ale jeśli nie ma pojednania, pozostaje osad, który stopniowo narasta i tworzy ukryty mur niechęci, obojętności, a potem wrogości.
 
-Słowo „przepraszam" ma wielką moc. Przynosi ulgę, pociesza, goi rany. Chcę wypowiadać je często, szczerze i bez rutyny. Chcę, aby zawierało w sobie żal, wyznanie, pokutę, zadośćuczynienie i postanowienie poprawy. Niekiedy dużo mnie ono kosztuje, ale warto zapłacić skruchą, upokorzeniem, utratą dumy za ratowanie relacji z tobą.
+Słowo „przepraszam” ma wielką moc. Przynosi ulgę, pociesza, goi rany. Chcę wypowiadać je często, szczerze i bez rutyny. Chcę, aby zawierało w sobie żal, wyznanie, pokutę, zadośćuczynienie i postanowienie poprawy. Niekiedy dużo mnie ono kosztuje, ale warto zapłacić skruchą, upokorzeniem, utratą dumy za ratowanie relacji z tobą.
 
 *[Mąż] Jezu, Ty wezwałeś kobiety, aby zapłakały nad sobą. Daj nam moc prostej skruchy i prostego przepraszania tych, których kochamy.*
 
@@ -119,7 +119,7 @@ Tak łatwo złośliwie skrytykować, potępić, odrzucić tego, kto zbłądził.
 
 Jak wielka krzywda dzieje się naszym dzieciom, kiedy słyszą od matki złe słowa o ojcu lub o swojej matce od ojca! To jakby rozsypywał się ich świat, ich bezpieczeństwo i poczucie własnej wartości.
 
-„Kim właściwie ja jestem — myśli dziecko — skoro mój ojciec jest durniem? A na pewno jest, bo tak mówi o nim moja mama!" A jak nasze dzieci będą traktowały tych, których pokochają, swoich mężów i żony, jeśli dziś dostają taką „lekcję" miłości?
+„Kim właściwie ja jestem — myśli dziecko — skoro mój ojciec jest durniem? A na pewno jest, bo tak mówi o nim moja mama!” A jak nasze dzieci będą traktowały tych, których pokochają, swoich mężów i żony, jeśli dziś dostają taką „lekcję” miłości?
 
 *[Żona] Jezu, Ty skrzywdzony nie odpowiadałeś nienawiścią i pogardą, daj nam moc, by cierpliwie kochać naszych bliskich także wtedy, kiedy błądzą.*
 
@@ -169,7 +169,7 @@ Kochanie, czy pamiętasz nasze marzenia z czasu przed ślubem i z pierwszych lat
 
 Kochana, co się właściwie stało? Gdzie pobłądziliśmy? Co odwróciło naszą uwagę od starania się o ten skarb, którym miała być nasza miłość? Co nas zwiodło?
 
-Dlaczego w naszych myślach, a może i w rozmowach pojawia się to koszmarne słowo „rozwód"? Ono podstępnie kusi złudnym mirażem wolności, spokoju, jakiegoś nowego wspaniałego początku. Chce nas zwieść i odebrać siłę do zawalczenia o naszą miłość, o nasze szczęście i o szczęście naszych dzieci. Dlaczego mielibyśmy mu ulec?!
+Dlaczego w naszych myślach, a może i w rozmowach pojawia się to koszmarne słowo „rozwód”? Ono podstępnie kusi złudnym mirażem wolności, spokoju, jakiegoś nowego wspaniałego początku. Chce nas zwieść i odebrać siłę do zawalczenia o naszą miłość, o nasze szczęście i o szczęście naszych dzieci. Dlaczego mielibyśmy mu ulec?!
 
 *[Mąż] Jezu, kiedy wydawało się, że już po wszystkim, że już wszystko stracone, dokonywało się dzieło uratowania człowieka. Daj mi moc, abym mógł stoczyć tę najważniejszą bitwę mojego życia: bitwę o miłość, bitwę o moją żonę.*
 

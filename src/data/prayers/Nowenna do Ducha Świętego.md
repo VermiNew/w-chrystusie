@@ -9,7 +9,7 @@ Jak co roku w oczekiwaniu na to Święto Kościół katolicki odprawia nowennę 
 
 Ponieważ nowenna do Ducha Świętego przypada w maju i czerwcu, dlatego łączy się ją z nabożeństwami majowymi czy też czerwcowymi w następujący sposób:
 
-1. Po wystawieniu Najświętszego Sakramentu można zaśpiewać hymn: „O Stworzycielu, Duchu, przyjdź" lub sekwencję: „Przybądź, Duchu Święty" czy też inną pieśń do Ducha Świętego.
+1. Po wystawieniu Najświętszego Sakramentu można zaśpiewać hymn: „O Stworzycielu, Duchu, przyjdź” lub sekwencję: „Przybądź, Duchu Święty” czy też inną pieśń do Ducha Świętego.
 
 2. Modlitwa wstępna:
 
@@ -19,7 +19,7 @@ Duchu Święty, Boże, który w dniu narodzin Kościoła raczyłeś zstąpić wi
 
 *Pismo Święte poucza:*
 
-„W ostatnim dniu oktawy Święta Namiotów, Jezus »zawołał donośnym głosem: Jeśli ktoś jest spragniony, a wierzy we Mnie, niech przyjdzie do Mnie i pije! A powiedział to o Duchu, którego mieli otrzymać wierzący w Niego«" (J 7, 37. 39).
+„W ostatnim dniu oktawy Święta Namiotów, Jezus »zawołał donośnym głosem: Jeśli ktoś jest spragniony, a wierzy we Mnie, niech przyjdzie do Mnie i pije! A powiedział to o Duchu, którego mieli otrzymać wierzący w Niego«” (J 7, 37. 39).
 
 *Módlmy się:*
 
@@ -29,7 +29,7 @@ Panie Jezu Chryste, jak drzewo po przyjęciu wody rozwija się i przynosi owoce,
 
 *Pismo Święte poucza:*
 
-„Bóg zbawił nas przez obmycie odradzające w Duchu Świętym, którego wylał na nas obficie przez Jezusa Chrystusa, Zbawiciela naszego, abyśmy usprawiedliwieni Jego łaską, stali się w nadziei dziedzicami życia wiecznego" (Tt 3, 5-7).
+„Bóg zbawił nas przez obmycie odradzające w Duchu Świętym, którego wylał na nas obficie przez Jezusa Chrystusa, Zbawiciela naszego, abyśmy usprawiedliwieni Jego łaską, stali się w nadziei dziedzicami życia wiecznego” (Tt 3, 5-7).
 
 *Módlmy się:*
 
@@ -39,7 +39,7 @@ Boże, który w Chrzcie Świętym obficie wylałeś na nas Ducha Świętego, spr
 
 *Pismo Święte poucza:*
 
-„Wszyscyśmy w jednym Duchu zostali ochrzczeni, aby stanowić jedno ciało: czy to Żydzi, czy Grecy, czy to niewolnicy, czy wolni. Wszyscyśmy też zostali napojeni jednym Duchem" (1 Kor 12, 13).
+„Wszyscyśmy w jednym Duchu zostali ochrzczeni, aby stanowić jedno ciało: czy to Żydzi, czy Grecy, czy to niewolnicy, czy wolni. Wszyscyśmy też zostali napojeni jednym Duchem” (1 Kor 12, 13).
 
 *Módlmy się:*
 
@@ -49,7 +49,7 @@ Duchu Przenajświętszy, Boże jedności, zgody i pokoju, błagamy Cię pokornie
 
 *Pismo Święte poucza:*
 
-„Bóg jest tym, który umacnia nas wespół z wami w Chrystusie i który nas namaścił. On też wycisnął na nas pieczęć i zostawił zadatek Ducha w sercach naszych" (2 Kor 1, 21-22).
+„Bóg jest tym, który umacnia nas wespół z wami w Chrystusie i który nas namaścił. On też wycisnął na nas pieczęć i zostawił zadatek Ducha w sercach naszych” (2 Kor 1, 21-22).
 
 *Módlmy się:*
 
@@ -59,7 +59,7 @@ Duchu Święty, dziękujemy Ci za to, że nas opieczętowałeś Bożym podobień
 
 *Pismo Święte poucza:*
 
-„Duch przychodzi z pomocą naszej słabości. Gdy bowiem nie umiemy się modlić tak, jak trzeba, sam Duch przyczynia się za nami w błaganiach, których nie można wyrazić słowami. Ten zaś, który przenika serca, zna zamiar Ducha, wie, że przyczynia się za świętymi zgodnie z wolą Bożą" (Rz 8, 26-27).
+„Duch przychodzi z pomocą naszej słabości. Gdy bowiem nie umiemy się modlić tak, jak trzeba, sam Duch przyczynia się za nami w błaganiach, których nie można wyrazić słowami. Ten zaś, który przenika serca, zna zamiar Ducha, wie, że przyczynia się za świętymi zgodnie z wolą Bożą” (Rz 8, 26-27).
 
 *Módlmy się:*
 
@@ -69,7 +69,7 @@ Panie Jezu Chryste, dzięki mieszkającemu w nas Duchowi Świętemu, modlitwa na
 
 *Pismo Święte poucza:*
 
-„Postępujcie według ducha, a nie spełnicie pożądania ciała. Owocem ducha jest: miłość, radość, pokój, cierpliwość, uprzejmość, dobroć, wierność, łagodność, opanowanie. Mając życie od Ducha, do Ducha się też stosujmy" (Ga 5, 16. 22. 25).
+„Postępujcie według ducha, a nie spełnicie pożądania ciała. Owocem ducha jest: miłość, radość, pokój, cierpliwość, uprzejmość, dobroć, wierność, łagodność, opanowanie. Mając życie od Ducha, do Ducha się też stosujmy” (Ga 5, 16. 22. 25).
 
 *Módlmy się:*
 
@@ -79,7 +79,7 @@ Panie, pomnóż w nas wiarę w Ciebie i zawsze nas oświecaj światłem Ducha Ś
 
 *Pismo Święte poucza:*
 
-„Czyż nie wiecie, że ciało wasze jest świątynią Ducha Świętego, który w was jest, a którego macie od Boga, i że już nie należycie do samych siebie? Za wielką bowiem cenę zostaliście nabyci. Chwalcie więc Boga w waszym ciele" (1 Kor 6, 19-20).
+„Czyż nie wiecie, że ciało wasze jest świątynią Ducha Świętego, który w was jest, a którego macie od Boga, i że już nie należycie do samych siebie? Za wielką bowiem cenę zostaliście nabyci. Chwalcie więc Boga w waszym ciele” (1 Kor 6, 19-20).
 
 *Módlmy się:*
 
@@ -89,7 +89,7 @@ Boże, dopóki żyjemy w ciele, walczymy ze złem, spraw przeto, abyśmy umieli 
 
 *Pismo Święte poucza:*
 
-„Ani oko nie widziało, ani ucho nie słyszało, ani serce człowieka nie zdołało pojąć, jak wielkie rzeczy przygotował Bóg tym, którzy Go miłują. Nam zaś objawił to Bóg przez Ducha — Duch przenika wszystko, nawet głębokości Boga samego" (1 Kor 2, 9-10).
+„Ani oko nie widziało, ani ucho nie słyszało, ani serce człowieka nie zdołało pojąć, jak wielkie rzeczy przygotował Bóg tym, którzy Go miłują. Nam zaś objawił to Bóg przez Ducha — Duch przenika wszystko, nawet głębokości Boga samego” (1 Kor 2, 9-10).
 
 *Módlmy się:*
 

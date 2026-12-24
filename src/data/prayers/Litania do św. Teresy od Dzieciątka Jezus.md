@@ -43,4 +43,4 @@ Baranku Boży, który gładzisz grzechy świata, przepuść nam, Panie.
 Baranku Boży, który gładzisz grzechy świata, wysłuchaj nas, Panie.
 Baranku Boży, który gładzisz grzechy świata, zmiłuj się nad nami.
 
-Módlmy się: Panie, który rzekłeś: „Jeśli się nie staniecie jak dzieci, nie wejdziecie do królestwa niebieskiego", daj nam, prosimy, tak naśladować Świętą Teresę dziewicę w pokorze i prostocie serca, abyśmy otrzymali nagrodę wieczną. Który żyjesz i królujesz na wieki wieków. Amen.
+Módlmy się: Panie, który rzekłeś: „Jeśli się nie staniecie jak dzieci, nie wejdziecie do królestwa niebieskiego”, daj nam, prosimy, tak naśladować Świętą Teresę dziewicę w pokorze i prostocie serca, abyśmy otrzymali nagrodę wieczną. Który żyjesz i królujesz na wieki wieków. Amen.

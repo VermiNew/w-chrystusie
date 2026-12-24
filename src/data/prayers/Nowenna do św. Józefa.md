@@ -114,4 +114,4 @@ Głowo Najświętszej Rodziny razem z Najświętszą Maryją Panną i Zbawiciele
 
 ---
 
-*Źródło: Ks. Tarsycjusz Sinka CM, „Nowenna do Świętego Józefa", Kraków 1992.*
+*Źródło: Ks. Tarsycjusz Sinka CM, „Nowenna do Świętego Józefa”, Kraków 1992.*

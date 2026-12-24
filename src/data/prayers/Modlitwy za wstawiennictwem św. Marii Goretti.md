@@ -42,7 +42,7 @@ Amen.
 
 Święta Mario Goretti, pełna miłości i poświęcenia, naucz nas miłości prawdziwej.
 Pomóż nam, byśmy lepiej rozumieli i lepiej praktykowali nakaz Jezusa:
-*„Bracia, miłujcie się wzajemnie, jak Ja was umiłowałem."*
+*„Bracia, miłujcie się wzajemnie, jak Ja was umiłowałem.”*
 
 Patrzymy na Twój przykład i z Twoją pomocą chcemy promieniować miłością, dobrocią naokoło siebie — w rodzinie, w szkole, w swoim środowisku.
 Siły nasze, nasz czas, prace i radości nasze chcemy ofiarować bliźnim naszym, wśród których żyjemy.
@@ -64,7 +64,7 @@ Wzbudź w nas silne postanowienia, by żyć czysto i szlachetnie.
 Wspomagaj nasze wysiłki w walce z pokusami, z niezdrową ciekawością, z poruszeniami zmysłów i serca.
 Żadna przeciwność niech nas nie wzrusza, żaden przykład niech nas nie odciąga od dobra.
 
-Wzmocnij naszą wolę! Włóż w serca i usta energiczne „nie!", przez które odeprzemy wszelkie pokusy i odniesiemy zwycięstwo.
+Wzmocnij naszą wolę! Włóż w serca i usta energiczne „nie!”, przez które odeprzemy wszelkie pokusy i odniesiemy zwycięstwo.
 
 Spraw, abyśmy potrafili unikać wszelkich niebezpieczeństw, wszelkich okazji nieroztropnych,
 abyśmy zrozumieli swe słabości i nie narażali się na upadki.

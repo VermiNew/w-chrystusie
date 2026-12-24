@@ -57,7 +57,7 @@ Boże, odwieczna Trójco, Ty chciałeś pojednać ze sobą człowieka poprzez Kr
 
 Ojcze nasz...
 
-Św. Katarzyno, ty całkowicie oddałaś się głoszeniu „wielkiej radości" miłości Boga do człowieka, pomóż nam przezwyciężać pesymizm i otwierać się na działanie Ewangelii również poprzez nasz sposób patrzenia i oceniania wydarzeń dnia codziennego. Przez Chrystusa Pana naszego. Amen.
+Św. Katarzyno, ty całkowicie oddałaś się głoszeniu „wielkiej radości” miłości Boga do człowieka, pomóż nam przezwyciężać pesymizm i otwierać się na działanie Ewangelii również poprzez nasz sposób patrzenia i oceniania wydarzeń dnia codziennego. Przez Chrystusa Pana naszego. Amen.
 
 ## Dzień 7 – 26 kwietnia: Modlitwa
 

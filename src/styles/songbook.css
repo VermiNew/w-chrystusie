@@ -822,6 +822,37 @@
   }
 }
 
+/* While reading, the text scrolled under the floating buttons and showed between them.
+   They now sit on a band of the page colour across the top. */
+:root[data-reading-mode='true'] .content-reading-controls {
+  top: 0;
+  right: 0;
+  left: 0;
+  justify-content: flex-end;
+  padding: max(0.75rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) 0.75rem max(1rem, env(safe-area-inset-left));
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Headings inside a text (stations, parts of a novena) keep a heading's line height,
+   not the text's double spacing */
+:is(.prayer-text, .song-text) :is(h2, h3, h4) {
+  line-height: 1.25;
+}
+
+/* In reading mode the text is large, so its headings would outgrow the page title */
+:root[data-reading-mode='true'] :is(.prayer-text, .song-text) :is(h2, h3, h4) {
+  font-size: 1.05em;
+}
+
+/* Source and "Zgłoś problem" line up with the text column */
+:root[data-reading-mode='true'] .content-detail-page > .content-entry-footer {
+  max-width: 46rem;
+  margin-inline: auto;
+}
+
 /* Entries of an open category: one grouped list with dividers, not a card per entry */
 .prayer-list,
 .song-list {

@@ -5,7 +5,7 @@ source: https://dolinamodlitwy.pl/nowenna-pompejanska/
 rightsStatus: attributed
 ---
 
-*Nowenna pompejańska nazywana jest modlitwą „nie do odparcia". Trwa 54 dni: 27 dni nowenny błagalnej i 27 dni nowenny dziękczynnej. Każdego dnia odmawia się cały różaniec (trzy części: radosną, bolesną i chwalebną).*
+*Nowenna pompejańska nazywana jest modlitwą „nie do odparcia”. Trwa 54 dni: 27 dni nowenny błagalnej i 27 dni nowenny dziękczynnej. Każdego dnia odmawia się cały różaniec (trzy części: radosną, bolesną i chwalebną).*
 
 ## Jak odmawiać nowennę pompejańską
 
@@ -13,11 +13,11 @@ Przez pierwsze 27 dni odmawiamy błagalną część nowenny pompejańskiej, prze
 
 Modlitwa powinna przebiegać w następujący sposób:
 1. Czynimy znak krzyża.
-2. Przed każdą z trzech części różańca przedstawiamy intencję i mówimy: *„Ten Różaniec odmawiam na Twoją cześć, Królowo Różańca Świętego."*
+2. Przed każdą z trzech części różańca przedstawiamy intencję i mówimy: *„Ten Różaniec odmawiam na Twoją cześć, Królowo Różańca Świętego.”*
 3. Przed pierwszą częścią odmawiamy modlitwy wstępne: Wierzę w Boga, Ojcze nasz, 3 × Zdrowaś Maryjo, Chwała Ojcu.
 4. Odmawiamy trzy części różańca (radosną, bolesną, chwalebną) – 15 dziesiątek.
 5. Po ukończeniu trzech części różańca odmawiamy modlitwę do Matki Bożej Pompejańskiej.
-6. Odmawiamy Pod Twoją Obronę oraz trzy razy: *„Królowo Różańca Świętego, módl się za nami!"*
+6. Odmawiamy Pod Twoją Obronę oraz trzy razy: *„Królowo Różańca Świętego, módl się za nami!”*
 7. Całą modlitwę kończymy znakiem krzyża.
 
 *Przez całą nowennę modlimy się w jednej, tej samej, jasno sprecyzowanej intencji.*

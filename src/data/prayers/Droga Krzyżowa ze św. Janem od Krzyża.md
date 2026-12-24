@@ -7,7 +7,7 @@ rightsStatus: attributed
 
 **Modlitwa wstępna**
 
-Panie Jezu Chryste, dzisiejsze stacje Drogi Krzyżowej chcemy przejść wraz ze św. Janem od Krzyża, nauczycielem ścieżek prowadzących do zjednoczenia z Bogiem, do którego powołany jest każdy człowiek. Święty powie: „Im czystsza i doskonalsza jest dusza trwająca w żywej wierze, tym więcej ma wlanej miłości Boga." Dlatego dziś prosić Cię pragniemy o łaskę mocnej wiary i ducha wyrzeczenia dla nas samych i wszystkich wierzących, byśmy mogli prawdziwie doświadczyć Boga w tym życiu, a potem bez końca cieszyli się Nim w wieczności.
+Panie Jezu Chryste, dzisiejsze stacje Drogi Krzyżowej chcemy przejść wraz ze św. Janem od Krzyża, nauczycielem ścieżek prowadzących do zjednoczenia z Bogiem, do którego powołany jest każdy człowiek. Święty powie: „Im czystsza i doskonalsza jest dusza trwająca w żywej wierze, tym więcej ma wlanej miłości Boga.” Dlatego dziś prosić Cię pragniemy o łaskę mocnej wiary i ducha wyrzeczenia dla nas samych i wszystkich wierzących, byśmy mogli prawdziwie doświadczyć Boga w tym życiu, a potem bez końca cieszyli się Nim w wieczności.
 
 ---
 
@@ -31,7 +31,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Nie szukajmy Jezusa bez krzyża*
 
-„Jeżeli kiedykolwiek przełożony czy ktoś inny usiłowałby ci wpoić naukę życia swobodnego i wygodnego, nawet gdyby ją potwierdzał cudami, nie wierz jej i nie stosuj. Przeciwnie, więcej pokuty i wyrzeczenia wszystkich rzeczy. Nie szukaj Chrystusa bez krzyża."
+„Jeżeli kiedykolwiek przełożony czy ktoś inny usiłowałby ci wpoić naukę życia swobodnego i wygodnego, nawet gdyby ją potwierdzał cudami, nie wierz jej i nie stosuj. Przeciwnie, więcej pokuty i wyrzeczenia wszystkich rzeczy. Nie szukaj Chrystusa bez krzyża.”
 
 *Jezu, dźwigający krzyż, daj nam wiarę żywą i ducha wyrzeczenia.*
 
@@ -59,7 +59,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Bądź mężnym rycerzem Chrystusa jak Maryja*
 
-„Cechą dusz mężnych, szlachetnych i serc ofiarnych jest pozostawanie w tyle, by inni byli ponad nimi. I pragną raczej dawać niż otrzymywać, aż do oddania samych siebie, gdyż uważają za zbyt wielki ciężar posiadać samych siebie, a bardziej im się podoba być posiadanymi i wyzutymi z siebie. Jesteśmy bowiem bardziej własnością owego Nieskończonego Dobra aniżeli swoją."
+„Cechą dusz mężnych, szlachetnych i serc ofiarnych jest pozostawanie w tyle, by inni byli ponad nimi. I pragną raczej dawać niż otrzymywać, aż do oddania samych siebie, gdyż uważają za zbyt wielki ciężar posiadać samych siebie, a bardziej im się podoba być posiadanymi i wyzutymi z siebie. Jesteśmy bowiem bardziej własnością owego Nieskończonego Dobra aniżeli swoją.”
 
 *Jezu, spotykający Matkę na drodze męki, daj nam wiarę żywą i ducha wyrzeczenia.*
 
@@ -87,7 +87,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Zachowajmy Boży obraz w duszy*
 
-„Nie zajmuj się stworzeniami, jeśli chcesz zachować w swej duszy jasny i prosty obraz Boga. Opróżnij raczej i oddalaj swą duszę od nich, a będziesz chodził w świetle Bożym. Bóg bowiem niepodobny jest do stworzeń."
+„Nie zajmuj się stworzeniami, jeśli chcesz zachować w swej duszy jasny i prosty obraz Boga. Opróżnij raczej i oddalaj swą duszę od nich, a będziesz chodził w świetle Bożym. Bóg bowiem niepodobny jest do stworzeń.”
 
 *Jezu, nagradzający czyn Weroniki, daj nam wiarę żywą i ducha wyrzeczenia.*
 
@@ -101,7 +101,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Upadniesz, jeśli nie opanujesz pożądliwości*
 
-„Dręczy się i trudzi dusza ulegająca swoim pożądaniom, ponieważ jest przez nie raniona, zaburzona i niespokojna, jak woda przez wiatry, i nie pozwolą jej uspokoić się na żadnym miejscu i w żadnej rzeczy. O takiej duszy mówi Izajasz: »Serce złego jak morze wzburzone« (Iz 57,20). Zaiste nieszczęśliwy jest człowiek, jeśli nie opanuje pożądań."
+„Dręczy się i trudzi dusza ulegająca swoim pożądaniom, ponieważ jest przez nie raniona, zaburzona i niespokojna, jak woda przez wiatry, i nie pozwolą jej uspokoić się na żadnym miejscu i w żadnej rzeczy. O takiej duszy mówi Izajasz: »Serce złego jak morze wzburzone« (Iz 57,20). Zaiste nieszczęśliwy jest człowiek, jeśli nie opanuje pożądań.”
 
 *Jezu, powstający z upadku, daj nam wiarę żywą i ducha wyrzeczenia.*
 
@@ -115,7 +115,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Niech duch Boży mieszka w naszych duszach*
 
-„Służcie Panu, moje kochane córki w Chrystusie, naśladujcie Go w umartwieniu, we wszelkiej cierpliwości, w milczeniu i pożądaniu cierpień. Bądźcie katami dla przyjemności ziemskich, a jeśli jest w was jeszcze przypadkiem jaka przeszkoda do wewnętrznego zmartwychwstania w duchu, śmierć jej zadajcie. Oby ten Duch mieszkał zawsze w waszych duszach! Amen."
+„Służcie Panu, moje kochane córki w Chrystusie, naśladujcie Go w umartwieniu, we wszelkiej cierpliwości, w milczeniu i pożądaniu cierpień. Bądźcie katami dla przyjemności ziemskich, a jeśli jest w was jeszcze przypadkiem jaka przeszkoda do wewnętrznego zmartwychwstania w duchu, śmierć jej zadajcie. Oby ten Duch mieszkał zawsze w waszych duszach! Amen.”
 
 *Jezu, pouczający niewiasty, daj nam wiarę żywą i ducha wyrzeczenia.*
 
@@ -157,7 +157,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Ukrzyżuj swoją wolę*
 
-„Odnośnie do męki Chrystusowej, bądź roztropnie surową co do ciała swego, ćwicz się we wzgardzie sobie i w umartwieniu. Nie szukaj swej woli, przyjemności w niczym, bo to była przyczyna śmierci i męki Chrystusa."
+„Odnośnie do męki Chrystusowej, bądź roztropnie surową co do ciała swego, ćwicz się we wzgardzie sobie i w umartwieniu. Nie szukaj swej woli, przyjemności w niczym, bo to była przyczyna śmierci i męki Chrystusa.”
 
 *Jezu, ukrzyżowany, daj nam wiarę żywą i ducha wyrzeczenia.*
 
@@ -171,7 +171,7 @@ Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Tobie, żeś przez Krzy�
 
 *Gdy cierpisz, czyń jak Jezus — cierp w milczeniu*
 
-„Gdy doznasz goryczy i przykrości, pomnij na Jezusa Ukrzyżowanego i milcz. Żyj w wierze i nadziei i choćbyś chodziła wśród mroków, bo w tych mrokach Bóg zbliża się do duszy. Zdaj się we wszystkim na Boga, do Niego bowiem należysz i On cię nie zapomni. Nie myśl, że Bóg cię samą pozostawia, bo tym sprawiłabyś Mu przykrość."
+„Gdy doznasz goryczy i przykrości, pomnij na Jezusa Ukrzyżowanego i milcz. Żyj w wierze i nadziei i choćbyś chodziła wśród mroków, bo w tych mrokach Bóg zbliża się do duszy. Zdaj się we wszystkim na Boga, do Niego bowiem należysz i On cię nie zapomni. Nie myśl, że Bóg cię samą pozostawia, bo tym sprawiłabyś Mu przykrość.”
 
 *Jezu, na krzyżu konający, daj nam wiarę żywą i ducha wyrzeczenia.*
 

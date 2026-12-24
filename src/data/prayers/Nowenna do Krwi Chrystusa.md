@@ -17,9 +17,9 @@ by stać się prawdziwymi Apostołami.
 Ufając, że i nam dzisiaj udzielisz swoich darów i błogosławieństwa, prosimy Cię:
 Oświeć nasz rozum i oczyść serce, abyśmy dobrze umieli się modlić.
 Jak Apostołom, udziel i nam łaski trwania na modlitwie wraz z Maryją.
-Ona jest przecież Służebnicą Pańską i „Wszechmocą błagającą".
+Ona jest przecież Służebnicą Pańską i „Wszechmocą błagającą”.
 
-Panie, Ty powiedziałeś: „Proście, a będzie wam dane; szukajcie, a znajdziecie; kołaczcie, a otworzą wam".
+Panie, Ty powiedziałeś: „Proście, a będzie wam dane; szukajcie, a znajdziecie; kołaczcie, a otworzą wam”.
 Zachęceni Twoim słowem, przychodzimy dzisiaj do Ciebie, aby z ufnością przedstawić Ci nasze prośby.
 
 *(chwila ciszy)*
@@ -30,7 +30,7 @@ Jak otarłeś łzy wdowy z Naim, wysłuchałeś prośby setnika i nagrodziłeś 
 tak i nas obdarz radością doznanej od Ciebie pomocy.
 
 Lecz jeśli nasze pragnienia nie są zgodne z Twoją wolą, umocnij naszą wiarę.
-Z Tobą chcemy mówić: „Ojcze, nie moja, lecz Twoja wola niech się stanie".
+Z Tobą chcemy mówić: „Ojcze, nie moja, lecz Twoja wola niech się stanie”.
 Wzbudź w nas ufność, że Twoje plany względem nas są najlepsze, choć nie zawsze je rozumiemy.
 
 Dziękujemy Ci już teraz za to wszystko, co dla nas przygotowałeś,
