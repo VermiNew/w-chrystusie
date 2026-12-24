@@ -321,9 +321,6 @@
 .liturgy-color--rose { background: #d8829d; }
 
 .liturgy-today-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0.9rem;
   margin: 0;
   font-size: 0.85rem;
   color: var(--color-text-muted);
