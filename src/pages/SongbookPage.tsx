@@ -50,7 +50,7 @@ export default function SongbookPage() {
         </p>
       )}
       renderCategoryBadge={(category) => category === liturgicalSeason.songCategory && (
-        <span className="liturgical-category-badge">Aktualny okres</span>
+        <span className="liturgical-category-badge">teraz</span>
       )}
     />
   )

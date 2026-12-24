@@ -182,8 +182,8 @@ function Hymn() {
   return (
     <Section title="Hymn">
       <p className="brev-note">
-        Można zaśpiewać pieśń odpowiednią do pory dnia lub okresu liturgicznego —
-        np. ze <Link to="/spiewnik">Śpiewnika</Link>.
+        Można zaśpiewać pieśń odpowiednią do pory dnia lub okresu liturgicznego,
+        na przykład ze <Link to="/spiewnik">Śpiewnika</Link>.
       </p>
     </Section>
   )
@@ -277,8 +277,8 @@ function HourView({ hour, context }: { hour: HourId; context: DayContext }) {
         <Opening context={context} />
         <Section title="Rachunek sumienia">
           <p className="brev-note">
-            Chwila ciszy: przejrzyj miniony dzień, podziękuj Bogu za dobro i przeproś za grzechy —
-            np. słowami <Link to={prayerPath('Akt Wiary, Nadziei, Miłości i Żalu')}>aktu żalu</Link>.
+            Chwila ciszy: przejrzyj miniony dzień, podziękuj Bogu za dobro i przeproś za grzechy,
+            na przykład słowami <Link to={prayerPath('Akt Wiary, Nadziei, Miłości i Żalu')}>aktu żalu</Link>.
           </p>
         </Section>
         <Hymn />
@@ -458,7 +458,7 @@ export default function BreviaryPage() {
         <p>
           Oficjalne polskie teksty własne (hymny, antyfony, czytania, prośby i modlitwy) są chronione
           prawem autorskim, dlatego aplikacja ich nie zawiera. W uroczystości, święta i okresy szczególne
-          (np. oktawa Wielkanocy, Triduum) korzysta się z tekstów własnych —
+          (np. oktawa Wielkanocy, Triduum) korzysta się z tekstów własnych:
           znajdziesz je w <a href={BREVIARZ_URL} target="_blank" rel="noopener noreferrer">brewiarz.pl</a>.
         </p>
       </aside>

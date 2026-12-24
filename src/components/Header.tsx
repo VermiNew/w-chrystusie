@@ -30,7 +30,7 @@ const TABS = [
 ]
 
 // Paths that the "Więcej" tab stands for, so it shows as the current tab there.
-const MORE_PATHS = ['/liturgia-godzin', '/spiewnik', '/koronka', '/kalendarz', '/ogloszenia', '/nabozenstwo-majowe', '/szukaj', '/zrodla']
+const MORE_PATHS = ['/liturgia-godzin', '/spiewnik', '/koronka', '/kalendarz', '/ogloszenia', '/nabozenstwo-majowe', '/szukaj', '/zrodla', '/wesprzyj']
 
 export default function Header() {
   const [moreOpen, setMoreOpen] = useState(false)
@@ -55,7 +55,7 @@ export default function Header() {
               {DESKTOP_LINKS.map(({ to, label }) => (
                 <li key={to}>
                   <NavLink to={to} className="nav-desktop-link">
-                    <span className="bold-safe" data-text={label}>{label}</span>
+                    {label}
                     {to === '/ogloszenia' && unread > 0 && (
                       <span className="nav-badge"><span className="sr-only">(nieprzeczytane)</span></span>
                     )}

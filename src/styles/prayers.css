@@ -177,13 +177,11 @@
 }
 
 .prayer-category-title .liturgical-category-badge {
+  /* Quiet text next to the category, not a badge */
   margin-left: 0;
-  padding: 0.15rem 0.4rem;
   color: var(--color-primary);
-  font-size: 0.7rem;
-  font-weight: 700;
-  background: var(--color-hover-bg);
-  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 400;
 }
 
 .list-filter-controls label:nth-child(1) { animation-delay: 0.1s; }

@@ -175,47 +175,48 @@
   font-weight: 500;
 }
 
+/* Results as one list with dividers, not a card each */
 .search-results {
   list-style: none;
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.search-results > li {
+  border-bottom: 1px solid var(--color-border);
 }
 
 .search-result {
   display: block;
-  padding: 1rem 1.25rem;
+  padding: 0.85rem 0.25rem;
   color: var(--color-text);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
   text-decoration: none;
 }
 
 .search-result-clickable {
   cursor: pointer;
-  transition: border-color 0.2s, box-shadow 0.2s;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.2s;
 }
 
 .search-result-clickable:hover {
-  border-color: var(--color-primary);
+  background-color: var(--color-hover-bg);
 }
 
 .search-result-clickable:focus-visible {
   outline: 3px solid rgba(var(--color-primary-rgb), 0.28);
-  outline-offset: 2px;
+  outline-offset: -3px;
 }
 
+/* The kind of result in words ("Pieśń"), not a filled badge */
 .search-result-type {
   display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--color-on-primary);
-  background-color: var(--color-primary);
-  padding: 0.15rem 0.5rem;
-  border-radius: 4px;
-  margin-bottom: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.3rem;
 }
 
 .search-result-category {
