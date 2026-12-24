@@ -490,7 +490,7 @@ export default function SearchPage() {
         <p className="search-hint" role="status">Wczytywanie Pisma Świętego do wyszukiwania…</p>
       )}
       {needsScripture && scriptureFailed && (
-        <p className="search-hint" role="status">Nie udało się wczytać Pisma Świętego — wyniki obejmują pozostałe sekcje.</p>
+        <p className="search-hint" role="status">Nie udało się wczytać Pisma Świętego. Wyniki obejmują pozostałe sekcje.</p>
       )}
       {trimmed.length >= 2 && resultCount === 0 && !scriptureLoading && (
         <p className="search-empty" role="status">Brak wyników dla wybranych filtrów.</p>

@@ -53,7 +53,7 @@ export default function DataBackup() {
     if (!pending) return
     if (!restoreBackup(pending.backup)) {
       setPending(null)
-      setStatus('Nie udało się zapisać danych — pamięć przeglądarki jest niedostępna.')
+      setStatus('Nie udało się zapisać danych, bo pamięć przeglądarki jest niedostępna.')
       return
     }
     // Every store reads its data on start, so a reload shows the restored state everywhere.

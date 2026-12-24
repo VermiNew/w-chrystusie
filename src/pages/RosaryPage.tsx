@@ -351,7 +351,7 @@ export default function RosaryPage() {
           <ContentFontSizeControl />
         </div>
         <p className="optional-rosary-ending-label">
-          Zakończenie różańca{chosenEndings.length > 1 && ` · ${endingIndex + 1} z ${chosenEndings.length}`}
+          Zakończenie różańca{chosenEndings.length > 1 && ` (${endingIndex + 1} z ${chosenEndings.length})`}
         </p>
         <h1>{ending.prayer.title}</h1>
         <div className="prayer-text" lang="pl">
