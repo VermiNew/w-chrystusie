@@ -6,7 +6,7 @@ pinned: false
 category: Inicjatywy
 ---
 
-Od lat sierpień jest w Polsce **miesiącem abstynencji i trzeźwości**. To czas wielkich pielgrzymek i ważnych rocznic, ale też zaproszenie, by przez jeden miesiąc całkowicie zrezygnować z alkoholu — w intencji osób uzależnionych, ich rodzin i za Ojczyznę.
+Od lat sierpień jest w Polsce **miesiącem abstynencji i trzeźwości**. To czas wielkich pielgrzymek i ważnych rocznic, ale też zaproszenie, by przez jeden miesiąc całkowicie zrezygnować z alkoholu w intencji osób uzależnionych, ich rodzin i za Ojczyznę.
 
 ## Jak możesz się włączyć?
 

@@ -10,7 +10,7 @@ category: Święta i wspomnienia
 
 W niedzielę **28 marca** świętujemy **Zmartwychwstanie Pańskie**. Dzień rozpoczyna radosna **Rezurekcja**. Śniadanie wielkanocne zacznijmy od modlitwy i podzielenia się poświęconym jajkiem.
 
-Przez całą **oktawę Wielkanocy** każdy dzień jest jak niedziela. W okresie wielkanocnym zamiast „Anioł Pański” odmawiamy modlitwę **„Królowo nieba, wesel się”** — znajdziesz ją m.in. na końcu [Komplety](/liturgia-godzin?godzina=compline).
+Przez całą **oktawę Wielkanocy** każdy dzień jest jak niedziela. W okresie wielkanocnym zamiast „Anioł Pański” odmawiamy modlitwę **„Królowo nieba, wesel się”**. Znajdziesz ją na przykład na końcu [Komplety](/liturgia-godzin?godzina=compline).
 
 Pieśni: [Wesoły nam dzień dziś nastał](/spiewnik/wesoly-nam-dzien-dzis-nastal), [Zwycięzca śmierci](/spiewnik/zwyciezca-smierci)
 
