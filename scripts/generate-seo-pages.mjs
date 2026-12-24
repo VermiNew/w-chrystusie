@@ -21,7 +21,9 @@ const { pluralPl } = pluralModule
 
 const distDirectory = path.join(projectRoot, 'dist')
 const siteName = 'W Chrystusie'
-const defaultDescription = 'Polska katolicka aplikacja webowa — modlitwy, pieśni kościelne i interaktywny różaniec w jednym miejscu.'
+// Describes what public/og-image.jpg shows (the same picture on every page)
+const OG_IMAGE_ALT = 'Logo W Chrystusie: biała gołębica na niebieskim tle i napis „Polska aplikacja katolicka”'
+const defaultDescription = 'Polska aplikacja katolicka: modlitwy, Pismo Święte w przekładzie ks. Jakuba Wujka, brewiarz, śpiewnik, różaniec i koronka. Bez reklam, działa też bez internetu.'
 const productionEnv = loadEnv('production', projectRoot, 'VITE_')
 const configuredSiteUrl = process.env.VITE_SITE_URL?.trim() || productionEnv.VITE_SITE_URL?.trim()
 const siteUrl = new URL(configuredSiteUrl ? `${configuredSiteUrl.replace(/\/+$/, '')}/` : 'http://localhost:4173/')
@@ -47,12 +49,12 @@ const staticPages = [
   {
     path: '/pismo-swiete',
     title: 'Pismo Święte | W Chrystusie',
-    description: `Pismo Święte w publicznodomenowym przekładzie ks. Jakuba Wujka — ${availableBooks.length} ksiąg Starego i Nowego Testamentu, ze źródłem każdego rozdziału.`,
+    description: `Pismo Święte w przekładzie ks. Jakuba Wujka — ${availableBooks.length} ksiąg Starego i Nowego Testamentu, ze źródłem każdego rozdziału.`,
   },
   {
     path: '/pismo-swiete/psalmy',
     title: 'Psalmy — pełne teksty | W Chrystusie',
-    description: 'Pełne teksty 150 Psalmów w publicznodomenowym przekładzie Jakuba Wujka, ze źródłem i dokładnym URL-em.',
+    description: 'Pełne teksty 150 Psalmów w przekładzie Jakuba Wujka, z odnośnikiem do źródła.',
   },
   {
     path: '/spiewnik',
@@ -180,6 +182,8 @@ function createDetailPages(entries, options) {
     type: 'article',
     section: entry.category || options.section,
     publishedAt: options.includeDate ? entry.date : undefined,
+    // The file the page is made from; its last commit date becomes <lastmod> in the sitemap
+    sourceFile: options.sourceDirectory ? `src/data/${options.sourceDirectory}/${entry.id}.md` : options.sourceFile,
     breadcrumbs: options.breadcrumbs || [{ name: options.section, path: options.prefix }],
     content: options.renderContent ? options.renderContent(entry) : renderMarkdown(entry.body),
   }))
@@ -347,7 +351,7 @@ function renderSeoTags(page) {
     <meta property="og:type" content="${page.type || 'website'}" />
     <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
     <meta property="og:image" content="${escapeHtml(imageUrl)}" />
-    <meta property="og:image:alt" content="${escapeHtml(`W Chrystusie — ${page.title}`)}" />
+    <meta property="og:image:alt" content="${escapeHtml(OG_IMAGE_ALT)}" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="pl_PL" />
@@ -389,6 +393,34 @@ function getContentUpdatedAt() {
   }
 }
 
+/**
+ * Last commit date (YYYY-MM-DD) of every file under src/data, from one pass over the history.
+ * In a shallow clone the history is cut, so every file would get the clone's date: then the map
+ * is empty and pages fall back to the date of the latest content change.
+ */
+function getFileUpdatedAt() {
+  const dates = new Map()
+  try {
+    const shallow = execFileSync('git', ['rev-parse', '--is-shallow-repository'], { cwd: projectRoot, encoding: 'utf8' }).trim()
+    if (shallow === 'true') return dates
+    // core.quotePath=false: file names with Polish letters come out as they are, not \-escaped
+    const log = execFileSync('git', ['-c', 'core.quotePath=false', 'log', '--format=@%cs', '--name-only', '--', 'src/data'], {
+      cwd: projectRoot,
+      encoding: 'utf8',
+      maxBuffer: 64 * 1024 * 1024,
+    })
+    let date = ''
+    for (const line of log.split('\n')) {
+      if (line.startsWith('@')) date = line.slice(1)
+      // git log lists the newest commits first, so the first date seen for a file is its latest change
+      else if (line && !dates.has(line)) dates.set(line, date)
+    }
+  } catch {
+    // No git: pages use the date of the latest content change, if any
+  }
+  return dates
+}
+
 async function collectAssetPaths(directory, publicDirectory = '/assets') {
   const entries = await readdir(directory, { withFileTypes: true })
   const paths = await Promise.all(entries.map(async (entry) => {
@@ -417,7 +449,10 @@ const scriptureTexts = new Map(
   (await Promise.all(
     (await readdir(generatedDirectory))
       .filter((filename) => filename.endsWith('-wujek.json') && filename !== 'psalms-wujek.json')
-      .map(async (filename) => JSON.parse(await readFile(path.join(generatedDirectory, filename), 'utf8'))),
+      .map(async (filename) => ({
+        ...JSON.parse(await readFile(path.join(generatedDirectory, filename), 'utf8')),
+        sourceFile: `src/data/generated/${filename}`,
+      })),
   ))
     .filter((book) => Array.isArray(book.chapters))
     .map((book) => [book.id, book]),
@@ -430,7 +465,7 @@ const scripturePages = availableBooks
   .filter((book) => book.id !== 'psa')
   .flatMap((book) => {
     const text = scriptureTexts.get(book.id)
-    const description = `${book.name} w publicznodomenowym przekładzie ks. Jakuba Wujka: ${book.chapterCount} ${pluralPl(book.chapterCount, 'rozdział', 'rozdziały', 'rozdziałów')} z pełnym tekstem i źródłem.`
+    const description = `${book.name} w przekładzie ks. Jakuba Wujka: ${book.chapterCount} ${pluralPl(book.chapterCount, 'rozdział', 'rozdziały', 'rozdziałów')} z pełnym tekstem i źródłem.`
     return [
       {
         path: `/pismo-swiete/${book.slug}`,
@@ -439,6 +474,7 @@ const scripturePages = availableBooks
         description,
         section: 'Pismo Święte',
         breadcrumbs: [scriptureBreadcrumb],
+        sourceFile: text?.sourceFile,
         content: `<p>${escapeHtml(description)}</p>${renderLinkList(
           Array.from({ length: book.chapterCount }, (_, index) => [`/pismo-swiete/${book.slug}/${index + 1}`, `Rozdział ${index + 1}`]),
         )}`,
@@ -449,9 +485,10 @@ const scripturePages = availableBooks
           path: `/pismo-swiete/${book.slug}/${index + 1}`,
           title: `${book.name}, rozdział ${index + 1} | ${siteName}`,
           heading: `${book.name}, rozdział ${index + 1}`,
-          description: `Pełny tekst: ${book.name}, rozdział ${index + 1}, w publicznodomenowym przekładzie ks. Jakuba Wujka, ze źródłem cyfrowym i dokładnym URL-em.`,
+          description: `Pełny tekst: ${book.name}, rozdział ${index + 1}, w przekładzie ks. Jakuba Wujka, z odnośnikiem do źródła.`,
           type: 'article',
           section: book.name,
+          sourceFile: text?.sourceFile,
           breadcrumbs: [scriptureBreadcrumb, { name: book.name, path: `/pismo-swiete/${book.slug}` }],
           content: chapter
             ? `${renderVerses(chapter.verses)}<p>${escapeHtml(text.translation)}.</p>${renderSource(text.sourceName, chapter.sourceUrl)}`
@@ -492,6 +529,7 @@ const pages = [
   })),
   ...createDetailPages(prayers, {
     prefix: '/modlitwy',
+    sourceDirectory: 'prayers',
     outputDirectory: 'modlitwy',
     contentType: 'Tekst modlitwy',
     titleSuffix: 'modlitwa',
@@ -499,6 +537,7 @@ const pages = [
   }),
   ...createDetailPages(songs, {
     prefix: '/spiewnik',
+    sourceDirectory: 'songs',
     outputDirectory: 'spiewnik',
     contentType: 'Tekst pieśni',
     titleSuffix: 'pieśń kościelna',
@@ -517,6 +556,7 @@ const pages = [
     })),
     {
       prefix: '/pismo-swiete/psalmy',
+      sourceFile: 'src/data/generated/psalms-wujek.json',
       outputDirectory: 'pismo-swiete/psalmy',
       contentType: 'Psalm w przekładzie Jakuba Wujka',
       titleSuffix: 'pełny tekst',
@@ -529,6 +569,7 @@ const pages = [
   ...scripturePages,
   ...createDetailPages(publishedAnnouncements, {
     prefix: '/ogloszenia',
+    sourceDirectory: 'announcements',
     outputDirectory: 'ogloszenia',
     contentType: 'Ogłoszenie',
     section: 'Ogłoszenia',
@@ -557,9 +598,13 @@ function getPageFingerprint(page) {
 }
 
 const lastModified = getContentUpdatedAt()
+const fileUpdatedAt = getFileUpdatedAt()
 const sitemapPages = pages.filter((page) => !page.noIndex)
 const sitemapEntries = sitemapPages.map((page) => {
-  const lastModifiedTag = lastModified ? `\n    <lastmod>${lastModified}</lastmod>` : ''
+  // Pages made from one file (a prayer, a song, a book) carry that file's date; lists and other
+  // pages carry the date of the latest content change.
+  const pageModified = (page.sourceFile && fileUpdatedAt.get(page.sourceFile)) || lastModified
+  const lastModifiedTag = pageModified ? `\n    <lastmod>${pageModified}</lastmod>` : ''
   return `  <url>
     <loc>${escapeXml(getPageUrl(page.path))}</loc>${lastModifiedTag}
   </url>`

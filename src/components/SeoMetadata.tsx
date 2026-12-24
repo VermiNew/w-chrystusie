@@ -7,7 +7,9 @@ import { pluralPl } from '../data/plural'
 
 const SITE_NAME = 'W Chrystusie'
 const AVAILABLE_BOOK_COUNT = scriptureCatalog.filter((book) => book.isAvailable).length
-const DEFAULT_DESCRIPTION = 'Polska katolicka aplikacja webowa — modlitwy, pieśni kościelne i interaktywny różaniec w jednym miejscu.'
+// Describes what public/og-image.jpg shows (the same picture on every page)
+const OG_IMAGE_ALT = 'Logo W Chrystusie: biała gołębica na niebieskim tle i napis „Polska aplikacja katolicka”'
+const DEFAULT_DESCRIPTION = 'Polska aplikacja katolicka: modlitwy, Pismo Święte w przekładzie ks. Jakuba Wujka, brewiarz, śpiewnik, różaniec i koronka. Bez reklam, działa też bez internetu.'
 const DEFAULT_IMAGE_PATH = '/og-image.jpg'
 
 // The prayer/song catalog (~270 KB with excerpts) is only needed on their detail
@@ -42,17 +44,17 @@ const staticRoutes: Record<string, RouteMetadata> = {
   },
   '/pismo-swiete': {
     title: 'Pismo Święte | W Chrystusie',
-    description: `Pismo Święte w publicznodomenowym przekładzie ks. Jakuba Wujka — ${AVAILABLE_BOOK_COUNT} ksiąg Starego i Nowego Testamentu, ze źródłem każdego rozdziału.`,
+    description: `Pismo Święte w przekładzie ks. Jakuba Wujka — ${AVAILABLE_BOOK_COUNT} ksiąg Starego i Nowego Testamentu, ze źródłem każdego rozdziału.`,
     canonicalPath: '/pismo-swiete',
   },
   '/pismo-swiete/psalmy': {
     title: 'Psalmy — pełne teksty | W Chrystusie',
-    description: 'Pełne teksty 150 Psalmów w publicznodomenowym przekładzie Jakuba Wujka, ze źródłem i dokładnym URL-em.',
+    description: 'Pełne teksty 150 Psalmów w przekładzie Jakuba Wujka, z odnośnikiem do źródła.',
     canonicalPath: '/pismo-swiete/psalmy',
   },
   '/psalmy': {
     title: 'Psalmy — pełne teksty | W Chrystusie',
-    description: 'Pełne teksty 150 Psalmów w publicznodomenowym przekładzie Jakuba Wujka, ze źródłem i dokładnym URL-em.',
+    description: 'Pełne teksty 150 Psalmów w przekładzie Jakuba Wujka, z odnośnikiem do źródła.',
     canonicalPath: '/pismo-swiete/psalmy',
     noIndex: true,
   },
@@ -186,7 +188,7 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
 
     return {
       title: `Psalm ${psalmNumber} — pełny tekst | ${SITE_NAME}`,
-      description: `Pełny tekst Psalmu ${psalmNumber} w publicznodomenowym przekładzie Jakuba Wujka, z informacją o wydaniu, źródłem cyfrowym i dokładnym URL-em.`,
+      description: `Pełny tekst Psalmu ${psalmNumber} w przekładzie Jakuba Wujka, z odnośnikiem do źródła.`,
       canonicalPath: `/pismo-swiete/psalmy/${psalmNumber}`,
       type: 'article',
       section: 'Psalmy',
@@ -203,7 +205,7 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
     if (chapterSegment === undefined) {
       return {
         title: `${book.name} — przekład Jakuba Wujka | ${SITE_NAME}`,
-        description: `${book.name} w publicznodomenowym przekładzie ks. Jakuba Wujka: ${book.chapterCount} ${pluralPl(book.chapterCount, 'rozdział', 'rozdziały', 'rozdziałów')} z pełnym tekstem i źródłem.`,
+        description: `${book.name} w przekładzie ks. Jakuba Wujka: ${book.chapterCount} ${pluralPl(book.chapterCount, 'rozdział', 'rozdziały', 'rozdziałów')} z pełnym tekstem i źródłem.`,
         canonicalPath: `/pismo-swiete/${book.slug}`,
         section: 'Pismo Święte',
       }
@@ -214,7 +216,7 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
 
     return {
       title: `${book.name}, rozdział ${chapterNumber} | ${SITE_NAME}`,
-      description: `Pełny tekst: ${book.name}, rozdział ${chapterNumber}, w publicznodomenowym przekładzie ks. Jakuba Wujka, ze źródłem cyfrowym i dokładnym URL-em.`,
+      description: `Pełny tekst: ${book.name}, rozdział ${chapterNumber}, w przekładzie ks. Jakuba Wujka, z odnośnikiem do źródła.`,
       canonicalPath: `/pismo-swiete/${book.slug}/${chapterNumber}`,
       type: 'article',
       section: book.name,
@@ -351,7 +353,7 @@ export default function SeoMetadata() {
     setMeta('property', 'og:type', metadata.type ?? 'website')
     setMeta('property', 'og:url', canonicalUrl)
     setMeta('property', 'og:image', imageUrl)
-    setMeta('property', 'og:image:alt', `W Chrystusie — ${metadata.title}`)
+    setMeta('property', 'og:image:alt', OG_IMAGE_ALT)
     setMeta('property', 'og:image:width', '1200')
     setMeta('property', 'og:image:height', '630')
     setMeta('property', 'og:locale', 'pl_PL')
