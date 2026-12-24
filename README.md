@@ -95,7 +95,7 @@ Treść modlitwy.
 
 Wsparcie projektu ustawia się w `src/data/support.ts`: `url` (link do strony wpłat; pusty = brak przycisku), `goal` (roczny koszt w zł), `period` (rok), `collected` i `updatedAt`. Serwer nie liczy wpłat sam — po sprawdzeniu serwisu płatności wpisz zebraną kwotę i datę, a pasek na `/wesprzyj` pokaże dokładnie te liczby.
 
-Ogłoszenia mają dodatkowo pola `date` (dzień publikacji — wcześniej ogłoszenie jest ukryte), `pinned` i `category`.
+Ogłoszenia mają dodatkowo pola `date` (dzień publikacji — wcześniej ogłoszenie jest ukryte), `until` (ostatni dzień, kiedy jest aktualne — potem trafia pod „Minione”; bez tego pola zostaje na stałe), `pinned` i `category`. Jako nowe (czerwona kropka) liczą się tylko aktualne ogłoszenia z ostatnich 30 dni.
 
 Księgi Pisma Świętego importowane są z Wikiźródeł do `src/data/generated/*-wujek.json`:
 
