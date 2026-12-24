@@ -1,6 +1,7 @@
 ---
 title: Wakacje z Bogiem
 date: 2026-07-04
+until: 2026-08-31
 pinned: false
 category: Formacja
 ---

@@ -71,7 +71,7 @@ export interface ContentCollectionConfig {
   renderDetailFooter?: (selected: ContentCatalogEntry, prepareListReturn: () => void) => ReactNode
 }
 
-const fallbackCategory = 'Bez kategorii'
+const fallbackCategory = 'Pozostałe'
 
 type ListEntry = ContentCatalogEntry
 
@@ -401,8 +401,9 @@ export default function ContentCollectionPage({
                 aria-pressed={selectedType === type}
                 onClick={() => setSelectedType(type)}
               >
+                {/* No count here: a kind ("Litanie") spans several categories, so its number would not
+                    match the category of the same name below and look like an error */}
                 {type === 'all' ? 'Wszystkie' : type}
-                <span className="list-type-count">{count}</span>
               </button>
             )
           })}

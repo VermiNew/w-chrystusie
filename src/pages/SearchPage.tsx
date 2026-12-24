@@ -37,7 +37,7 @@ interface SearchDocument extends SearchResult {
 // Sections that have no category filter of their own
 const SECTIONS_WITHOUT_CATEGORIES: SearchSection[] = ['psalm', 'scripture']
 
-const FALLBACK_CATEGORY = 'Bez kategorii'
+const FALLBACK_CATEGORY = 'Pozostałe'
 const SNIPPET_LENGTH = 180
 
 const normalize = normalizeSearchText

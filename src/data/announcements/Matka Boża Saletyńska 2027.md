@@ -1,6 +1,7 @@
 ---
 title: Matka Boża Saletyńska — 19 września
 date: 2027-09-18
+until: 2027-09-19
 pinned: false
 category: Święta i wspomnienia
 ---

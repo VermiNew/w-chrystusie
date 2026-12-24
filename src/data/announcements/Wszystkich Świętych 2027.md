@@ -1,6 +1,7 @@
 ---
 title: Wszystkich Świętych i Dzień Zaduszny
 date: 2027-10-29
+until: 2027-11-02
 pinned: false
 category: Święta i wspomnienia
 ---

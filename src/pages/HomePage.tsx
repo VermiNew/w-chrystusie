@@ -75,7 +75,7 @@ function getNowSuggestion(now: Date, isEaster: boolean, rosaryName: string): Now
   }
 
   if (hour >= 5 && hour < 10) {
-    return { time: 'Rano', title: 'Jutrznia', note: 'Poranna modlitwa Kościoła', to: hourPath('lauds'), action: 'Otwórz brewiarz' }
+    return { time: 'Rano', title: 'Jutrznia', note: 'Liturgia Godzin', to: hourPath('lauds'), action: 'Otwórz brewiarz' }
   }
   if (hour === 12) {
     // In Eastertide the Regina Caeli is said in place of the Angelus.
@@ -88,7 +88,7 @@ function getNowSuggestion(now: Date, isEaster: boolean, rosaryName: string): Now
     return { time: '15:00', title: 'Koronka do Miłosierdzia Bożego', note: 'Godzina Miłosierdzia, około 10 minut', to: '/koronka', action: 'Zacznij koronkę' }
   }
   if (hour >= 18 && hour < 21) {
-    return { time: 'Wieczór', title: 'Nieszpory', note: 'Wieczorna modlitwa Kościoła', to: hourPath('vespers'), action: 'Otwórz brewiarz' }
+    return { time: 'Wieczór', title: 'Nieszpory', note: 'Liturgia Godzin', to: hourPath('vespers'), action: 'Otwórz brewiarz' }
   }
   if (hour >= 21 || hour < 5) {
     return { time: 'Noc', title: 'Kompleta', note: 'Modlitwa przed snem', to: hourPath('compline'), action: 'Otwórz brewiarz' }
@@ -122,11 +122,14 @@ export default function HomePage() {
     .slice(0, 8)
 
   const today: ContentTarget[] = [
-    { path: prayerPath(prayerOfDay.id), label: 'Modlitwa dnia', title: prayerOfDay.title },
-    { path: hourPath(currentHour), label: 'Liturgia Godzin na tę porę', title: hourNames[currentHour] },
+    { path: prayerPath(prayerOfDay.id), label: 'Modlitwa', title: prayerOfDay.title },
   ]
+  // The "Teraz" card may already point to this hour of the breviary
+  if (suggestion.to !== hourPath(currentHour)) {
+    today.push({ path: hourPath(currentHour), label: 'Liturgia Godzin na tę porę', title: hourNames[currentHour] })
+  }
   if (suggestion.to !== '/rozaniec') {
-    today.push({ path: '/rozaniec', label: 'Różaniec na dziś', title: rosarySet.name })
+    today.push({ path: '/rozaniec', label: 'Różaniec', title: rosarySet.name })
   }
 
   return (

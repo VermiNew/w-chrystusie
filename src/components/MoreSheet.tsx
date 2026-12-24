@@ -33,11 +33,15 @@ const LINKS = [
   { to: '/koronka', label: 'Koronka', icon: LuHandHeart },
   { to: '/kalendarz', label: 'Kalendarz', icon: LuCalendarDays },
   { to: '/ogloszenia', label: 'Ogłoszenia', icon: LuMegaphone },
-  { to: '/nabozenstwo-majowe', label: 'Majówka', icon: LuFlower2 },
+  // Shown only in May (see visibleLinks); the page itself stays reachable all year
+  { to: '/nabozenstwo-majowe', label: 'Majówka', icon: LuFlower2, onlyInMay: true },
   { to: '/szukaj', label: 'Szukaj', icon: LuSearch },
   { to: '/zrodla', label: 'Źródła', icon: LuLink },
   { to: '/wesprzyj', label: 'Wesprzyj projekt', icon: LuHeart },
 ]
+
+// May devotions belong to May; the rest of the year the entry would only add noise.
+const visibleLinks = () => LINKS.filter((link) => !('onlyInMay' in link) || new Date().getMonth() === 4)
 
 /** Bottom sheet behind the "Więcej" tab: the sections that do not fit in the tab bar, and settings. */
 export default function MoreSheet({ open, unreadAnnouncements, onClose, onOpenSettings, onOpenAbout }: Props) {
@@ -114,7 +118,7 @@ export default function MoreSheet({ open, unreadAnnouncements, onClose, onOpenSe
         </div>
 
         <ul className="more-sheet-grid">
-          {LINKS.map(({ to, label, icon: Icon }) => (
+          {visibleLinks().map(({ to, label, icon: Icon }) => (
             <li key={to}>
               <NavLink to={to} className="more-sheet-link" onClick={closeNow}>
                 <span className="more-sheet-link-icon"><Icon aria-hidden="true" /></span>

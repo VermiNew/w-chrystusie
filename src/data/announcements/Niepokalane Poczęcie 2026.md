@@ -1,6 +1,7 @@
 ---
 title: Uroczystość Niepokalanego Poczęcia NMP — 8 grudnia
 date: 2026-12-07
+until: 2026-12-08
 pinned: false
 category: Święta i wspomnienia
 ---

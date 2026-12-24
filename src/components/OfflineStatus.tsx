@@ -129,13 +129,16 @@ export default function OfflineStatus() {
 
         {status && (
           <dl className="offline-facts">
-            <div><dt>Pliki</dt><dd>{status.cached} / {status.total}</dd></div>
+            <div><dt>Zapisane pliki</dt><dd>{status.cached} z {status.total}</dd></div>
             {storage?.usedBytes != null && <div><dt>Zajęte miejsce</dt><dd>{formatBytes(storage.usedBytes)}</dd></div>}
-            {storage?.persisted != null && (
-              <div><dt>Ochrona przed usunięciem</dt><dd>{storage.persisted ? 'włączona' : 'wyłączona'}</dd></div>
-            )}
-            <div><dt>Wersja</dt><dd>{status.version}</dd></div>
+            <div><dt>Wersja aplikacji</dt><dd>{status.version}</dd></div>
           </dl>
+        )}
+        {storage?.persisted === false && (
+          <p className="offline-note">
+            Przeglądarka może usunąć tę kopię, gdy na urządzeniu zabraknie miejsca. „Odśwież” prosi ją,
+            żeby ją zachowała.
+          </p>
         )}
       </div>
 

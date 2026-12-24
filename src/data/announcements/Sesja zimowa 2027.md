@@ -1,6 +1,7 @@
 ---
 title: Sesja egzaminacyjna z Bogiem
 date: 2027-01-24
+until: 2027-02-20
 pinned: false
 category: Formacja
 ---

@@ -1,6 +1,7 @@
 ---
 title: Uroczystość Objawienia Pańskiego — Trzech Króli
 date: 2027-01-05
+until: 2027-01-06
 pinned: false
 category: Święta i wspomnienia
 ---
