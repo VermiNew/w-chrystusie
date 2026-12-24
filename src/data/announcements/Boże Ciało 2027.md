@@ -1,6 +1,7 @@
 ---
 title: Boże Ciało — procesja eucharystyczna
 date: 2027-05-25
+until: 2027-06-03
 pinned: false
 category: Nabożeństwa
 ---

@@ -30,14 +30,14 @@ export const REMINDERS: Reminder[] = [
     label: 'Jutrznia',
     description: 'Poranna modlitwa z Liturgii Godzin.',
     times: ['07:00'],
-    href: '/modlitwy',
+    href: '/liturgia-godzin?godzina=lauds',
   },
   {
     id: 'nieszpory',
     label: 'Nieszpory',
     description: 'Wieczorna modlitwa z Liturgii Godzin.',
     times: ['19:00'],
-    href: '/modlitwy',
+    href: '/liturgia-godzin?godzina=vespers',
   },
   {
     id: 'rozaniec',

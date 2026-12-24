@@ -235,6 +235,40 @@
 [data-theme="dark"][data-accent="black"],
 [data-theme="sepia-dark"][data-accent="black"]  { --color-primary: #d4d0da; --color-primary-rgb: 212, 208, 218; }
 
+/* Text that turns bold when active keeps the width of its bold version,
+   so the items next to it do not move. Needs data-text with the same text. */
+.bold-safe {
+  display: inline-grid;
+}
+
+.bold-safe::after {
+  content: attr(data-text);
+  content: attr(data-text) / '';
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-weight: 700;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* A label that changes its text (e.g. "Słuchaj" / "Pauza") keeps the width of the longest one.
+   Put the longest text in data-reserve. */
+.reserve-width {
+  display: inline-grid;
+  justify-items: center;
+}
+
+.reserve-width::after {
+  content: attr(data-reserve);
+  content: attr(data-reserve) / '';
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
 /* Accessibility mode: larger interface text, firm outlines, plain fonts, no motion. */
 [data-a11y="true"] {
   --font-title: 'Atkinson Hyperlegible', system-ui, sans-serif;
@@ -303,6 +337,9 @@ body {
 
 /* Firefox */
 html {
+  /* Space for the scrollbar is always kept, so on systems with classic scrollbars (Windows)
+     the layout does not shift sideways between short and long pages */
+  scrollbar-gutter: stable;
   scrollbar-width: thin;
   scrollbar-color: rgba(var(--color-primary-rgb), 0.55) transparent;
 }

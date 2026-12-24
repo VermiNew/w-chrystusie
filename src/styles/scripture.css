@@ -78,6 +78,5 @@
 
 .subsection-link:hover {
   border-color: var(--color-primary);
-  transform: translateY(-1px);
 }
 

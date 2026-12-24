@@ -1,6 +1,7 @@
 ---
 title: Nabożeństwa Majowe
 date: 2026-05-01
+until: 2026-05-31
 pinned: false
 category: Nabożeństwa
 ---

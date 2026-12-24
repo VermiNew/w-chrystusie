@@ -1,4 +1,5 @@
 import { StarFilledIcon } from '../components/AppIcons'
+import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { pluralPl } from '../data/plural'
 import { scriptureCatalog } from '../data/scriptureCatalog'
@@ -35,17 +36,19 @@ function useFavoritePassages(): FavoritePassage[] {
 
 function TestamentBooks({ testament, title }: { testament: 'Old' | 'New'; title: string }) {
   const books = scriptureCatalog.filter((book) => book.testament === testament)
+  // On wide screens the list is split into two columns read top to bottom, in canon order.
+  const rows = Math.ceil(books.length / 2)
 
   return (
     <section aria-labelledby={`${testament}-testament`}>
       <h2 id={`${testament}-testament`} className="testament-heading">{title}</h2>
-      <ul className="book-list">
-        {books.map((book) => {
+      <ul className="book-list" style={{ '--book-rows': rows } as CSSProperties}>
+        {books.map((book, index) => {
           const progress = book.isAvailable ? getBookProgress(book.id, book.chapterCount) : 0
           const label = book.isAvailable ? `${book.name}, ${formatChapterCount(book.chapterCount)}` : `${book.name} — tekst w przygotowaniu`
 
           return (
-            <li key={book.id}>
+            <li key={book.id} className={index >= rows ? `book-list-right${index === rows ? ' book-list-right-first' : ''}` : undefined}>
               {book.isAvailable ? (
                 <Link className="book-item" to={book.id === 'psa' ? '/pismo-swiete/psalmy' : `/pismo-swiete/${book.slug}`} aria-label={label}>
                   <span>{book.name}</span>

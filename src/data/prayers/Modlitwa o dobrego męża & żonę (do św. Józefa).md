@@ -1,6 +1,6 @@
 ---
 category: Modlitwy za rodzinę
-title: Modlitwa o dobrego męża & żonę (do św. Józefa)
+title: Modlitwa o dobrego męża lub żonę (do św. Józefa)
 source: https://niezbednik.niedziela.pl/artykul/270/Modlitwa-o-dobrego-mezazone-do-sw-Jozefa
 rightsStatus: attributed
 ---

@@ -139,24 +139,6 @@ export const contentSources: readonly ContentSource[] = [
     usageNote:
       'Tekst wydania jest w domenie publicznej; transkrypcja Wikiźródeł jest udostępniona na licencji CC BY-SA 4.0. Logo Wikiźródeł jest znakiem Wikimedia Foundation, Inc.; użyto jednokolorowej wersji z zestawu Simple Icons (CC0).',
   },
-  {
-    id: 'romcal',
-    name: 'Romcal',
-    url: 'https://romcal.js.org/',
-    logo: '/sources/romcal.png',
-    description: 'Biblioteka generująca kalendarze liturgiczne obrządku rzymskiego.',
-    contentKinds: ['kalendarz liturgiczny'],
-    sections: [
-      {
-        label: 'Dokumentacja',
-        url: 'https://romcal.js.org/',
-      },
-    ],
-    status: 'planned',
-    verifiedAt: SOURCE_VERIFICATION_DATE,
-    usageNote:
-      'Planowane źródło dat i obchodów liturgicznych; nie jest źródłem polskich tekstów czytań mszalnych.',
-  },
 ]
 
 export const recommendedMaterials: readonly RecommendedMaterial[] = [
@@ -165,7 +147,7 @@ export const recommendedMaterials: readonly RecommendedMaterial[] = [
     category: 'Pismo Święte, które polecam',
     title: 'Pismo Święte Starego i Nowego Testamentu',
     publisher: 'Edycja Świętego Pawła',
-    description: 'Format 16 × 22 cm, twarda oprawa, paginatory.',
+    description: 'Duży format (16 × 22 cm) w twardej oprawie, z wycięciami na brzegu, które ułatwiają szukanie ksiąg.',
     image: '/materials/pismo-swiete-standard.jpg',
     imageWidth: 700,
     imageHeight: 700,

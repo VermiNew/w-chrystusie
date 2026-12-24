@@ -1,6 +1,7 @@
 ---
 title: Uroczystość Najświętszej Maryi Panny Częstochowskiej
 date: 2027-08-24
+until: 2027-08-26
 pinned: false
 category: Święta i wspomnienia
 ---

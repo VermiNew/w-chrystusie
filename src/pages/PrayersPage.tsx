@@ -33,7 +33,8 @@ const prayerTypes = [
   { type: 'Drogi krzyżowe', prefixes: ['Droga Krzyżowa', 'Droga krzyżowa'] },
   { type: 'Hymny', prefixes: ['Hymn'] },
 ]
-const otherPrayersType = 'Modlitwy'
+// Everything that is not one of the kinds above
+const otherPrayersType = 'Pozostałe'
 
 const types = {
   label: 'Rodzaj',
@@ -84,7 +85,7 @@ export default function PrayersPage() {
             </Link>
             {selected.id !== prayerOfDay.id && (
               <Link to={`/modlitwy/${encodeURIComponent(prayerOfDay.id)}`}>
-                <LuCalendarDays aria-hidden="true" /> Modlitwa dnia
+                <LuCalendarDays aria-hidden="true" /> Modlitwa na dziś
               </Link>
             )}
           </div>

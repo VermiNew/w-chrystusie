@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import { LuBookOpenText, LuCross, LuEllipsis, LuHouse, LuInfo, LuSearch, LuSlidersHorizontal } from 'react-icons/lu'
-import { announcements } from '../data/announcements'
+import { unreadCandidateIds } from '../data/announcements'
 import { useUnreadCount } from '../data/useReadAnnouncements'
 import { useHasAnyReminder } from '../data/useReminders'
 import RemindersModal from './RemindersModal'
@@ -36,7 +36,7 @@ export default function Header() {
   const [moreOpen, setMoreOpen] = useState(false)
   const [remindersOpen, setRemindersOpen] = useState(false)
   const [aboutOpen, setAboutOpen] = useState(false)
-  const unread = useUnreadCount(announcements.map((a) => a.id))
+  const unread = useUnreadCount(unreadCandidateIds)
   const hasReminders = useHasAnyReminder()
   const { pathname } = useLocation()
   const inMore = MORE_PATHS.some((path) => pathname === path || pathname.startsWith(`${path}/`))
@@ -55,7 +55,7 @@ export default function Header() {
               {DESKTOP_LINKS.map(({ to, label }) => (
                 <li key={to}>
                   <NavLink to={to} className="nav-desktop-link">
-                    {label}
+                    <span className="bold-safe" data-text={label}>{label}</span>
                     {to === '/ogloszenia' && unread > 0 && (
                       <span className="nav-badge"><span className="sr-only">(nieprzeczytane)</span></span>
                     )}

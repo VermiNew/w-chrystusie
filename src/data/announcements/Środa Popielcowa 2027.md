@@ -1,6 +1,7 @@
 ---
 title: Środa Popielcowa — początek Wielkiego Postu
 date: 2027-02-08
+until: 2027-02-14
 pinned: false
 category: Okres liturgiczny
 ---

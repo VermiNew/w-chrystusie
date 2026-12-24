@@ -1,6 +1,7 @@
 ---
 title: Wigilia i Boże Narodzenie
 date: 2026-12-23
+until: 2027-01-10
 pinned: false
 category: Święta i wspomnienia
 ---

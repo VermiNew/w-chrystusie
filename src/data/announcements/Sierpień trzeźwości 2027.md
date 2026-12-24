@@ -1,6 +1,7 @@
 ---
 title: Sierpień — miesiąc trzeźwości
 date: 2027-07-31
+until: 2027-08-31
 pinned: false
 category: Inicjatywy
 ---

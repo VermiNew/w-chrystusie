@@ -1,7 +1,7 @@
 /* Prayers */
 
 .prayer-category {
-  margin-bottom: 0.6rem;
+  margin: 0;
   scroll-margin-top: calc(var(--header-height) + 1rem);
   animation: category-item-in 0.35s ease both;
 }
@@ -20,20 +20,24 @@
    appeared to assemble itself). The whole page fades in once (page-fade-in in page.css). */
 @keyframes category-item-in {}
 
+/* Categories read as one list with thin dividers, not as a stack of boxes */
+.prayer-category + .prayer-category {
+  border-top: 1px solid var(--color-border);
+}
+
 .prayer-category-title {
   display: flex;
   align-items: center;
   gap: 0.65rem;
-  min-height: 48px;
-  padding: 0.65rem 0.85rem;
+  min-height: 52px;
+  padding: 0.65rem 0.5rem;
   cursor: pointer;
   list-style: none;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   font-weight: 600;
-  color: var(--color-primary);
-  border: 1px solid transparent;
-  border-radius: 10px;
-  transition: background-color 0.2s, border-color 0.2s;
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  transition: background-color 0.2s;
 }
 
 .prayer-category-title::-webkit-details-marker {
@@ -43,8 +47,11 @@
 .prayer-category-title::before {
   content: '›';
   flex: 0 0 auto;
+  width: 0.75rem;
+  color: var(--color-primary);
   font-size: 1.5rem;
   line-height: 1;
+  text-align: center;
   transition: transform 0.2s;
 }
 
@@ -60,14 +67,11 @@
 }
 
 .prayer-category[open] .prayer-category-title {
-  margin-bottom: 0.5rem;
-  background: var(--color-surface);
-  border-color: var(--color-border);
+  margin-bottom: 0.25rem;
 }
 
 .prayer-category-title:hover {
-  background: var(--color-surface);
-  border-color: var(--color-border);
+  background: var(--color-hover-bg);
 }
 
 .prayer-category-title:focus-visible {
@@ -127,20 +131,10 @@
   transition: background-color 0.2s, border-color 0.2s, color 0.2s;
 }
 
-.list-type-count {
-  color: var(--color-text-muted);
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
 .list-type-chip[aria-pressed='true'] {
   color: var(--color-on-primary);
   background: var(--color-primary);
   border-color: var(--color-primary);
-}
-
-.list-type-chip[aria-pressed='true'] .list-type-count {
-  color: rgba(var(--color-white-rgb), 0.8);
 }
 
 @media (hover: hover) {
@@ -471,7 +465,6 @@
 
 .content-sibling-nav a:hover {
   border-color: var(--color-primary);
-  transform: translateY(-1px);
 }
 
 .content-sibling-nav a:focus-visible {
