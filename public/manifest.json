@@ -2,7 +2,7 @@
   "id": "/",
   "name": "W Chrystusie",
   "short_name": "W Chrystusie",
-  "description": "Polska katolicka aplikacja webowa — modlitwy, pieśni kościelne i interaktywny różaniec w jednym miejscu.",
+  "description": "Polska aplikacja katolicka: modlitwy, Pismo Święte w przekładzie ks. Jakuba Wujka, brewiarz, śpiewnik, różaniec i koronka. Bez reklam, działa też bez internetu.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f6f5f2",
