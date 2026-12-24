@@ -47,13 +47,15 @@ interface PlacedBead {
 /** Lays the beads of one part of the rosary on a gentle arc, as if held between two hands. */
 function placeBeads(strip: BeadStrip): PlacedBead[] {
   const count = strip.beads.length
-  // Fewer beads (the opening of the rosary) take less width, so they do not look scattered.
-  const width = Math.min(90, 22 + count * 7)
+  // The opening of the rosary (crucifix and the beads below it) is a straight line, like the pendant;
+  // a decade hangs in a gentle arc. Fewer beads take less width, so they do not look scattered.
+  const straight = strip.beads[0] === 'cross'
+  const width = Math.min(88, 20 + count * 7)
   return strip.beads.map((kind, index) => {
     const t = count === 1 ? 0.5 : index / (count - 1)
-    // Even spacing across, a parabola up and down: the middle bead is highest.
+    // Even spacing across; in a decade the middle bead is highest.
     const left = 50 - width / 2 + t * width
-    const top = 22 + 52 * (2 * t - 1) ** 2
+    const top = straight ? 50 : 28 + 44 * (2 * t - 1) ** 2
     let state: PlacedBead['state'] = index < strip.done ? 'done' : 'todo'
     if (index === strip.current) state = 'current'
     return { kind, left: `${left.toFixed(2)}%`, top: `${top.toFixed(2)}%`, state }

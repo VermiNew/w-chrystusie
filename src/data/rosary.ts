@@ -150,13 +150,15 @@ export interface RosaryStep {
   // Part of the rosary shown as a bead strip ("intro" or "decade-N"), and the bead this prayer is said on
   beadGroup?: string
   bead?: BeadKind
+  // Said on the same bead as the next step (the sign of the cross is made with the crucifix, before the Creed)
+  sameBeadAsNext?: boolean
 }
 
 export function buildRosarySteps(mysterySet: MysterySet): RosaryStep[] {
   const steps: RosaryStep[] = []
 
   const intro = 'intro'
-  steps.push({ label: 'Znak Krzyża', prayer: prayers.signOfCross, beadGroup: intro })
+  steps.push({ label: 'Znak Krzyża', prayer: prayers.signOfCross, beadGroup: intro, sameBeadAsNext: true })
   steps.push({ label: 'Wierzę w Boga', prayer: prayers.creed, beadGroup: intro, bead: 'cross' })
   steps.push({ label: 'Ojcze Nasz', prayer: prayers.ourFather, beadGroup: intro, bead: 'large' })
 
@@ -206,7 +208,7 @@ export interface BeadStrip {
 
 /** Beads of the part of the rosary (or chaplet) the given step belongs to; null for the closing prayers. */
 export function getBeadStrip(
-  steps: readonly { beadGroup?: string; bead?: BeadKind }[],
+  steps: readonly { beadGroup?: string; bead?: BeadKind; sameBeadAsNext?: boolean }[],
   stepIndex: number,
 ): BeadStrip | null {
   const group = steps[stepIndex]?.beadGroup
@@ -216,7 +218,10 @@ export function getBeadStrip(
   let done = 0
   let current: number | null = null
   steps.forEach((step, index) => {
-    if (step.beadGroup !== group || !step.bead) return
+    if (step.beadGroup !== group) return
+    // A step said on the next step's bead highlights that bead, without marking it as done
+    if (step.sameBeadAsNext && index === stepIndex) current = beads.length
+    if (!step.bead) return
     if (index === stepIndex) current = beads.length
     if (index <= stepIndex) done++
     beads.push(step.bead)
