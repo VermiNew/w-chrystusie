@@ -340,7 +340,7 @@
 - [x] Ruchome uroczystości i lata przestępne (sprawdzone dla lat 2024–2040); dzień liczony wg lokalnego czasu urządzenia
 - [x] Widok „Dzisiaj w liturgii” na stronie głównej
 - [x] Pełny kalendarz z nawigacją po dniach — `/kalendarz` (`CalendarPage`): siatka miesiąca, dzień w adresie `?d=RRRR-MM-DD`, link z „Dzisiaj w liturgii” i z menu
-- [ ] Pozyskać osobne, legalne źródło polskich czytań mszalnych; Romcal nie powinien być traktowany jako źródło tekstów czytań
+- [ ] Pozyskać osobne, legalne źródło polskich czytań mszalnych
 - [ ] Ustalić zakres danych czytań: pierwsze czytanie, psalm responsoryjny, drugie czytanie, aklamacja i Ewangelia
 - [ ] Zapisać przy każdym czytaniu źródło, siglum, tłumaczenie, licencję i adres oryginalnej publikacji
 - [ ] Dodać cache ostatnich i najbliższych dni oraz czytelny stan awarii źródła z możliwością ponowienia
