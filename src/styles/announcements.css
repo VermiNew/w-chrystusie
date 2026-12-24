@@ -132,10 +132,9 @@
   font-style: italic;
 }
 
+/* Italics stay inside the sentence (Latin words, quoted prayers); they used to break onto a line of their own */
 .announcement-card-body em {
-  display: block;
-  margin: 1rem 0;
-  line-height: 1.8;
+  font-style: italic;
 }
 
 .announcement-mark-unread {
@@ -189,7 +188,8 @@
 }
 
 /* Links were styled like plain text, so readers could not tell they were clickable. */
-.announcement-body a {
+.announcement-body a,
+.announcement-card-body a {
   color: var(--color-primary);
   font-weight: 600;
   text-decoration: underline;
@@ -197,7 +197,8 @@
   text-underline-offset: 0.18em;
 }
 
-.announcement-body a:hover {
+.announcement-body a:hover,
+.announcement-card-body a:hover {
   text-decoration-thickness: 2px;
 }
 
