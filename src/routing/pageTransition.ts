@@ -25,11 +25,18 @@ export function getPageDirection(from: string, to: string, isBackNavigation: boo
   return 'switch'
 }
 
+let latestTransition: ViewTransition | null = null
+
 export function runPageTransition(direction: PageDirection, update: () => void) {
   const root = document.documentElement
   root.dataset.pageTransition = direction
   const transition = document.startViewTransition(update)
-  transition.finished.finally(() => {
-    if (root.dataset.pageTransition === direction) delete root.dataset.pageTransition
-  })
+  latestTransition = transition
+  // A quick second click skips the first transition; that is expected, not an error.
+  transition.ready.catch(() => undefined)
+  transition.finished
+    .catch(() => undefined)
+    .then(() => {
+      if (latestTransition === transition) delete root.dataset.pageTransition
+    })
 }

@@ -84,28 +84,14 @@
   from { opacity: 0; transform: translateX(-32px); }
 }
 
-/* Without the API the new page fades in by itself; with it, the transition does that */
-:root[data-page-transition] .main {
-  animation: none;
+/* Where the browser has view transitions, they move the page; elsewhere the page fades in by itself */
+@supports (view-transition-name: none) {
+  .main {
+    animation: none;
+  }
 }
 
 /* The parts of a page follow one another quickly (only the first few, so long texts do not wait) */
-.page > :nth-child(-n + 8) {
-  animation: page-part-in var(--duration-slow) var(--ease-out) both;
-}
-
-.page > :nth-child(2) { animation-delay: 30ms; }
-.page > :nth-child(3) { animation-delay: 60ms; }
-.page > :nth-child(4) { animation-delay: 90ms; }
-.page > :nth-child(5) { animation-delay: 120ms; }
-.page > :nth-child(6) { animation-delay: 150ms; }
-.page > :nth-child(7) { animation-delay: 180ms; }
-.page > :nth-child(8) { animation-delay: 210ms; }
-
-@keyframes page-part-in {
-  from { opacity: 0; transform: translateY(8px); }
-}
-
 /* ---- Responses to touch, click and keyboard ---- */
 
 button,
@@ -130,17 +116,18 @@ summary,
     border-color var(--duration-fast) ease,
     color var(--duration-fast) ease,
     opacity var(--duration-fast) ease,
-    transform var(--duration-fast) var(--ease-out);
+    scale var(--duration-fast) var(--ease-out);
 }
 
-/* A short press-in, so every tap is felt */
+/* A short press-in, so every tap is felt. The scale property adds to an element's own transform
+   (a raised rosary bead, a centred bar) instead of replacing it. */
 button:not(:disabled):active,
 .button-primary:active,
 .home-chip:active,
 .list-type-chip:active,
 .more-sheet-link:active,
 .content-reading-toggle:active {
-  transform: scale(0.97);
+  scale: 0.97;
 }
 
 /* Rows of a list move less than buttons */
@@ -150,7 +137,7 @@ a.book-item:active,
 .search-result:active,
 .announcement-card-header:active,
 .prayer-category-title:active {
-  transform: scale(0.99);
+  scale: 0.99;
 }
 
 /* The current page's marker fills in when a tab is chosen. In the header only the colour changes,
@@ -226,7 +213,7 @@ a.book-item:active,
 .search-filters.is-open,
 .report-hint,
 .offline-note {
-  animation: reveal var(--duration) var(--ease-out) both;
+  animation: reveal var(--duration) var(--ease-out) backwards;
 }
 
 @keyframes reveal {

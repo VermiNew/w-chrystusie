@@ -2,7 +2,7 @@
   max-width: 960px;
   margin: 0 auto;
   padding: 2rem 2rem calc(var(--tabbar-height) + 2rem);
-  animation: page-fade-in var(--duration-slow, 0.3s) var(--ease-out, ease-out) both;
+  animation: page-fade-in var(--duration-slow, 0.3s) var(--ease-out, ease-out) backwards;
   position: relative;
   z-index: 1;
 }
