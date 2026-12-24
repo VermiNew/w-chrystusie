@@ -15,7 +15,7 @@ export const songIndex = indexData.songs as readonly ContentIndexEntry[]
 
 /**
  * One entry per calendar day, the same for everybody, cycling through the entries
- * ordered by id. Shared by the home page and the prayer pages.
+ * ordered by id. The prayer of the day falls back to it when no rule of dayTexts.ts fits.
  */
 export function pickEntryForDay<T extends { id: string }>(entries: readonly T[], date = new Date()): T {
   const sorted = [...entries].sort((first, second) => (first.id < second.id ? -1 : first.id > second.id ? 1 : 0))
@@ -23,4 +23,3 @@ export function pickEntryForDay<T extends { id: string }>(entries: readonly T[],
   return sorted[dayNumber % sorted.length]
 }
 
-export const getIndexPrayerOfDay = (date = new Date()) => pickEntryForDay(prayerIndex, date)
