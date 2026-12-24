@@ -96,7 +96,7 @@ export default function Header() {
         {TABS.map(({ to, label, icon: Icon, end }) => (
           <NavLink key={to} to={to} end={end} className="tabbar-item">
             <span className="tabbar-icon"><Icon aria-hidden="true" /></span>
-            <span className="tabbar-label">{label}</span>
+            <span className="tabbar-label bold-safe" data-text={label}>{label}</span>
           </NavLink>
         ))}
         <button
@@ -110,7 +110,7 @@ export default function Header() {
             <LuEllipsis aria-hidden="true" />
             {unread > 0 && <span className="nav-badge"><span className="sr-only">(nowe ogłoszenia)</span></span>}
           </span>
-          <span className="tabbar-label">Więcej</span>
+          <span className="tabbar-label bold-safe" data-text="Więcej">Więcej</span>
         </button>
       </nav>
 
