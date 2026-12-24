@@ -535,13 +535,6 @@
 }
 
 /* ---- Choosing the mysteries (and the chaplet start screen) ---- */
-.rosary-lead {
-  max-width: 38rem;
-  margin: 0.4rem 0 1.5rem;
-  font-size: 1.05rem;
-  color: var(--color-text-muted);
-}
-
 .rosary-today {
   position: relative;
   overflow: hidden;

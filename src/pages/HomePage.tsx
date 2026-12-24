@@ -216,7 +216,7 @@ export default function HomePage() {
       </div>
 
       <blockquote className="home-verse">
-        <p>„Proście, a będzie wam dane; szukajcie, a znajdziecie; kołaczcie, a otworzą wam.”</p>
+        <p>„Proście, a będzie wam dano; szukajcie, a najdziecie; kołaczcie, a będzie wam otworzono.”</p>
         <cite>Mt 7,7</cite>
       </blockquote>
     </div>

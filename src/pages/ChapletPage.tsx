@@ -133,7 +133,7 @@ export default function ChapletPage() {
     return (
       <div className="page chaplet-start">
         <h1>Koronka do Miłosierdzia Bożego</h1>
-        <p className="rosary-lead">
+        <p className="page-lead">
           Modlitwa, której Pan Jezus nauczył św. Faustynę. Odmawia się ją na zwykłym różańcu,
           najczęściej o godzinie 15:00. Trwa około 10 minut.
         </p>

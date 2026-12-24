@@ -19,7 +19,7 @@ interface Props {
 /**
  * Focus mode: one fragment at a time (the line or sentence being prayed), with the
  * previous one fading out above and the next one waiting below. The fragments are the
- * same pieces the "Czytaj" button speaks, so reading aloud moves through them too.
+ * same pieces the "Słuchaj" button speaks, so reading aloud moves through them too.
  */
 export default function FocusMode({ title, text, speech, onClose }: Props) {
   const [segments] = useState(() => splitForSpeech(text))
@@ -146,7 +146,7 @@ export default function FocusMode({ title, text, speech, onClose }: Props) {
           title={speech.supported ? 'Czytaj od tego fragmentu' : 'Czytanie na głos nie jest obsługiwane'}
         >
           {speech.status === 'speaking' ? <LuPause aria-hidden="true" /> : speech.status === 'paused' ? <LuPlay aria-hidden="true" /> : <LuVolume2 aria-hidden="true" />}
-          <span>{speech.status === 'speaking' ? 'Pauza' : speech.status === 'paused' ? 'Wznów' : 'Czytaj'}</span>
+          <span>{speech.status === 'speaking' ? 'Pauza' : speech.status === 'paused' ? 'Wznów' : 'Słuchaj'}</span>
         </button>
         <button type="button" onClick={() => step(1)} disabled={index === last} aria-label="Następny fragment">
           <LuChevronRight aria-hidden="true" />

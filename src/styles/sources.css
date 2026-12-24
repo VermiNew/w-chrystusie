@@ -21,17 +21,6 @@
   animation: content-fade-in 0.4s ease both;
 }
 
-.sources-header h1 {
-  margin-bottom: 0.65rem;
-}
-
-.sources-header > p:last-child {
-  color: var(--color-text-muted);
-  font-family: var(--font-reading);
-  font-size: 1.05rem;
-  line-height: 1.75;
-  animation: content-fade-in 0.5s ease 0.1s both;
-}
 
 .sources-section + .sources-section {
   margin-top: 3rem;

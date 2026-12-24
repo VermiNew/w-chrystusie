@@ -23,6 +23,9 @@ const BACKUP_KEYS = [
   'content-font-size',
   'search-history',
   'theme',
+  'theme-schedule',
+  'accent-liturgical',
+  'a11y-mode',
 ]
 const BACKUP_PREFIXES = ['reading-position:']
 

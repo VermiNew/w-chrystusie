@@ -132,7 +132,7 @@ function PsalmsIndex() {
 
       <header className="psalms-header">
         <h1>Psalmy</h1>
-        <p>Wszystkie {psalms.length} Psalmów w przekładzie ks. Jakuba Wujka.</p>
+        <p className="page-lead">Wszystkie {psalms.length} Psalmów w przekładzie ks. Jakuba Wujka.</p>
       </header>
 
       <aside className="psalms-rights-notice" aria-labelledby="psalms-rights-title">

@@ -253,7 +253,7 @@ export default function RosaryPage() {
     return (
       <div className="page rosary-choice">
         <h1>Różaniec</h1>
-        <p className="rosary-lead">
+        <p className="page-lead">
           Rozważanie życia Jezusa razem z Maryją. Aplikacja prowadzi przez każdą modlitwę, paciorek po paciorku.
         </p>
 

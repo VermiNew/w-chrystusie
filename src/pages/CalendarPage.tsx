@@ -140,25 +140,6 @@ export default function CalendarPage() {
         )}
       </section>
 
-      {dayTexts.length > 0 && (
-        <section className="calendar-day-texts" aria-labelledby="calendar-day-texts-title">
-          <h2 id="calendar-day-texts-title">Do modlitwy i śpiewu w tym dniu</h2>
-          <ul>
-            {dayTexts.map((text) => (
-              <li key={`${text.kind}-${text.id}`}>
-                <Link to={`/${text.kind === 'prayer' ? 'modlitwy' : 'spiewnik'}/${encodeURIComponent(text.id)}`}>
-                  {text.kind === 'prayer'
-                    ? <LuBookOpen aria-hidden="true" />
-                    : <LuMusic aria-hidden="true" />}
-                  <span className="calendar-day-text-title">{text.title}</span>
-                  <span className="calendar-day-text-reason">{text.kind === 'prayer' ? 'modlitwa' : 'pieśń'} · {text.reason}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
       <section className="calendar-month" aria-labelledby="calendar-month-title">
         <div className="calendar-month-header">
           <button type="button" onClick={() => shiftMonths(-1)} aria-label="Poprzedni miesiąc">
@@ -217,6 +198,26 @@ export default function CalendarPage() {
           <span>Kropka — kolor szat liturgicznych</span>
         </p>
       </section>
+
+      {/* Below the month grid: the list arrives a moment later and must not push the grid down. */}
+      {dayTexts.length > 0 && (
+        <section className="calendar-day-texts" aria-labelledby="calendar-day-texts-title">
+          <h2 id="calendar-day-texts-title">Do modlitwy i śpiewu w tym dniu</h2>
+          <ul>
+            {dayTexts.map((text) => (
+              <li key={`${text.kind}-${text.id}`}>
+                <Link to={`/${text.kind === 'prayer' ? 'modlitwy' : 'spiewnik'}/${encodeURIComponent(text.id)}`}>
+                  {text.kind === 'prayer'
+                    ? <LuBookOpen aria-hidden="true" />
+                    : <LuMusic aria-hidden="true" />}
+                  <span className="calendar-day-text-title">{text.title}</span>
+                  <span className="calendar-day-text-reason">{text.kind === 'prayer' ? 'modlitwa' : 'pieśń'} · {text.reason}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {celebrations.length > 0 && (
         <section className="calendar-celebrations" aria-labelledby="calendar-celebrations-title">
