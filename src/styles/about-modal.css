@@ -6,16 +6,19 @@
   padding: 0;
   max-width: 440px;
   width: calc(100vw - 2rem);
-  /* Capped to the viewport; the inner wrapper scrolls, so nothing is cut off on phones. */
-  max-height: calc(100dvh - 2rem);
+  /* A fixed height and a fixed top edge: switching tabs scrolls inside the dialog
+     instead of resizing it, so the window does not jump around. */
+  height: min(40rem, calc(100dvh - var(--dialog-top) - 1rem));
   overflow: hidden;
   background: var(--color-surface);
   color: var(--color-text);
   box-shadow: 0 24px 64px rgba(var(--color-shadow-rgb), 0.22), 0 4px 16px rgba(var(--color-shadow-rgb), 0.10);
   position: fixed;
-  top: 50%;
+  --dialog-top: clamp(1rem, 8vh, 5rem);
+  top: var(--dialog-top);
   left: 50%;
-  translate: -50% -50%;
+  translate: -50% 0;
+  transform-origin: 50% 0;
   margin: 0;
   animation: dialog-enter 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
@@ -39,7 +42,8 @@
   padding: 1.75rem 1.5rem 1.25rem;
   text-align: center;
   position: relative;
-  max-height: calc(100dvh - 2rem);
+  height: 100%;
+  scrollbar-gutter: stable;
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;

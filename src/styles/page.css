@@ -2,7 +2,7 @@
   max-width: 960px;
   margin: 0 auto;
   padding: 2rem 2rem calc(var(--tabbar-height) + 2rem);
-  animation: page-fade-in 0.35s ease both;
+  animation: page-fade-in 0.18s ease-out both;
   position: relative;
   z-index: 1;
 }
@@ -19,11 +19,22 @@
 
 .page h1 {
   margin-top: 0;
+  margin-bottom: 0.5rem;
   font-family: var(--font-title);
   font-weight: 600;
   line-height: 1.2;
   text-wrap: balance;
   animation: content-fade-in 0.5s ease both;
+}
+
+/* One style for the short introduction under every page title */
+.page-lead {
+  max-width: 40rem;
+  margin: 0 0 1.5rem;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--color-text-muted);
 }
 
 .page h2 {

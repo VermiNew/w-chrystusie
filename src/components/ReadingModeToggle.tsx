@@ -239,11 +239,11 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         className="content-reading-toggle"
         type="button"
         aria-pressed={isActive}
-        title={isActive ? 'Wróć do zwykłego widoku' : 'Włącz tryb dużej czcionki'}
+        title={isActive ? 'Wróć do zwykłego widoku' : 'Tryb czytania: duży tekst na cały ekran i przewijanie'}
         onClick={toggleReadingMode}
       >
         {isActive ? <LuMinimize2 aria-hidden="true" /> : <LuMaximize2 aria-hidden="true" />}
-        <span>{isActive ? 'Zakończ tryb' : 'Duża czcionka'}</span>
+        <span>{isActive ? 'Zakończ' : 'Czytanie'}</span>
       </button>
 
       <button
@@ -271,13 +271,13 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         type="button"
         aria-pressed={speech.status !== 'idle'}
         disabled={!speech.supported}
-        title={speech.supported ? 'Czytaj treść na głos' : 'Czytanie na głos nie jest obsługiwane'}
+        title={speech.supported ? 'Czytaj treść na głos' : 'Ta przeglądarka nie umie czytać na głos'}
         onClick={toggleSpeech}
       >
         {speech.status === 'speaking' && <LuPause aria-hidden="true" />}
         {speech.status === 'paused' && <LuPlay aria-hidden="true" />}
         {speech.status === 'idle' && <LuVolume2 aria-hidden="true" />}
-        <span>{speech.status === 'speaking' ? 'Pauza' : speech.status === 'paused' ? 'Wznów' : 'Czytaj'}</span>
+        <span>{speech.status === 'speaking' ? 'Pauza' : speech.status === 'paused' ? 'Wznów' : 'Słuchaj'}</span>
       </button>
 
       {speech.status !== 'idle' && (
@@ -298,11 +298,12 @@ export default function ReadingModeToggle({ contentKey, contentTitle, isFavorite
         className="content-reading-toggle content-reading-toggle--secondary"
         type="button"
         aria-pressed={isFavorite}
+        aria-label={isFavorite ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}
         title={isFavorite ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}
         onClick={onToggleFavorite}
       >
         {isFavorite ? <StarFilledIcon aria-hidden="true" /> : <LuStar aria-hidden="true" />}
-        <span>{isFavorite ? 'W ulubionych' : 'Do ulubionych'}</span>
+        <span>Ulubione</span>
       </button>
 
       {isActive && (

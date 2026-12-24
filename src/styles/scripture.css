@@ -52,14 +52,6 @@
   margin-bottom: 0.75rem;
 }
 
-.scripture-availability {
-  margin-bottom: 0.65rem !important;
-  color: var(--color-primary) !important;
-  font-family: var(--font-heading);
-  font-size: 0.72rem;
-  font-weight: 700;
-}
-
 .scripture-subsection h2 {
   margin: 0 0 0.75rem;
 }

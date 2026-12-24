@@ -1,4 +1,4 @@
-import { LuHistory, LuKeyboard, LuX } from 'react-icons/lu'
+import { LuChevronDown, LuHistory, LuKeyboard, LuX } from 'react-icons/lu'
 import { Fragment, useEffect, useState, useMemo, useRef, type KeyboardEventHandler, type ReactNode, type Ref } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { prayers } from '../data/prayers'
@@ -275,6 +275,8 @@ export default function SearchPage() {
   const [visibleTitleCount, setVisibleTitleCount] = useState(RESULTS_PAGE_SIZE)
   const [visibleContentCount, setVisibleContentCount] = useState(RESULTS_PAGE_SIZE)
   const [history, setHistory] = useState(readSearchHistory)
+  const [filtersOpen, setFiltersOpen] = useState(false)
+  const activeFilterCount = [section !== 'all', category !== 'all', scope !== 'all'].filter(Boolean).length
 
   const resetVisibleResults = () => {
     setVisibleTitleCount(RESULTS_PAGE_SIZE)
@@ -381,7 +383,23 @@ export default function SearchPage() {
         onKeyDown={handleSearchInputKeyDown}
         autoFocus
       />
-      <div className="search-filters" aria-label="Filtry wyszukiwania">
+      {/* On phones the three filters fold under one button, so results start right below the field. */}
+      <button
+        type="button"
+        className="search-filters-toggle"
+        aria-expanded={filtersOpen}
+        aria-controls="search-filters"
+        onClick={() => setFiltersOpen((open) => !open)}
+      >
+        Zawęź wyniki
+        {activeFilterCount > 0 && <span className="search-filters-count">{activeFilterCount}</span>}
+        <LuChevronDown aria-hidden="true" />
+      </button>
+      <div
+        id="search-filters"
+        className={filtersOpen ? 'search-filters is-open' : 'search-filters'}
+        aria-label="Filtry wyszukiwania"
+      >
         <label>
           Sekcja
           <select
@@ -430,7 +448,7 @@ export default function SearchPage() {
         </label>
       </div>
       {!query.trim() && (
-        <p className="search-hint"><LuKeyboard /> Naciśnij <kbd>/</kbd> z dowolnej strony, aby szybko przejść do wyszukiwania.</p>
+        <p className="search-hint search-hint-keyboard"><LuKeyboard /> Naciśnij <kbd>/</kbd> z dowolnej strony, aby szybko przejść do wyszukiwania.</p>
       )}
       {!query.trim() && history.length > 0 && (
         <section className="search-history" aria-labelledby="search-history-title">

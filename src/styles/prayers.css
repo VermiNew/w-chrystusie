@@ -16,16 +16,9 @@
 .prayer-category:nth-of-type(8) { animation-delay: 0.24s; }
 .prayer-category:nth-of-type(n+9) { animation-delay: 0.27s; }
 
-@keyframes category-item-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+/* Kept empty on purpose: content no longer slides or fades in piece by piece (the page
+   appeared to assemble itself). The whole page fades in once (page-fade-in in page.css). */
+@keyframes category-item-in {}
 
 .prayer-category-title {
   display: flex;
@@ -353,16 +346,9 @@
   transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
 }
 
-@keyframes slide-in-left {
-  from {
-    opacity: 0;
-    transform: translateX(-12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
+/* Kept empty on purpose: content no longer slides or fades in piece by piece (the page
+   appeared to assemble itself). The whole page fades in once (page-fade-in in page.css). */
+@keyframes slide-in-left {}
 
 .back-button:hover {
   text-decoration: none;
@@ -435,27 +421,11 @@
   font-size: 0.75rem;
 }
 
-.content-breadcrumb {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.75rem;
+.back-button-context {
   color: var(--color-text-muted);
-  font-family: var(--font-heading);
-  font-size: 0.9rem;
-  font-weight: 500;
+  font-weight: 400;
 }
 
-.content-breadcrumb a {
-  color: var(--color-primary);
-}
-
-.content-breadcrumb a:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
-.content-breadcrumb a:focus-visible,
 .content-detail-page .back-button:focus-visible {
   outline: 3px solid rgba(var(--color-primary-rgb), 0.28);
   outline-offset: 2px;

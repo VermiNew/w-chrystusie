@@ -1,27 +1,14 @@
-import { BrowserRouter, Navigate, Routes, Route, useLocation, useNavigate, useParams } from 'react-router-dom'
-import { useEffect, lazy, Suspense } from 'react'
+import { BrowserRouter, Navigate, Routes, Route, useLocation, useNavigate, useNavigationType, useParams } from 'react-router-dom'
+import { useEffect, useLayoutEffect, useRef, Suspense } from 'react'
 import Header from './components/Header'
 import ReminderToast from './components/ReminderToast'
 import SeoMetadata from './components/SeoMetadata'
 import ErrorBoundary from './components/ErrorBoundary'
 import './App.css'
-
-// Route-level code splitting — pages load on demand
-const HomePage = lazy(() => import('./pages/HomePage'))
-const PrayersPage = lazy(() => import('./pages/PrayersPage'))
-const ScripturePage = lazy(() => import('./pages/ScripturePage'))
-const PsalmsPage = lazy(() => import('./pages/PsalmsPage'))
-const ScriptureBookPage = lazy(() => import('./pages/ScriptureBookPage'))
-const SongbookPage = lazy(() => import('./pages/SongbookPage'))
-const RosaryPage = lazy(() => import('./pages/RosaryPage'))
-const ChapletPage = lazy(() => import('./pages/ChapletPage'))
-const AnnouncementsPage = lazy(() => import('./pages/AnnouncementsPage'))
-const MayDevotionPage = lazy(() => import('./pages/MayDevotionPage'))
-const SearchPage = lazy(() => import('./pages/SearchPage'))
-const SourcesPage = lazy(() => import('./pages/SourcesPage'))
-const CalendarPage = lazy(() => import('./pages/CalendarPage'))
-const BreviaryPage = lazy(() => import('./pages/BreviaryPage'))
-const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
+import {
+  AnnouncementsPage, BreviaryPage, CalendarPage, ChapletPage, HomePage, MayDevotionPage, NotFoundPage, PrayersPage,
+  PsalmsPage, RosaryPage, ScriptureBookPage, ScripturePage, SearchPage, SongbookPage, SourcesPage, SupportPage,
+} from './routing/pages'
 
 // The catalog slug of the Psalms is "psalmow", but they live under /pismo-swiete/psalmy.
 function PsalmsSlugRedirect() {
@@ -33,14 +20,40 @@ function AppRoutes() {
   const location = useLocation()
   const navigate = useNavigate()
 
+  const navigationType = useNavigationType()
+  const scrollPositions = useRef(new Map<string, number>())
+
+  // Remember how far each history entry was scrolled, to return there with Back.
   useEffect(() => {
+    const save = () => scrollPositions.current.set(location.key, window.scrollY)
+    window.addEventListener('scroll', save, { passive: true })
+    return () => window.removeEventListener('scroll', save)
+  }, [location.key])
+
+  useLayoutEffect(() => {
+    // Lists of prayers and songs restore their own position (with the open category).
+    if (location.pathname === '/modlitwy' || location.pathname === '/spiewnik') return
+
+    const saved = scrollPositions.current.get(location.key)
+    if (navigationType === 'POP' && saved !== undefined) {
+      // Content that loads a moment later (a chapter, a psalm) may not be tall enough yet: retry briefly.
+      let frame = 0
+      let attempts = 0
+      const restore = () => {
+        window.scrollTo(0, saved)
+        if (Math.abs(window.scrollY - saved) > 2 && attempts++ < 30) frame = requestAnimationFrame(restore)
+      }
+      restore()
+      return () => cancelAnimationFrame(frame)
+    }
+
     const isContentDetail = ['/modlitwy/', '/spiewnik/', '/pismo-swiete/'].some(
       (prefix) => location.pathname.startsWith(prefix) && location.pathname.length > prefix.length,
     )
     if (isContentDetail) return
 
     window.scrollTo(0, 0)
-  }, [location.pathname])
+  }, [location.key, location.pathname, navigationType])
 
   // '/' key as a global shortcut to jump to search
   useEffect(() => {
@@ -87,6 +100,7 @@ function AppRoutes() {
               <Route path="/brewiarz" element={<Navigate to="/liturgia-godzin" replace />} />
               <Route path="/szukaj" element={<SearchPage />} />
               <Route path="/zrodla" element={<SourcesPage />} />
+              <Route path="/wesprzyj" element={<SupportPage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </Suspense>

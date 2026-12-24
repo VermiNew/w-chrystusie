@@ -100,6 +100,11 @@ const staticPages = [
     title: 'Źródła i polecane materiały | W Chrystusie',
     description: 'Źródła treści wykorzystywanych w aplikacji oraz polecane książki i materiały katolickie.',
   },
+  {
+    path: '/wesprzyj',
+    title: 'Wesprzyj projekt | W Chrystusie',
+    description: 'W Chrystusie jest darmowe i bez reklam. Zobacz, ile brakuje do rocznych kosztów utrzymania strony.',
+  },
 ]
 
 function parseMarkdown(filename, raw) {
@@ -221,6 +226,7 @@ const sectionLinks = [
   ['/kalendarz', 'Kalendarz'],
   ['/ogloszenia', 'Ogłoszenia'],
   ['/zrodla', 'Źródła'],
+  ['/wesprzyj', 'Wesprzyj projekt'],
 ]
 
 function pageHref(pagePath) {

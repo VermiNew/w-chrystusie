@@ -1,4 +1,5 @@
 import { LuExternalLink, LuShoppingCart } from 'react-icons/lu'
+import { CONTACT_EMAIL } from '../data/contact'
 import {
   contentSources,
   recommendedMaterials,
@@ -21,7 +22,7 @@ export default function SourcesPage() {
     <div className="page sources-page">
       <header className="sources-header">
         <h1>Źródła i materiały</h1>
-        <p>
+        <p className="page-lead">
           Miejsca, z których korzystam przy opracowywaniu treści, oraz publikacje,
           które polecam do osobistej modlitwy i lektury.
         </p>
@@ -59,7 +60,7 @@ export default function SourcesPage() {
           pochodzenie wykorzystywanych materiałów. Prawa do treści zewnętrznych pozostają
           przy ich autorach i innych uprawnionych podmiotach. Uwagi dotyczące atrybucji,
           źródła albo konkretnego materiału można przesłać na{' '}
-          <a href="mailto:werminew@protonmail.com">werminew@protonmail.com</a>.
+          <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
         </p>
         {/* Amicable resolution first: a request to write before taking legal steps. */}
         <p className="sources-note">
