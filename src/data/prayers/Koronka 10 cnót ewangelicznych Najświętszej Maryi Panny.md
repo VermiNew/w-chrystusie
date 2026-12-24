@@ -5,7 +5,7 @@ source: https://dolinamodlitwy.pl/koronka-10-cnot-ewangelicznych-najswietszej-ma
 rightsStatus: attributed
 ---
 
-*Modlitwa odmawiana przez marianów od czasu aprobaty Zgromadzenia przez papieża Innocentego XII w 1699 r. w oparciu o „Regułę Dziesięciu Cnót NMP". Św. Stanisław Papczyński, założyciel marianów, był pierwszym, który złożył na tę regułę uroczyste śluby zakonne w Warszawie 6 czerwca 1701 r.*
+*Modlitwa odmawiana przez marianów od czasu aprobaty Zgromadzenia przez papieża Innocentego XII w 1699 r. w oparciu o „Regułę Dziesięciu Cnót NMP”. Św. Stanisław Papczyński, założyciel marianów, był pierwszym, który złożył na tę regułę uroczyste śluby zakonne w Warszawie 6 czerwca 1701 r.*
 
 **W imię Ojca i Syna, i Ducha Świętego. Amen.**
 

@@ -5,7 +5,7 @@ source: https://niezbednik.niedziela.pl/artykul/342/Modlitwa-o-siedem-darow-Duch
 rightsStatus: attributed
 ---
 
-*Można wypowiadać prośby w liczbie mnogiej, dodając po każdej wezwanie: „Wysłuchaj nas, Duchu Święty!"*
+*Można wypowiadać prośby w liczbie mnogiej, dodając po każdej wezwanie: „Wysłuchaj nas, Duchu Święty!”*
 
 ---
 

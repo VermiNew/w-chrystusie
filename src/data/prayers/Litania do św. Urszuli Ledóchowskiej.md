@@ -21,7 +21,7 @@ Duchu Święty, Boże, zmiłuj się nad nami.
 Święta Urszulo, która umiałaś łączyć kontemplację z aktywnością, módl się za nami.
 Święta Urszulo, która umiałaś uświęcać szarą codzienność, módl się za nami.
 Święta Urszulo, wsłuchana w głos Ojca Niebieskiego i rozmiłowana w Jego woli, módl się za nami.
-Święta Urszulo, odpowiadająca miłością na „Pragnę" Boskiego Odkupiciela, módl się za nami.
+Święta Urszulo, odpowiadająca miłością na „Pragnę” Boskiego Odkupiciela, módl się za nami.
 Święta Urszulo, posłuszna natchnieniom Ducha Świętego, módl się za nami.
 Święta Urszulo, wierna córo Kościoła, módl się za nami.
 Święta Urszulo, mądra mistrzyni życia duchowego, módl się za nami.

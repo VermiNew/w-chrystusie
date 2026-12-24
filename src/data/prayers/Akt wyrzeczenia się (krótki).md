@@ -24,7 +24,7 @@ Amen.
 
 ---
 
-Niewiasta, która powiedziała Bogu „tak" i pokonała grzech, prowadzi nas ku wiecznemu zwycięstwu.
+Niewiasta, która powiedziała Bogu „tak” i pokonała grzech, prowadzi nas ku wiecznemu zwycięstwu.
 Oddajmy się z ufnością pod Jej opiekę.
 Przez Krew Chrystusa, przez którą wszyscy jesteśmy zbawieni,
 przez Krew Tego, który zwyciężył śmierć,

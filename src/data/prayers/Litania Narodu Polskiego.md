@@ -51,7 +51,7 @@ O Maryjo, Bogurodzico, Królowo Polski, — módl się za nami.
 Święty Rafale Józefie Kalinowski, patronie Sybiraków,
 Święty Bracie Albercie, Adamie Chmielowski, opiekunie biedoty krakowskiej,
 Święty Józefie Sebastianie Pelczarze, pasterzu Kościoła przemyskiego,
-Święty Zygmuncie Gorazdowski, założycielu sióstr józefitek, który stałeś się „okiem ślepemu, nogą chromemu i ojcem ubogich",
+Święty Zygmuncie Gorazdowski, założycielu sióstr józefitek, który stałeś się „okiem ślepemu, nogą chromemu i ojcem ubogich”,
 Święty Józefie Bilczewski, arcybiskupie lwowski i profesorze teologii,
 Święta Urszulo Julio Ledóchowska, apostołko służby Bożej,
 Święty Maksymilianie Maria Kolbe, męczenniku z Auschwitz,
@@ -103,7 +103,7 @@ Błogosławiony Michale Sopoćko, kapłanie według Serca Jezusowego, apostole B
 Błogosławiony Michale Kozalu, biskupie i męczenniku obozów koncentracyjnych,
 Błogosławiona Karolino Kózkówno, dziewicza męczennico,
 Błogosławiony Władysławie Findyszu, mężnie znoszący prześladowania władz komunistycznych,
-Błogosławiona Sancjo (Janino) Szymkowiak, oddająca się Bogu „na przepadłe",
+Błogosławiona Sancjo (Janino) Szymkowiak, oddająca się Bogu „na przepadłe”,
 Błogosławiony Stefanie Wincenty Frelichowski, kapłanie więźniów i obozów koncentracyjnych, patronie harcerzy,
 Błogosławiona Mario Stello Mardosewicz i jej 10 towarzyszek, męczennice z Nowogródka, — módlcie się za nami.
 Błogosławieni 108 polskich męczenników z czasów II wojny światowej, składający mężne świadectwo wiary, — módlcie się za nami.
@@ -178,6 +178,6 @@ Uspokój serca, daj ufność w Twoją miłość, oświeć zaćmione umysły nasz
 
 Spraw, byśmy stali się zdolni własnymi rękami i wzajemną solidarnością w służbie Twojego Krzyża zachować Twoje Królestwo — w nas, w naszych rodzinach, w naszym Narodzie — jak za czasów naszych Praojców. Wybaw nas od głodu, nędzy i wojny. Obdarz nas chlebem.
 
-Błogosław naszej pracy. Panie Miłosierny, Panie Sprawiedliwy, Panie Wszechmocny. Boże, niech Duch Święty zmienia oblicze tej ziemi i umacnia Twój lud. Daj nam, o Panie, abyśmy — udzielonego przez Ojca Świętego Jana Pawła II w 1979 roku „Bierzmowania Dziejów" — Twego Ducha nigdy nie zasmucali, a przez Zawierzenie Maryi, Matce Kościoła i Królowej Polski, pozostawali zawsze wierni Chrystusowi, Kościołowi i Ojczyźnie.
+Błogosław naszej pracy. Panie Miłosierny, Panie Sprawiedliwy, Panie Wszechmocny. Boże, niech Duch Święty zmienia oblicze tej ziemi i umacnia Twój lud. Daj nam, o Panie, abyśmy — udzielonego przez Ojca Świętego Jana Pawła II w 1979 roku „Bierzmowania Dziejów” — Twego Ducha nigdy nie zasmucali, a przez Zawierzenie Maryi, Matce Kościoła i Królowej Polski, pozostawali zawsze wierni Chrystusowi, Kościołowi i Ojczyźnie.
 
 Amen.

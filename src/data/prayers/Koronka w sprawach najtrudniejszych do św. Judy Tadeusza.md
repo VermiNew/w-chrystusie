@@ -33,7 +33,7 @@ Boże Ojcze, Stwórco świata, pełen wszechmocy i chwały! Uwielbiam Cię i odd
 
 *Modlitwa przed odmówieniem drugiej dziesiątki:*
 
-Synu Boży, Jezu Chryste, Zbawicielu świata i mój Zbawicielu. Dziękuję za Twoją mękę i śmierć, cudowne zmartwychwstanie i Twoją obecność przy nas „aż do skończenia świata". Z dziecięcą ufnością składam przed Twoim majestatem siebie i całe moje życie, prosząc przez wstawiennictwo świętego Judy Tadeusza o miłosierdzie, potrzebne łaski i pomoc w rozwiązaniu tej trudnej sprawy.
+Synu Boży, Jezu Chryste, Zbawicielu świata i mój Zbawicielu. Dziękuję za Twoją mękę i śmierć, cudowne zmartwychwstanie i Twoją obecność przy nas „aż do skończenia świata”. Z dziecięcą ufnością składam przed Twoim majestatem siebie i całe moje życie, prosząc przez wstawiennictwo świętego Judy Tadeusza o miłosierdzie, potrzebne łaski i pomoc w rozwiązaniu tej trudnej sprawy.
 
 ---
 

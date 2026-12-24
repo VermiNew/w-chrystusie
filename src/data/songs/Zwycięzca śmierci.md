@@ -37,7 +37,7 @@ nad wszystkie trony. Alleluja!
 
 7. Ciesz się, Syjonie, Chrystusów Kościele!
 Oto zabity Bóg twój żyje w ciele;
-śpiewaj z weselem: „Pan króluje z drzewa",
+śpiewaj z weselem: „Pan króluje z drzewa”,
 jak Dawid śpiewa. Alleluja!
 
 8. Cieszmy się wszyscy, już śmierć pohańbiona,

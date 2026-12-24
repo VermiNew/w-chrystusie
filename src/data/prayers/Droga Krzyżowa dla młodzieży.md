@@ -83,7 +83,7 @@ Ty zaś zgadzasz się na klęskę, by przekonać przeciwnika, że licytacja sił
 
 Upomnienie. Trudno je przyjąć i trudno je przekazać. Buntujemy się, gdy inni nas upominają, sami też nie mamy ochoty upominać. Ty, Panie, słaby, cierpiący, na trzy godziny przed śmiercią upominasz napotkane jerozolimskie matki.
 
-Prawdziwa miłość umie przyjąć upomnienie i umie je przekazać. To znak wielkiej troski o dobro drugiej osoby. Jeśli kogoś kocham, nie mogę zrezygnować z jego upomnienia, nawet jeśli mi powie: „Co cię to obchodzi".
+Prawdziwa miłość umie przyjąć upomnienie i umie je przekazać. To znak wielkiej troski o dobro drugiej osoby. Jeśli kogoś kocham, nie mogę zrezygnować z jego upomnienia, nawet jeśli mi powie: „Co cię to obchodzi”.
 
 *Panie Jezu, naucz nas mądrze przyjmować upomnienia. Naucz nas dostrzegać miłość w sercu tych, którzy nas upominają, bo oni pragną naszego dobra. Naucz nas również trudnej sztuki braterskiego upomnienia kolegi i koleżanki, jeśli wchodzi na niebezpieczną drogę szukając złego towarzystwa.*
 
@@ -121,7 +121,7 @@ Wiemy, że nasze młode serca, głęboko notują w pamięci każdą taką scenę
 
 Panie umierający na krzyżu — tak często przedstawiają nam chrześcijaństwo jako religię piękną, pełną Bożego błogosławieństwa, opieki nieba i życia z rąk Opatrzności. Tymczasem ta Twoja droga wcale nie jest taka wygodna, miła, łatwa.
 
-Gdzie jest Twój Ojciec, którego wzywasz? On milczy! Gdzie Jego miłość? Czyż na wołanie: „Boże mój, Boże mój, czemuś Mnie opuścił" nie zareagowaliby nasi ziemscy rodzice? Tak trudno nam pojąć miłość, która zgadza się na cierpienie osoby kochanej.
+Gdzie jest Twój Ojciec, którego wzywasz? On milczy! Gdzie Jego miłość? Czyż na wołanie: „Boże mój, Boże mój, czemuś Mnie opuścił” nie zareagowaliby nasi ziemscy rodzice? Tak trudno nam pojąć miłość, która zgadza się na cierpienie osoby kochanej.
 
 Panie, daj nam zrozumieć, że na drodze Twojej miłości zawsze się wygrywa, nawet wówczas, gdy z powodu przynależności do Ciebie trzeba ponieść śmierć. Daj, Panie, byśmy się nie przestraszyli trudów tej drogi.
 

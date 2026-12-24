@@ -34,4 +34,4 @@ Bądź kochane wszędzie, Najsłodsze Serce Jezusowe!
 
 ---
 
-*Źródło historyczne: „Krótki zbiorek nabożeństwa do Najsłodszego Serca Pana Jezusa. Na miesiąc czerwiec i na każdy czas", Warszawa: Wł. Paszkowski, 1928.*
+*Źródło historyczne: „Krótki zbiorek nabożeństwa do Najsłodszego Serca Pana Jezusa. Na miesiąc czerwiec i na każdy czas”, Warszawa: Wł. Paszkowski, 1928.*

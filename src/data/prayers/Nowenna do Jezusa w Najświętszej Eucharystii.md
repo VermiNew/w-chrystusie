@@ -22,7 +22,7 @@ Szczególnie proszę Cię o łaskę… jeśli to się zgadza z najświętszą Tw
 
 *Dzień 1.* O Panie pełen miłosierdzia, proszę Cię o nawrócenie grzeszników, którzy najbardziej zasmucają Twoje Serce ukryte w Sakramencie Ołtarza. Niech zaufają Twemu miłosierdziu i oczyściwszy swe serce, zaczerpną zdroje łask z Komunii Świętej.
 
-*Dzień 2.* Najukochańszy Panie Jezu, pokornie proszę Twój majestat o liczne i święte powołania kapłańskie i zakonne. Spraw, o Panie, niech wielu młodych chłopców i dziewcząt usłyszy w sercu Twój cichy i pokorny głos: „Pójdź za Mną" i niech podąży za tym wezwaniem, by wszędzie mogła być sprawowana Najświętsza Eucharystia.
+*Dzień 2.* Najukochańszy Panie Jezu, pokornie proszę Twój majestat o liczne i święte powołania kapłańskie i zakonne. Spraw, o Panie, niech wielu młodych chłopców i dziewcząt usłyszy w sercu Twój cichy i pokorny głos: „Pójdź za Mną” i niech podąży za tym wezwaniem, by wszędzie mogła być sprawowana Najświętsza Eucharystia.
 
 *Dzień 3.* Bądź uwielbiony, mój Panie i Królu utajony w Sakramencie Ołtarza we wszystkich kościołach świata. Dziś proszę Cię o odnowienie duchowe w parafii i w moim najbliższym otoczeniu, a także w całej ojczyźnie. Niech zapanuje wśród nas Twoje królestwo.
 

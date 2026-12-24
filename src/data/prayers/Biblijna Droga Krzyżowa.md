@@ -15,7 +15,7 @@ Rozmodlony i osamotniony upadł Jezus twarzą na ziemię, wznosząc w swym niesk
 
 Serce Jego, jedyne ze wszystkich serc, przepełnione było doskonałą miłością Boga i ludzi, więc ten bezmiar ohydy, ta obrzydliwość i ciężar wszystkich grzechów przejmowały to serce przerażeniem i smutkiem bez miary.
 
-Z początku klęczał Jezus spokojnie, był pogrążony w modlitwie, lecz powoli, na widok takiego mnóstwa i ohydy grzechów i niewdzięczności ludzi względem Boga, lękać się zaczęła dusza Jego, serce Jego pękało prawie pod brzemieniem smutku i trwogi, aż wreszcie ze drżeniem i lękiem wołać począł do Boga: „Abba Ojcze! Jeśli to możliwe, niech ominie Mnie ten kielich goryczy! Mój Ojcze! Dla Ciebie wszystko jest możliwe. Oddal ten kielich ode Mnie!" A ochłonąwszy trochę, dodał: „Lecz Ojcze, nie Moja, ale Twoja niech się stanie wola!"
+Z początku klęczał Jezus spokojnie, był pogrążony w modlitwie, lecz powoli, na widok takiego mnóstwa i ohydy grzechów i niewdzięczności ludzi względem Boga, lękać się zaczęła dusza Jego, serce Jego pękało prawie pod brzemieniem smutku i trwogi, aż wreszcie ze drżeniem i lękiem wołać począł do Boga: „Abba Ojcze! Jeśli to możliwe, niech ominie Mnie ten kielich goryczy! Mój Ojcze! Dla Ciebie wszystko jest możliwe. Oddal ten kielich ode Mnie!” A ochłonąwszy trochę, dodał: „Lecz Ojcze, nie Moja, ale Twoja niech się stanie wola!”
 
 I czego nas uczy Jezus? Po pierwsze miłości, po drugie posłuszeństwa.
 
@@ -31,7 +31,7 @@ Kłaniamy Ci się Panie Jezu Chryste, żeś przez Krzyż i Mękę swoją świat 
 
 *Mt 26, 47-50*
 
-Gdy On jeszcze mówił, oto nadszedł Judasz, jeden z Dwunastu, a z nim wielka zgraja z mieczami i kijami, od arcykapłanów i starszych ludu. Zdrajca zaś dał im taki znak: „Ten, którego pocałuję, to On; Jego pochwyćcie!". Zaraz też przystąpił do Jezusa, mówiąc: „Witaj Rabbi!", i pocałował Go. A Jezus rzekł do niego: „Przyjacielu, pocoś przyszedł?" Wtedy podeszli, rzucili się na Jezusa i pochwycili Go.
+Gdy On jeszcze mówił, oto nadszedł Judasz, jeden z Dwunastu, a z nim wielka zgraja z mieczami i kijami, od arcykapłanów i starszych ludu. Zdrajca zaś dał im taki znak: „Ten, którego pocałuję, to On; Jego pochwyćcie!”. Zaraz też przystąpił do Jezusa, mówiąc: „Witaj Rabbi!”, i pocałował Go. A Jezus rzekł do niego: „Przyjacielu, pocoś przyszedł?” Wtedy podeszli, rzucili się na Jezusa i pochwycili Go.
 
 Pocałunek uchodzi za symbol, przejaw miłości. Jest wiele gestów uchodzących za przejawy czegoś pozytywnego.
 
@@ -49,7 +49,7 @@ Kłaniamy Ci się Panie Jezu Chryste, żeś przez krzyż i mękę swoją świat 
 
 *Mt 26, 57-66*
 
-Ci zaś, którzy pochwycili Jezusa, zaprowadzili Go do najwyższego kapłana, Kajfasza, gdzie zebrali się uczeni w Piśmie i starsi. Tymczasem arcykapłani i cała Wysoka Rada szukali fałszywego świadectwa przeciw Jezusowi, aby Go zgładzić. Lecz nie znaleźli, jakkolwiek występowało wielu fałszywych świadków. Wtedy powstał najwyższy kapłan i rzekł do Niego: „Poprzysięgam Cię na Boga żywego, powiedz nam: Czy Ty jesteś Mesjasz, Syn Boży?" Jezus mu odpowiedział: „Tak, Ja Nim jestem. Ale powiadam wam: Odtąd ujrzycie Syna Człowieczego, siedzącego po prawicy Wszechmocnego, i nadchodzącego na obłokach niebieskich". Wtedy najwyższy kapłan rozdarł swoje szaty i rzekł: „Zbluźnił. Na cóż nam jeszcze potrzeba świadków? Oto teraz słyszeliście bluźnierstwo. Co wam się zdaje?" Oni odpowiedzieli: „Winien jest śmierci".
+Ci zaś, którzy pochwycili Jezusa, zaprowadzili Go do najwyższego kapłana, Kajfasza, gdzie zebrali się uczeni w Piśmie i starsi. Tymczasem arcykapłani i cała Wysoka Rada szukali fałszywego świadectwa przeciw Jezusowi, aby Go zgładzić. Lecz nie znaleźli, jakkolwiek występowało wielu fałszywych świadków. Wtedy powstał najwyższy kapłan i rzekł do Niego: „Poprzysięgam Cię na Boga żywego, powiedz nam: Czy Ty jesteś Mesjasz, Syn Boży?” Jezus mu odpowiedział: „Tak, Ja Nim jestem. Ale powiadam wam: Odtąd ujrzycie Syna Człowieczego, siedzącego po prawicy Wszechmocnego, i nadchodzącego na obłokach niebieskich”. Wtedy najwyższy kapłan rozdarł swoje szaty i rzekł: „Zbluźnił. Na cóż nam jeszcze potrzeba świadków? Oto teraz słyszeliście bluźnierstwo. Co wam się zdaje?” Oni odpowiedzieli: „Winien jest śmierci”.
 
 Widzimy sąd nad niewinnym, widzimy fałszywych świadków, widzimy oskarżycieli, widzimy Niewinnego.
 
@@ -69,7 +69,7 @@ Kłaniamy Ci się Panie Jezu Chryste i błogosławimy Ciebie, żeś przez krzyż
 
 *Mt 26, 69-75*
 
-Piotr zaś siedział zewnątrz na dziedzińcu. Podeszła do niego jedna służąca i rzekła: „I ty byłeś z Galilejczykiem Jezusem". Lecz on zaprzeczył temu wobec wszystkich i rzekł: „Nie wiem, co mówisz". A gdy wyszedł ku bramie, zauważyła go inna i rzekła do tych, co tam byli: „Ten był z Jezusem Nazarejczykiem". I znowu zaprzeczył pod przysięgą: „Nie znam tego Człowieka". Po chwili ci, którzy tam stali, zbliżyli się i rzekli do Piotra: „Na pewno i ty jesteś jednym z nich, bo i twoja mowa cię zdradza". Wtedy począł się zaklinać i przysięgać: „Nie znam tego Człowieka". I w tej chwili kogut zapiał. Wspomniał Piotr na słowo Jezusa, który mu powiedział: „Zanim kogut zapieje, trzy razy się Mnie wyprzesz". Wyszedł na zewnątrz i gorzko zapłakał.
+Piotr zaś siedział zewnątrz na dziedzińcu. Podeszła do niego jedna służąca i rzekła: „I ty byłeś z Galilejczykiem Jezusem”. Lecz on zaprzeczył temu wobec wszystkich i rzekł: „Nie wiem, co mówisz”. A gdy wyszedł ku bramie, zauważyła go inna i rzekła do tych, co tam byli: „Ten był z Jezusem Nazarejczykiem”. I znowu zaprzeczył pod przysięgą: „Nie znam tego Człowieka”. Po chwili ci, którzy tam stali, zbliżyli się i rzekli do Piotra: „Na pewno i ty jesteś jednym z nich, bo i twoja mowa cię zdradza”. Wtedy począł się zaklinać i przysięgać: „Nie znam tego Człowieka”. I w tej chwili kogut zapiał. Wspomniał Piotr na słowo Jezusa, który mu powiedział: „Zanim kogut zapieje, trzy razy się Mnie wyprzesz”. Wyszedł na zewnątrz i gorzko zapłakał.
 
 Panie, z tysięcy lat wybierasz człowieka, który będzie skałą, kamieniem węgielnym Twego dzieła na ziemi. Dziękuję Ci, że jest to ten człowiek. Człowiek, który upada.
 
@@ -89,9 +89,9 @@ Kłaniamy Ci się Panie Jezu Chryste, żeś przez krzyż i mękę swoją świat 
 
 *Łk 23, 13-25*
 
-Piłat więc kazał zwołać arcykapłanów, członków Wysokiej Rady oraz lud i rzekł do nich: „Przywiodliście mi tego człowieka pod zarzutem, że podburza lud. Otóż ja przesłuchałem Go wobec was i nie znalazłem w Nim żadnej winy w sprawach, o które Go oskarżacie. Ani też Herod — bo odesłał Go do nas; a oto nie popełnił On nic godnego śmierci. Każę Go więc wychłostać i uwolnić". Zawołali więc wszyscy razem: „Straw Tego, a uwolnij nam Barabasza!" Piłat, chcąc uwolnić Jezusa, ponownie przemówił do nich. Lecz oni wołali: „Ukrzyżuj, ukrzyżuj Go!" Zapytał ich po raz trzeci: „Cóż On złego uczynił? Nie znalazłem w Nim nic zasługującego na śmierć. Każę Go więc wychłostać i uwolnić". Lecz oni nalegali z wielkim wrzaskiem, domagając się, aby Go ukrzyżowano; i wzmagały się ich krzyki. Piłat więc zawyrokował, żeby ich żądanie zostało spełnione. Uwolnił im tego, którego się domagali, a który za rozruch i zabójstwo był wtrącony do więzienia; Jezusa zaś zdał na ich wolę.
+Piłat więc kazał zwołać arcykapłanów, członków Wysokiej Rady oraz lud i rzekł do nich: „Przywiodliście mi tego człowieka pod zarzutem, że podburza lud. Otóż ja przesłuchałem Go wobec was i nie znalazłem w Nim żadnej winy w sprawach, o które Go oskarżacie. Ani też Herod — bo odesłał Go do nas; a oto nie popełnił On nic godnego śmierci. Każę Go więc wychłostać i uwolnić”. Zawołali więc wszyscy razem: „Straw Tego, a uwolnij nam Barabasza!” Piłat, chcąc uwolnić Jezusa, ponownie przemówił do nich. Lecz oni wołali: „Ukrzyżuj, ukrzyżuj Go!” Zapytał ich po raz trzeci: „Cóż On złego uczynił? Nie znalazłem w Nim nic zasługującego na śmierć. Każę Go więc wychłostać i uwolnić”. Lecz oni nalegali z wielkim wrzaskiem, domagając się, aby Go ukrzyżowano; i wzmagały się ich krzyki. Piłat więc zawyrokował, żeby ich żądanie zostało spełnione. Uwolnił im tego, którego się domagali, a który za rozruch i zabójstwo był wtrącony do więzienia; Jezusa zaś zdał na ich wolę.
 
-Teraz widzimy Jezusa pośród cesarskich znaków, sztandarów, orłów, buńczuków władzy rzymskiej. Stoi po środku siedziby gubernatora Poncjusza Piłata, postaci marginalnej i zapomnianej w dziejach Imperium Rzymskiego. A jednak jego imię rozbrzmiewa każdej niedzieli na całym świecie, właśnie ze względu na ten proces, który teraz się dokonuje. Chrześcijanie bowiem w Credo wyznają, że Chrystus został „umęczon pod ponckim Piłatem".
+Teraz widzimy Jezusa pośród cesarskich znaków, sztandarów, orłów, buńczuków władzy rzymskiej. Stoi po środku siedziby gubernatora Poncjusza Piłata, postaci marginalnej i zapomnianej w dziejach Imperium Rzymskiego. A jednak jego imię rozbrzmiewa każdej niedzieli na całym świecie, właśnie ze względu na ten proces, który teraz się dokonuje. Chrześcijanie bowiem w Credo wyznają, że Chrystus został „umęczon pod ponckim Piłatem”.
 
 Naucz mnie Jezu takiej miłości do końca, ponad wszystko i na wieki.
 
@@ -105,13 +105,13 @@ Kłaniamy Ci się Panie Jezu Chryste i błogosławimy Tobie, żeś przez krzyż 
 
 *Mt 27, 26-30*
 
-Wówczas Piłat kazał ubiczować Jezusa i wydał na ukrzyżowanie. Wtedy żołnierze namiestnika zabrali Jezusa z sobą do pretorium i zgromadzili koło Niego całą kohortę. Rozebrali Go z szat i narzucili na Niego płaszcz szkarłatny. Upletłszy wieniec z ciernia włożyli Mu na głowę, a do prawej ręki dali Mu trzcinę. Potem przykleknęli przed Nim i szydzili z Niego, mówiąc: „Witaj, Królu Żydowski!" Przy tym pluli na Niego, brali trzcinę i bili Go po głowie.
+Wówczas Piłat kazał ubiczować Jezusa i wydał na ukrzyżowanie. Wtedy żołnierze namiestnika zabrali Jezusa z sobą do pretorium i zgromadzili koło Niego całą kohortę. Rozebrali Go z szat i narzucili na Niego płaszcz szkarłatny. Upletłszy wieniec z ciernia włożyli Mu na głowę, a do prawej ręki dali Mu trzcinę. Potem przykleknęli przed Nim i szydzili z Niego, mówiąc: „Witaj, Królu Żydowski!” Przy tym pluli na Niego, brali trzcinę i bili Go po głowie.
 
 Nim Piłat wydał Pana Jezusa na ubiczowanie, to najpierw powiedział że Jest niewinny. Odkąd to niewinnego człowieka się biczuje? Piłat kazał Pana Jezusa ubiczować tylko dlatego, żeby zachować stanowisko.
 
-Jezus ubiczowany, oblany krwią, w cierniowej koronie i płaszczu szkarłatnym, był przyprowadzony przed Piłata. Chrystus musiał przedstawiać odrażający widok. Namiestnik rzymski widząc ten ludzki strzęp, niepodobny do człowieka, sądził być może, iż kara biczowania wreszcie nasyci żądzę odwetu i zemsty faryzeuszy. Piłat powiedział więc do nich: „Oto wyprowadzam Go do was na zewnątrz, abyście poznali, że ja nie znajduję w Nim żadnej winy. Jezus wyszedł na zewnątrz, w koronie cierniowej i płaszczu purpurowym". Piłat rzekł do nich: „Oto Człowiek". W tym momencie Jezus staje się uosobieniem całej ludzkości.
+Jezus ubiczowany, oblany krwią, w cierniowej koronie i płaszczu szkarłatnym, był przyprowadzony przed Piłata. Chrystus musiał przedstawiać odrażający widok. Namiestnik rzymski widząc ten ludzki strzęp, niepodobny do człowieka, sądził być może, iż kara biczowania wreszcie nasyci żądzę odwetu i zemsty faryzeuszy. Piłat powiedział więc do nich: „Oto wyprowadzam Go do was na zewnątrz, abyście poznali, że ja nie znajduję w Nim żadnej winy. Jezus wyszedł na zewnątrz, w koronie cierniowej i płaszczu purpurowym”. Piłat rzekł do nich: „Oto Człowiek”. W tym momencie Jezus staje się uosobieniem całej ludzkości.
 
-Padnijmy w tym momencie na kolana świadomi, iż słowa Piłata: „Oto Człowiek" objawiają nam Boga o najpiękniejszej ludzkiej twarzy. Odepchniętego przez ludzi przygarnijmy z zaufaniem i czułością; w postaci oszpeconej i niepodobnej do ludzi zobaczmy najpiękniejszego z ludzkich synów.
+Padnijmy w tym momencie na kolana świadomi, iż słowa Piłata: „Oto Człowiek” objawiają nam Boga o najpiękniejszej ludzkiej twarzy. Odepchniętego przez ludzi przygarnijmy z zaufaniem i czułością; w postaci oszpeconej i niepodobnej do ludzi zobaczmy najpiękniejszego z ludzkich synów.
 
 Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.
 
@@ -129,7 +129,7 @@ A gdy Go wyszydzili, zdjęli z Niego purpurę i włożyli na Niego własne Jego 
 
 To teraz, w najściślejszym tego słowa znaczeniu, rozpoczyna się prawdziwa Via Crucis — Droga Krzyżowa. Jezus idzie powoli, chwiejąc się pod ciężarem tej belki, ale i na skutek osłabienia poranionego ciała. Tradycja oznacza ten szlak trzema upadkami. Symbolizują one nieskończący się szereg kobiet i mężczyzn, powaloną na ziemię przez nędzę czy głód; wygłodniałe dzieci, wyczerpanych starców, osłabionych biedaków, z których życie wyssano do ostatniej kropli wszelką moc życia.
 
-Pewnego dnia usłyszeli wezwanie, które On — idąc przez galilejskie pola — skierował również do nich: „Jeśli kto chce iść za Mną, niech się zaprze samego siebie, niech co dnia bierze krzyż swój i niech Mnie naśladuje".
+Pewnego dnia usłyszeli wezwanie, które On — idąc przez galilejskie pola — skierował również do nich: „Jeśli kto chce iść za Mną, niech się zaprze samego siebie, niech co dnia bierze krzyż swój i niech Mnie naśladuje”.
 
 Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.
 
@@ -159,7 +159,7 @@ Kłaniamy Ci się Panie Jezu Chryste i błogosławimy Tobie, żeś przez krzyż 
 
 *Łk 23, 27-28*
 
-A szło za Nim mnóstwo ludu, także kobiet, które zawodziły i płakały nad Nim. Lecz Jezus zwrócił się do nich i rzekł: „Córki jerozolimskie, nie płaczcie nade Mną; płaczcie raczej nad sobą i nad waszymi dziećmi!"
+A szło za Nim mnóstwo ludu, także kobiet, które zawodziły i płakały nad Nim. Lecz Jezus zwrócił się do nich i rzekł: „Córki jerozolimskie, nie płaczcie nade Mną; płaczcie raczej nad sobą i nad waszymi dziećmi!”
 
 Jezus ledwie idzie, upada pod ciężarem krzyża, a mimo to nie narzeka, nie skupia się na sobie i swoim bólu, cierpieniu. Dostrzega tych, którzy idą z Nim.
 
@@ -179,9 +179,9 @@ Kłaniamy Ci się Panie Jezu Chryste i błogosławimy Tobie, żeś przez krzyż 
 
 *J 19, 17-22; Łk 23, 33-34*
 
-Zabrali zatem Jezusa. A On sam dźwigając krzyż wyszedł na miejsce zwane Miejscem Czaszki, które po hebrajsku nazywa się Golgota. Tam Go ukrzyżowano, a z Nim dwóch innych, z jednej i drugiej strony, pośrodku zaś Jezusa. Wypisał też Piłat tytuł winy i kazał go umieścić na krzyżu. A było napisane: „Jezus Nazarejczyk, Król Żydowski". Arcykapłani żydowscy mówili do Piłata: „Nie pisz: Król Żydowski, ale że On powiedział: Jestem Królem Żydowskim". Odparł Piłat: „Comnapisa, napisałem".
+Zabrali zatem Jezusa. A On sam dźwigając krzyż wyszedł na miejsce zwane Miejscem Czaszki, które po hebrajsku nazywa się Golgota. Tam Go ukrzyżowano, a z Nim dwóch innych, z jednej i drugiej strony, pośrodku zaś Jezusa. Wypisał też Piłat tytuł winy i kazał go umieścić na krzyżu. A było napisane: „Jezus Nazarejczyk, Król Żydowski”. Arcykapłani żydowscy mówili do Piłata: „Nie pisz: Król Żydowski, ale że On powiedział: Jestem Królem Żydowskim”. Odparł Piłat: „Comnapisa, napisałem”.
 
-Gdy przyszli na miejsce, zwane „Czaszką", ukrzyżowali tam Jego i złoczyńców, jednego po prawej, drugiego po lewej Jego stronie. Lecz Jezus mówił: „Ojcze, przebacz im, bo nie wiedzą, co czynią". Potem rozdzielili między siebie Jego szaty, rzucając losy.
+Gdy przyszli na miejsce, zwane „Czaszką”, ukrzyżowali tam Jego i złoczyńców, jednego po prawej, drugiego po lewej Jego stronie. Lecz Jezus mówił: „Ojcze, przebacz im, bo nie wiedzą, co czynią”. Potem rozdzielili między siebie Jego szaty, rzucając losy.
 
 Bądź uwielbiony Panie Jezu, bądź wywyższony na drzewie krzyża. Twoimi ramionami obejmujesz całą ludzkość, wszystkie nasze grzechy, każdego z nas, równiez tych, którzy Cię wyszydzają i naigrawają się. A Ty wstawiasz się ciągle za nami do Ojca i nas tłumaczysz, że nie wiemy co czynimy.
 
@@ -197,7 +197,7 @@ Kłaniamy Ci się Panie Jezu Chryste i błogosławimy Tobie, żeś przez krzyż 
 
 *Łk 23, 39-43*
 
-Jeden ze złoczyńców, których [tam] powieszono, urągał Mu: „Czy Ty nie jesteś Mesjaszem? Wybaw więc siebie i nas". Lecz drugi, karcąc go, rzekł: „Ty nawet Boga się nie boisz, chociaż tę samą karę ponosisz? My przecie — sprawiedliwie, odbieramy bowiem słuszną karę za nasze uczynki, ale On nic złego nie uczynił". I dodał: „Jezu, wspomnij na mnie, gdy przyjdziesz do swego królestwa". Jezus mu odpowiedział: „Zaprawdę, powiadam ci: Dziś ze Mną będziesz w raju".
+Jeden ze złoczyńców, których [tam] powieszono, urągał Mu: „Czy Ty nie jesteś Mesjaszem? Wybaw więc siebie i nas”. Lecz drugi, karcąc go, rzekł: „Ty nawet Boga się nie boisz, chociaż tę samą karę ponosisz? My przecie — sprawiedliwie, odbieramy bowiem słuszną karę za nasze uczynki, ale On nic złego nie uczynił”. I dodał: „Jezu, wspomnij na mnie, gdy przyjdziesz do swego królestwa”. Jezus mu odpowiedział: „Zaprawdę, powiadam ci: Dziś ze Mną będziesz w raju”.
 
 To jest jeden z tych fragmentów, w których szczególnie dostrzegam miłosierdzie Chrystusa. Zachwyca mnie bezinteresowna miłość Boga do nas. Ta miłość jest tak ogromna, że aż wręcz stając przed jej ogromem nie mam pojęcia, co powiedzieć. Bo żyjąc w tym świecie odkrywa się, że istnieje Wszechmogący Bóg, który kocha mnie nawet mimo moich upadków i grzechów, kocha mnie z tymi tajemnicami i zakamarkami duszy, które boję się odsłaniać przed ludźmi.
 
@@ -233,13 +233,13 @@ Kłaniamy Ci się Panie Jezu Chryste, i błogosławimy Tobie, żeś przez krzyż
 
 *Łk 23, 44-49*
 
-Było już około godziny szóstej i mrok ogarnął całą ziemię aż do godziny dziewiątej. Słońce się zaćmiło i zasłona przybytku rozdarła się przez środek. Wtedy Jezus zawołał donośnym głosem: „Ojcze, w Twoje ręce powierzam ducha mojego". Po tych słowach wyzionął ducha. Na widok tego, co się działo, setnik oddał chwałę Bogu i mówił: „Istotnie, człowiek ten był sprawiedliwy". Wszystkie też tłumy, które zbiegły się na to widowisko, gdy zobaczyły, co się działo, wracały bijąc się w piersi.
+Było już około godziny szóstej i mrok ogarnął całą ziemię aż do godziny dziewiątej. Słońce się zaćmiło i zasłona przybytku rozdarła się przez środek. Wtedy Jezus zawołał donośnym głosem: „Ojcze, w Twoje ręce powierzam ducha mojego”. Po tych słowach wyzionął ducha. Na widok tego, co się działo, setnik oddał chwałę Bogu i mówił: „Istotnie, człowiek ten był sprawiedliwy”. Wszystkie też tłumy, które zbiegły się na to widowisko, gdy zobaczyły, co się działo, wracały bijąc się w piersi.
 
-„Ojcze, w Twoje ręce powierzam ducha mojego" (Łk 23, 46). Według św. Łukasza te właśnie słowa były ostatnimi, podczas ziemskiego życia Jezusa. Zbawiciel umarł z modlitwą na ustach — o godzinie dziewiątej, czyli około godziny trzeciej po południu. Jezus umarł dla Ojca, umierał za nas i powrócił do Ojca wypełniwszy Jego wolę.
+„Ojcze, w Twoje ręce powierzam ducha mojego” (Łk 23, 46). Według św. Łukasza te właśnie słowa były ostatnimi, podczas ziemskiego życia Jezusa. Zbawiciel umarł z modlitwą na ustach — o godzinie dziewiątej, czyli około godziny trzeciej po południu. Jezus umarł dla Ojca, umierał za nas i powrócił do Ojca wypełniwszy Jego wolę.
 
 Śmierć Pana Jezusa na krzyżu jest najdoskonalszą ofiarą złożoną Bogu za grzechy ludzkości. Czekały na nią wieki. Niezliczone ofiary składane dotąd przez ludzi nie zdołały przebłagać Boga za nieskończoną zniewagę Jego majestatu. Mógł tego dokonać tylko Chrystus Pan, Bóg i Człowiek w jednej Osobie, który złożył taką ofiarę na ołtarzu krzyża. Stał się Barankiem Bożym, który gładzi grzechy świata. Krzyż był ołtarzem ofiarnym, a ofiarą sam Chrystus, Jego umęczone Ciało i przelana za nas Krew.
 
-I na koniec modlitwa, którą święty Boży Jan Paweł II zapisał w swoim testamencie: „Męko Chrystusowa, pokrzepiaj mnie. O dobry Jezu, wysłuchaj mnie, w ranach Twoich ukryj mnie, nie dopuść mi odpaść od siebie, od wroga złośliwego obroń mnie. W godzinę śmierci mojej wezwij mnie. I każ mi przyjść do siebie, abym z świętymi Twymi chwalił Cię, na wieki wieków. Amen."
+I na koniec modlitwa, którą święty Boży Jan Paweł II zapisał w swoim testamencie: „Męko Chrystusowa, pokrzepiaj mnie. O dobry Jezu, wysłuchaj mnie, w ranach Twoich ukryj mnie, nie dopuść mi odpaść od siebie, od wroga złośliwego obroń mnie. W godzinę śmierci mojej wezwij mnie. I każ mi przyjść do siebie, abym z świętymi Twymi chwalił Cię, na wieki wieków. Amen.”
 
 Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.
 

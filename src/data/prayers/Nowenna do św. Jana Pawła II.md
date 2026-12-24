@@ -29,7 +29,7 @@ Pomóż, proszę, wszystkim chrześcijanom tego pokolenia wypłynąć na głębi
 
 ## Dzień 3
 
-Boże i Ojcze, Twój Syn umiłował nas do końca i pozostał z nami. Eucharystia jest bramą nieba, które otwiera się na ziemi. Niech „Amen", które wypowiadają wierni wobec Ciała i Krwi Pańskiej, usposobi ich do czujnej i pokornej służby braciom potrzebującym.
+Boże i Ojcze, Twój Syn umiłował nas do końca i pozostał z nami. Eucharystia jest bramą nieba, które otwiera się na ziemi. Niech „Amen”, które wypowiadają wierni wobec Ciała i Krwi Pańskiej, usposobi ich do czujnej i pokornej służby braciom potrzebującym.
 
 Bądź uwielbiony świetlanym przykładem tej miłości ukazanym przez Świętego Papieża Jana Pawła II, a skoro w Eucharystii wyraża się i wzmacnia komunia z Kościołem zbawionych w niebie, za jego pośrednictwem daj mi łaskę…, o którą z ufnością Cię błagam.
 
@@ -59,7 +59,7 @@ Powierzam Ci moją rodzinę i wszystkie domowe ogniska, niech trwa w nich modlit
 
 ## Dzień 6
 
-Boże i Ojcze, niezmierzona Twoja łaskawość dała nam w osobie Słowiańskiego Papieża wielkiego orędownika naszej Ojczyzny, Polski. Jego wołanie spod Giewontu: „Sursum corda! W górę serca!" wciąż przypomina o potrzebie wierności Krzyżowi Chrystusa.
+Boże i Ojcze, niezmierzona Twoja łaskawość dała nam w osobie Słowiańskiego Papieża wielkiego orędownika naszej Ojczyzny, Polski. Jego wołanie spod Giewontu: „Sursum corda! W górę serca!” wciąż przypomina o potrzebie wierności Krzyżowi Chrystusa.
 
 Ufnie zwracam się do Ciebie, abyś poprzez wyniesienie do chwały ołtarzy Papieża Jana Pawła II utwierdził nasz Naród w chrześcijańskim optymizmie, a mnie udzielił łaski…, o którą z pokorą Cię błagam.
 
@@ -89,7 +89,7 @@ W imię tej Miłości, która zdolna była podjąć cierpienie bez winy, przedst
 
 ## Dzień 9
 
-Boże i Ojcze, Maryja, Matka Twego Syna, słyszy naszą modlitwę i zawierzenie: „Orędowniczko nasza, one miłosierne oczy Twoje na nas zwróć, a Jezusa, błogosławiony owoc żywota Twojego po tym wygnaniu nam okaż. O, łaskawa, o litościwa, o słodka Panno Maryjo!".
+Boże i Ojcze, Maryja, Matka Twego Syna, słyszy naszą modlitwę i zawierzenie: „Orędowniczko nasza, one miłosierne oczy Twoje na nas zwróć, a Jezusa, błogosławiony owoc żywota Twojego po tym wygnaniu nam okaż. O, łaskawa, o litościwa, o słodka Panno Maryjo!”.
 
 Niech będą Ci dzięki za Świętego Papieża Jana Pawła II, całkowicie oddanego Maryi, wiernie i do końca pełniącego misję, którą mu zlecił Zmartwychwstały, przyjmij owoce jego życia i posługi, uczyń go patronem naszej Ojczyzny, a mnie za jego wstawiennictwem wesprzyj swoją łaską…, o którą Cię błagam.
 
