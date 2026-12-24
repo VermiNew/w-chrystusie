@@ -10,7 +10,7 @@ W niedzielę **28 listopada** rozpoczynamy **Adwent** i nowy rok liturgiczny. Cz
 
 ## Na adwentową drogę
 
-- **Roraty** — Msza o świcie z lampionem, w dni powszednie Adwentu;
+- **Roraty**: Msza o świcie z lampionem, w dni powszednie Adwentu;
 - [Liturgia Godzin](/liturgia-godzin): Jutrznia rano i Nieszpory wieczorem;
 - spowiedź przed świętami, najlepiej nie w ostatniej chwili;
 - uczynek miłosierdzia, na przykład paczka dla potrzebujących albo odwiedziny u kogoś samotnego.
