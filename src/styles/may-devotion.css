@@ -57,7 +57,7 @@
 .devotion-image {
   margin: 3rem 0 1rem;
   text-align: center;
-  animation: devotion-image-fade 1.6s ease 0.3s both;
+  animation: devotion-image-fade 0.5s ease backwards;
 }
 
 .devotion-image img {
@@ -92,14 +92,8 @@
   color: var(--color-primary);
 }
 
+/* The picture fades in once it has loaded; it does not move */
 @keyframes devotion-image-fade {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; }
 }
 
