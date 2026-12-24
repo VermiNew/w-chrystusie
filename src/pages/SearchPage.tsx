@@ -10,6 +10,7 @@ import { loadScriptureBook, scriptureBookSlugs } from '../data/scriptureBookLoad
 import { normalizeSearchText } from '../data/searchText'
 import { pluralPl } from '../data/plural'
 import { addSearchHistory, clearSearchHistory, readSearchHistory, removeSearchHistory } from '../data/searchHistory'
+import { announcementPath, prayerPath, songPath } from '../data/entryPaths'
 
 type ResultType = 'prayer' | 'song' | 'psalm' | 'scripture' | 'announcement'
 type SearchSection = 'all' | ResultType
@@ -68,13 +69,12 @@ function createSearchDocument({ titleSearchable = true, rawContent, ...input }: 
   }
 }
 
-const encodeRouteId = (routeId: string) => encodeURIComponent(routeId)
 
 const searchIndex: SearchDocument[] = [
   ...prayers.map((prayer) => createSearchDocument({
     type: 'prayer',
     key: `prayer-${prayer.id}`,
-    href: `/modlitwy/${encodeRouteId(prayer.id)}`,
+    href: prayerPath(prayer.id),
     title: prayer.title,
     category: prayer.category,
     rawContent: prayer.body,
@@ -82,7 +82,7 @@ const searchIndex: SearchDocument[] = [
   ...songs.map((song) => createSearchDocument({
     type: 'song',
     key: `song-${song.id}`,
-    href: `/spiewnik/${encodeRouteId(song.id)}`,
+    href: songPath(song.id),
     title: song.title,
     category: song.category,
     rawContent: song.body,
@@ -98,7 +98,7 @@ const searchIndex: SearchDocument[] = [
   ...announcements.map((announcement) => createSearchDocument({
     type: 'announcement',
     key: `announcement-${announcement.id}`,
-    href: `/ogloszenia/${encodeRouteId(announcement.id)}`,
+    href: announcementPath(announcement.id),
     title: announcement.title,
     category: announcement.category,
     rawContent: announcement.body,

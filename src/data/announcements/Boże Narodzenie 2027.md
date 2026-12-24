@@ -11,13 +11,13 @@ W piątek **24 grudnia** zasiądziemy do **wieczerzy wigilijnej**, a w sobotę *
 ## W domu
 
 - przed wieczerzą przeczytajcie Ewangelię o narodzeniu Jezusa (Łk 2,1-14);
-- skorzystajcie z modlitwy [Wieczór wigilijny w rodzinie](/modlitwy/Wiecz%C3%B3r%20wigilijny%20w%20rodzinie);
+- skorzystajcie z modlitwy [Wieczór wigilijny w rodzinie](/modlitwy/wieczor-wigilijny-w-rodzinie);
 - przełamcie się opłatkiem i przebaczcie sobie nawzajem.
 
 ## Kolędy
 
-- [Bóg się rodzi, moc truchleje](/spiewnik/B%C3%B3g%20si%C4%99%20rodzi%2C%20moc%20truchleje)
-- [Nie było miejsca dla Ciebie](/spiewnik/Nie%20by%C5%82o%20miejsca%20dla%20Ciebie)
-- [Pójdźmy, pójdźmy, aż do Betlejem](/spiewnik/P%C3%B3jd%C5%BAmy%2C%20p%C3%B3jd%C5%BAmy%2C%20a%C5%BC%20do%20Betlejem)
+- [Bóg się rodzi, moc truchleje](/spiewnik/bog-sie-rodzi-moc-truchleje)
+- [Nie było miejsca dla Ciebie](/spiewnik/nie-bylo-miejsca-dla-ciebie)
+- [Pójdźmy, pójdźmy, aż do Betlejem](/spiewnik/pojdzmy-pojdzmy-az-do-betlejem)
 
 Słowo stało się Ciałem i zamieszkało między nami. Radosnych świąt!

@@ -22,7 +22,7 @@ To dobra okazja, aby zapytać:
 
 W aplikacji znajdziesz modlitwy pomocne w przeżyciu tego dnia:
 
-- [Modlitwa codzienna do Matki Bożej Szkaplerznej](/modlitwy/Modlitwa%20codzienna%20do%20Matki%20Bo%C5%BCej%20Szkaplerznej)
-- [Litania do Matki Boskiej Szkaplerznej](/modlitwy/Litania%20do%20Matki%20Boskiej%20Szkaplerznej)
+- [Modlitwa codzienna do Matki Bożej Szkaplerznej](/modlitwy/modlitwa-codzienna-do-matki-bozej-szkaplerznej)
+- [Litania do Matki Boskiej Szkaplerznej](/modlitwy/litania-do-matki-boskiej-szkaplerznej)
 
 Maryjo, prowadź nas do Twojego Syna i ucz wiernie odpowiadać na Jego miłość.

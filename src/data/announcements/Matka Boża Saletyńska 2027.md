@@ -17,4 +17,4 @@ Z tego objawienia wyrosło zgromadzenie **Misjonarzy Saletynów**, którzy posł
 - szacunek dla imienia Bożego;
 - pojednanie z Bogiem i ludźmi.
 
-Pomódl się dziś słowami: [Pod Twoją obronę](/modlitwy/Pod%20Twoj%C4%85%20Obron%C4%99) — i powierz Maryi Pojednawczyni grzeszników tych, którzy odeszli od Boga.
+Pomódl się dziś słowami: [Pod Twoją obronę](/modlitwy/pod-twoja-obrone) — i powierz Maryi Pojednawczyni grzeszników tych, którzy odeszli od Boga.

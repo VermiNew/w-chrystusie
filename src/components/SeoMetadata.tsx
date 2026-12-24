@@ -4,6 +4,8 @@ import { announcements } from '../data/announcements'
 import type { ContentCatalogEntry } from '../data/contentCatalog'
 import { scriptureBooksBySlug, scriptureCatalog } from '../data/scriptureCatalog'
 import { pluralPl } from '../data/plural'
+import { announcementPath, findByRouteKey } from '../data/entryPaths'
+import { toSlug } from '../data/slug'
 
 const SITE_NAME = 'W Chrystusie'
 const AVAILABLE_BOOK_COUNT = scriptureCatalog.filter((book) => book.isAvailable).length
@@ -165,13 +167,13 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
     if (!route.entries) return { ...staticRoutes[route.listPath], canonicalPath: pathname }
 
     const routeId = decodeRouteId(pathname.slice(route.prefix.length))
-    const entry = route.entries.find((item) => item.id === routeId)
+    const entry = findByRouteKey(route.entries, routeId)
     if (!entry) return null
 
     return {
       title: createDetailTitle(entry.title, route.titleSuffix),
       description: createDescription(entry.title, entry.excerpt, route.contentType),
-      canonicalPath: `${route.prefix}${encodeURIComponent(entry.id)}`,
+      canonicalPath: `${route.prefix}${toSlug(entry.id)}`,
       type: 'article',
       section: entry.category ?? route.section,
     }
@@ -225,13 +227,13 @@ function findDetailMetadata(pathname: string, catalogs: ContentCatalogs | null):
 
   if (pathname.startsWith('/ogloszenia/')) {
     const routeId = decodeRouteId(pathname.slice('/ogloszenia/'.length))
-    const announcement = announcements.find((item) => item.id === routeId)
+    const announcement = findByRouteKey(announcements, routeId)
     if (!announcement) return null
 
     return {
       title: `${announcement.title} | ${SITE_NAME}`,
       description: createDescription(announcement.title, announcement.body, 'Ogłoszenie'),
-      canonicalPath: `/ogloszenia/${encodeURIComponent(announcement.id)}`,
+      canonicalPath: announcementPath(announcement.id),
       type: 'article',
       publishedAt: announcement.date,
       section: announcement.category,

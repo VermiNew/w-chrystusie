@@ -4,6 +4,8 @@ import { useParams, Link, Navigate } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
 import { announcements, isPastAnnouncement, unreadCandidateIds, type Announcement } from '../data/announcements'
 import { markAsRead, markAsUnread, useIsRead, useUnreadCount } from '../data/useReadAnnouncements'
+import { announcementPath, findByRouteKey } from '../data/entryPaths'
+import { toSlug } from '../data/slug'
 
 function formatDate(dateStr: string): string {
   const date = new Date(dateStr)
@@ -14,14 +16,16 @@ function formatDate(dateStr: string): string {
   })
 }
 
-function AnnouncementDetail({ id }: { id: string }) {
-  const announcement = announcements.find((a) => a.id === id)
+function AnnouncementDetail({ routeKey }: { routeKey: string }) {
+  const announcement = findByRouteKey(announcements, routeKey)
 
   useEffect(() => {
-    if (announcement) markAsRead(id)
-  }, [id, announcement])
+    if (announcement) markAsRead(announcement.id)
+  }, [announcement])
 
   if (!announcement) return <Navigate to="/ogloszenia" replace />
+  // An old address (the file name) moves to the readable one
+  if (routeKey !== toSlug(announcement.id)) return <Navigate to={announcementPath(announcement.id)} replace />
 
   return (
     <div className="page">
@@ -156,6 +160,6 @@ function AnnouncementList() {
 
 export default function AnnouncementsPage() {
   const { id } = useParams()
-  if (id) return <AnnouncementDetail id={id} />
+  if (id) return <AnnouncementDetail routeKey={id} />
   return <AnnouncementList />
 }

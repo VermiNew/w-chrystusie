@@ -14,8 +14,8 @@ W tym roku **Uroczystość Najświętszego Serca Pana Jezusa** przypada w piąte
 
 ## W aplikacji
 
-- [Litania do Najświętszego Serca Pana Jezusa](/modlitwy/Litania%20do%20Naj%C5%9Bwi%C4%99tszego%20Serca%20Pana%20Jezusa)
-- [Dwanaście obietnic Najświętszego Serca Pana Jezusa](/modlitwy/Dwana%C5%9Bcie%20obietnic%20Naj%C5%9Bwi%C4%99tszego%20Serca%20Pana%20Jezusa)
-- [Akt poświęcenia rodzaju ludzkiego Najświętszemu Sercu Pana Jezusa](/modlitwy/Akt%20po%C5%9Bwi%C4%99cenia%20rodzaju%20ludzkiego%20Naj%C5%9Bwi%C4%99tszemu%20Sercu%20Pana%20Jezusa)
+- [Litania do Najświętszego Serca Pana Jezusa](/modlitwy/litania-do-najswietszego-serca-pana-jezusa)
+- [Dwanaście obietnic Najświętszego Serca Pana Jezusa](/modlitwy/dwanascie-obietnic-najswietszego-serca-pana-jezusa)
+- [Akt poświęcenia rodzaju ludzkiego Najświętszemu Sercu Pana Jezusa](/modlitwy/akt-poswiecenia-rodzaju-ludzkiego-najswietszemu-sercu-pana-jezusa)
 
 Jezu cichy i pokornego Serca, uczyń serca nasze według Serca Twego.

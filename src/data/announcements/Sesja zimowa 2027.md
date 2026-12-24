@@ -11,7 +11,7 @@ Zbliża się **zimowa sesja**. Nauka, kolokwia i egzaminy potrafią zabrać sen 
 ## Kilka prostych rad
 
 - zacznij dzień od krótkiej modlitwy — choćby jednego „Ojcze nasz”;
-- przed nauką poproś Ducha Świętego o światło: [Przed nauką religii](/modlitwy/Przed%20nauk%C4%85%20religii) albo [Modlitwa o siedem darów Ducha Świętego](/modlitwy/Modlitwa%20o%20siedem%20dar%C3%B3w%20Ducha%20%C5%9Awi%C4%99tego);
+- przed nauką poproś Ducha Świętego o światło: [Przed nauką religii](/modlitwy/przed-nauka-religii) albo [Modlitwa o siedem darów Ducha Świętego](/modlitwy/modlitwa-o-siedem-darow-ducha-swietego);
 - nie rezygnuj z niedzielnej Mszy — to nie strata czasu, lecz odpoczynek dla serca;
 - śpij! Zmęczony umysł uczy się gorzej;
 - po egzaminie podziękuj — niezależnie od wyniku.

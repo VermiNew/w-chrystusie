@@ -12,7 +12,7 @@ Jest patronem rodzin, ojców, pracujących i dobrej śmierci. Warto powierzyć m
 
 ## Pomoc w modlitwie
 
-- [Litania do Świętego Józefa](/modlitwy/Litania%20do%20%C5%9Awi%C4%99tego%20J%C3%B3zefa)
-- [Koronka na cześć św. Józefa](/modlitwy/Koronka%20na%20cze%C5%9B%C4%87%20%C5%9Bw.%20J%C3%B3zefa)
+- [Litania do Świętego Józefa](/modlitwy/litania-do-swietego-jozefa)
+- [Koronka na cześć św. Józefa](/modlitwy/koronka-na-czesc-sw-jozefa)
 
 > Idźcie do Józefa! (Rdz 41,55)

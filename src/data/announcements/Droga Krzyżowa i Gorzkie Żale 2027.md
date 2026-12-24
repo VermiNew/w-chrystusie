@@ -15,9 +15,9 @@ Jeśli nie możesz być w kościele, przejdź Drogę Krzyżową w domu albo w dr
 
 ## Teksty w aplikacji
 
-- [Gorzkie żale — całość](/modlitwy/Gorzkie%20%C5%BCale%20-%20Ca%C5%82o%C5%9B%C4%87)
-- [Droga Krzyżowa dla młodzieży](/modlitwy/Droga%20Krzy%C5%BCowa%20dla%20m%C5%82odzie%C5%BCy)
-- [Biblijna Droga Krzyżowa](/modlitwy/Biblijna%20Droga%20Krzy%C5%BCowa)
-- [Droga Krzyżowa — kard. Ratzinger](/modlitwy/Droga%20Krzy%C5%BCowa%20%E2%80%94%20kard.%20Ratzinger)
+- [Gorzkie żale — całość](/modlitwy/gorzkie-zale-calosc)
+- [Droga Krzyżowa dla młodzieży](/modlitwy/droga-krzyzowa-dla-mlodziezy)
+- [Biblijna Droga Krzyżowa](/modlitwy/biblijna-droga-krzyzowa)
+- [Droga Krzyżowa — kard. Ratzinger](/modlitwy/droga-krzyzowa-kard-ratzinger)
 
-Pieśń: [Krzyżu Chrystusa, bądźże pochwalony](/spiewnik/Krzy%C5%BCu%20Chrystusa%2C%20b%C4%85d%C5%BA%C5%BCe%20pochwalony)
+Pieśń: [Krzyżu Chrystusa, bądźże pochwalony](/spiewnik/krzyzu-chrystusa-badzze-pochwalony)
