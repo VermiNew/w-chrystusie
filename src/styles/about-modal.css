@@ -342,7 +342,6 @@
 
 .about-button:hover:not(:disabled) {
   border-color: var(--color-primary);
-  transform: translateY(-1px);
 }
 
 .about-button:focus-visible {
@@ -548,7 +547,6 @@
 .about-license {
   font-weight: 600;
 }
-
 
 /* Touch screens: a grab handle hints that the dialog can be dragged down to close. */
 @media (pointer: coarse) {

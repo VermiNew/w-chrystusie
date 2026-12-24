@@ -471,7 +471,6 @@
 
 .content-sibling-nav a:hover {
   border-color: var(--color-primary);
-  transform: translateY(-1px);
 }
 
 .content-sibling-nav a:focus-visible {

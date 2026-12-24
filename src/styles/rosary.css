@@ -471,7 +471,6 @@
 @media (hover: hover) {
   .optional-rosary-ending-complete:hover {
     box-shadow: 0 5px 18px rgba(var(--color-header-bg-rgb), 0.24);
-    transform: translateY(-1px);
   }
 }
 
@@ -509,7 +508,6 @@
   margin: 0.75rem auto 0;
   letter-spacing: 0.03em;
 }
-
 
 /* Several optional endings can be chosen; they are prayed in the listed order. */
 .rosary-optional-endings {

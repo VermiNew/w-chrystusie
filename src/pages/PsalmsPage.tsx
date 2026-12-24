@@ -48,9 +48,9 @@ function PsalmReader({ psalm }: { psalm: Psalm }) {
       />
 
       <header className="psalm-reader-header">
-        <p className="psalms-eyebrow">Księga Psalmów · przekład Jakuba Wujka</p>
         <h1>{psalm.title}</h1>
-        {psalm.summary && <p>{psalm.summary}</p>}
+        <p className="psalm-reader-meta">Księga Psalmów · przekład ks. Jakuba Wujka</p>
+        {psalm.summary && <p className="psalm-reader-summary">{psalm.summary}</p>}
       </header>
 
       <div className="psalm-verses">

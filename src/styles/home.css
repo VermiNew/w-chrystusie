@@ -6,7 +6,8 @@
 }
 
 .home-heading {
-  padding: 0.5rem 0.25rem 1.25rem;
+  /* No side padding: the title starts on the same line as on every other page */
+  padding: 0.5rem 0 1.25rem;
 }
 
 .home-date {
@@ -275,7 +276,6 @@
 .chapter-grid .chapter-button:nth-child(6) { animation-delay: 0.12s; }
 .chapter-grid .chapter-button:nth-child(n+7) { animation-delay: 0.14s; }
 
-
 .liturgy-today {
   width: min(100%, 52rem);
   margin: 0.75rem auto 0;
@@ -376,7 +376,6 @@
   color: var(--color-text);
   font-weight: 600;
 }
-
 
 [data-theme='sepia'] .liturgy-color--white {
   background: #ffffff;
