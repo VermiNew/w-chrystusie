@@ -21,7 +21,7 @@ Duchowa Adopcja polega na codziennym odmawianiu jednej **modlitwy** oraz jednej 
 
 ## Modlitwa codzienna
 
-Treść modlitwy znajdziesz tutaj: [Duchowa adopcja dziecka poczętego — codzienna modlitwa](/modlitwy/Duchowa%20adopcja%20dziecka%20pocz%C4%99tego%20-%20codzienna%20modlitwa)
+Treść modlitwy znajdziesz tutaj: [Duchowa adopcja dziecka poczętego — codzienna modlitwa](/modlitwy/duchowa-adopcja-dziecka-poczetego-codzienna-modlitwa)
 
 ## Więcej informacji
 

@@ -18,6 +18,7 @@ import {
 } from '../data/breviary'
 import { getLiturgicalDay } from '../data/liturgicalCalendar'
 import { loadScriptureBook } from '../data/scriptureBookLoaders'
+import { prayerPath, songPath } from '../data/entryPaths'
 
 const HOURS: HourId[] = ['invitatory', 'readings', 'lauds', 'daytime', 'vespers', 'compline']
 const BREVIARZ_URL = 'https://brewiarz.pl/'
@@ -243,7 +244,7 @@ function HourView({ hour, context }: { hour: HourId; context: DayContext }) {
           <Section title="Hymn Ciebie, Boże, chwalimy">
             <p className="brev-note">
               W niedziele (poza Wielkim Postem) i uroczystości śpiewa się hymn{' '}
-              <Link to={`/spiewnik/${encodeURIComponent('Te Deum – Ciebie Boga wysławiamy')}`}>Te Deum — Ciebie Boga wysławiamy</Link>.
+              <Link to={songPath('Te Deum – Ciebie Boga wysławiamy')}>Te Deum — Ciebie Boga wysławiamy</Link>.
             </p>
           </Section>
         )}
@@ -277,7 +278,7 @@ function HourView({ hour, context }: { hour: HourId; context: DayContext }) {
         <Section title="Rachunek sumienia">
           <p className="brev-note">
             Chwila ciszy: przejrzyj miniony dzień, podziękuj Bogu za dobro i przeproś za grzechy —
-            np. słowami <Link to={`/modlitwy/${encodeURIComponent('Akt Wiary, Nadziei, Miłości i Żalu')}`}>aktu żalu</Link>.
+            np. słowami <Link to={prayerPath('Akt Wiary, Nadziei, Miłości i Żalu')}>aktu żalu</Link>.
           </p>
         </Section>
         <Hymn />

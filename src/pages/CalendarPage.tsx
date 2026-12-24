@@ -12,6 +12,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { colorNames, getLiturgicalDay, type LiturgicalDay } from '../data/liturgicalCalendar'
 import type { ContentCatalogEntry } from '../data/contentCatalog'
 import { textsForDay } from '../data/dayTexts'
+import { prayerPath, songPath } from '../data/entryPaths'
 
 const WEEKDAY_LABELS = ['Pn', 'Wt', 'Śr', 'Cz', 'Pt', 'So', 'Nd']
 
@@ -206,7 +207,7 @@ export default function CalendarPage() {
           <ul>
             {dayTexts.map((text) => (
               <li key={`${text.kind}-${text.id}`}>
-                <Link to={`/${text.kind === 'prayer' ? 'modlitwy' : 'spiewnik'}/${encodeURIComponent(text.id)}`}>
+                <Link to={text.kind === 'prayer' ? prayerPath(text.id) : songPath(text.id)}>
                   {text.kind === 'prayer'
                     ? <LuBookOpen aria-hidden="true" />
                     : <LuMusic aria-hidden="true" />}

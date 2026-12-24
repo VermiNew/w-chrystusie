@@ -14,5 +14,5 @@ W polskiej tradycji to święto **Matki Bożej Zielnej**: przynosimy do kościo�
 
 Tego dnia do Częstochowy docierają też liczne **piesze pielgrzymki** — także z naszego regionu. Jeśli nie możesz iść, możesz pielgrzymować „duchowo”, łącząc się w modlitwie z pielgrzymami.
 
-- [Nowenna do Matki Bożej Wniebowziętej](/modlitwy/Nowenna%20do%20Matki%20Bo%C5%BCej%20Wniebowzi%C4%99tej)
-- [Litania Loretańska do Najświętszej Maryi Panny](/modlitwy/Litania%20Loreta%C5%84ska%20do%20Naj%C5%9Bwi%C4%99tszej%20Maryi%20Panny)
+- [Nowenna do Matki Bożej Wniebowziętej](/modlitwy/nowenna-do-matki-bozej-wniebowzietej)
+- [Litania Loretańska do Najświętszej Maryi Panny](/modlitwy/litania-loretanska-do-najswietszej-maryi-panny)

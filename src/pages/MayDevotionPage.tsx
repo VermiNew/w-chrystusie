@@ -4,6 +4,7 @@ import Markdown from 'react-markdown'
 import { parseMarkdown } from '../data/markdown'
 // Only this one song is needed here — importing the whole songbook would add ~290 KB to the page.
 import songRaw from '../data/songs/Najpiękniejszy Miesiąc Maj.md?raw'
+import { songPath } from '../data/entryPaths'
 
 // Full-quality original of the May picture, for printing or saving
 const MAY_IMAGE_FULL = '/pictures/NMP_PIC_MAJ_0.png'
@@ -65,7 +66,7 @@ export default function MayDevotionPage() {
           <div className="song-text" lang="pl">
             <Markdown>{song.body}</Markdown>
           </div>
-          <Link to={`/spiewnik/${encodeURIComponent(song.id)}`} className="source-link">
+          <Link to={songPath(song.id)} className="source-link">
             Otwórz w śpiewniku
           </Link>
         </section>

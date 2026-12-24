@@ -16,4 +16,4 @@ Roraty uczą czuwania. Ciemny kościół rozjaśniany światłem świec przypomi
 - przyjdź kilka minut wcześniej i pomódl się w ciszy;
 - powierz Maryi swoje plany i swoje oczekiwania.
 
-Pieśń: [Zdrowaś Maryjo Bogarodzico](/spiewnik/Zdrowa%C5%9B%20Maryjo%20Bogarodzico)
+Pieśń: [Zdrowaś Maryjo Bogarodzico](/spiewnik/zdrowas-maryjo-bogarodzico)

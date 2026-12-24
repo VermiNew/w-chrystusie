@@ -14,8 +14,8 @@ W poniedziałek **1 listopada** obchodzimy **Uroczystość Wszystkich Świętych
 
 Od **1 do 8 listopada** można codziennie uzyskać **odpust zupełny** dla dusz w czyśćcu, nawiedzając cmentarz i modląc się za zmarłych (pod zwykłymi warunkami: spowiedź, Komunia, modlitwa w intencjach Ojca Świętego, wolność od przywiązania do grzechu).
 
-- [Litania za zmarłych](/modlitwy/Litania%20za%20zmar%C5%82ych)
-- [Akt miłosierdzia za dusze w czyśćcu cierpiące](/modlitwy/Akt%20mi%C5%82osierdzia%20za%20dusze%20w%20czy%C5%9B%C4%87cu%20cierpi%C4%85ce)
-- [Modlitwa za zmarłych rodziców](/modlitwy/Modlitwa%20za%20zmar%C5%82ych%20rodzic%C3%B3w)
+- [Litania za zmarłych](/modlitwy/litania-za-zmarlych)
+- [Akt miłosierdzia za dusze w czyśćcu cierpiące](/modlitwy/akt-milosierdzia-za-dusze-w-czysccu-cierpiace)
+- [Modlitwa za zmarłych rodziców](/modlitwy/modlitwa-za-zmarlych-rodzicow)
 
 Wieczny odpoczynek racz im dać, Panie.

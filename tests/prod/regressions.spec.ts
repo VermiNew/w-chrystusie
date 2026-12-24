@@ -59,7 +59,7 @@ test('aplikacja działa przy zablokowanej pamięci przeglądarki', async ({ brow
   const errors: string[] = []
   page.on('pageerror', (error) => errors.push(error.message))
 
-  for (const route of ['/', '/modlitwy/Akt%20ca%C5%82kowitego%20oddania%20Jezusowi', '/pismo-swiete/jana/3', '/rozaniec', '/szukaj']) {
+  for (const route of ['/', '/modlitwy/akt-calkowitego-oddania-jezusowi', '/pismo-swiete/jana/3', '/rozaniec', '/szukaj']) {
     await page.goto(route)
     await expect(page.locator('h1').first(), route).not.toHaveText(/^(Ups|)$/)
   }

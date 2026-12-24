@@ -17,8 +17,8 @@ Najpiękniejszym przygotowaniem do świąt jest **czyste serce**. W ostatnich dn
 
 ## Pomoc
 
-- [Przygotowanie do spowiedzi](/modlitwy/Przygotowanie%20do%20spowiedzi)
-- [Warunki dobrej spowiedzi](/modlitwy/Warunki%20dobrej%20spowiedzi)
-- [Jak spokojnie przygotować się do spowiedzi?](/ogloszenia/Jak%20przygotowa%C4%87%20si%C4%99%20do%20spowiedzi)
+- [Przygotowanie do spowiedzi](/modlitwy/przygotowanie-do-spowiedzi)
+- [Warunki dobrej spowiedzi](/modlitwy/warunki-dobrej-spowiedzi)
+- [Jak spokojnie przygotować się do spowiedzi?](/ogloszenia/jak-przygotowac-sie-do-spowiedzi)
 
 > Bóg nie męczy się przebaczaniem. To my czasem męczymy się proszeniem o przebaczenie. — papież Franciszek

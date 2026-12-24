@@ -20,7 +20,7 @@ Modlitwa nie zastępuje ostrożności. Pomaga natomiast powierzyć Bogu siebie, 
 
 ## Modlitwy dla podróżujących
 
-- [Modlitwa kierowcy](/modlitwy/Modlitwa%20kierowcy)
-- [Litania do św. Krzysztofa](/modlitwy/Litania%20do%20%C5%9Bw.%20Krzysztofa)
+- [Modlitwa kierowcy](/modlitwy/modlitwa-kierowcy)
+- [Litania do św. Krzysztofa](/modlitwy/litania-do-sw-krzysztofa)
 
 Niech każda podróż prowadzi bezpiecznie do celu, a wzajemny szacunek towarzyszy nam na każdej drodze.

@@ -13,7 +13,7 @@
 import { LuArrowLeft, LuChevronDown, LuChevronLeft, LuChevronRight, LuClock, LuCopyright, LuFlag, LuTrash2, LuX } from 'react-icons/lu'
 import { StarFilledIcon } from './AppIcons'
 import { useMemo, useEffect, useState, type CSSProperties, type ReactNode } from 'react'
-import { useLocation, useParams, Link } from 'react-router-dom'
+import { useLocation, useParams, Link, Navigate } from 'react-router-dom'
 import Markdown from 'react-markdown'
 import type { MarkdownEntry } from '../data/markdown'
 import type { ContentCatalogEntry } from '../data/contentCatalog'
@@ -26,6 +26,8 @@ import { normalizeSearchText } from '../data/searchText'
 import { pluralPl } from '../data/plural'
 import NotFoundPage from '../pages/NotFoundPage'
 import { readStorage, removeStorage, writeStorage } from '../data/storage'
+import { findByRouteKey } from '../data/entryPaths'
+import { toSlug } from '../data/slug'
 
 export interface ContentCollectionConfig {
   /** Light list of all entries (no full text). */
@@ -100,9 +102,7 @@ const decodeRouteId = (routeId: string) => {
   }
 }
 
-const encodeRouteId = (routeId: string) => encodeURIComponent(routeId)
-
-const getSelectedId = (routeId: string | undefined, pathname: string, basePath: string) => {
+const getRouteKey = (routeId: string | undefined, pathname: string, basePath: string) => {
   if (routeId) return decodeRouteId(routeId)
   if (!pathname.startsWith(`${basePath}/`)) return null
 
@@ -140,8 +140,9 @@ export default function ContentCollectionPage({
   const [fullEntries, setFullEntries] = useState<readonly MarkdownEntry[] | null>(null)
   const [clearHistoryOpen, setClearHistoryOpen] = useState(false)
   const [returnCategory] = useState(() => readStorage(categoryKey, 'session'))
-  const selectedId = getSelectedId(id, location.pathname, basePath)
-  const selected = selectedId ? items.find((item) => item.id === selectedId) ?? null : null
+  // The address part after the list path: a readable slug, or an old file-name address
+  const routeKey = getRouteKey(id, location.pathname, basePath)
+  const selected = routeKey ? findByRouteKey(items, routeKey) ?? null : null
   const { favoriteIds, recentIds, isFavorite, toggleFavorite, removeFavorite, clearRecent } = useContentLibrary(kind, selected?.id)
   const favoriteItems = favoriteIds
     .map((favoriteId) => items.find((item) => item.id === favoriteId))
@@ -155,7 +156,7 @@ export default function ContentCollectionPage({
     item.category && categoryOrder.includes(item.category) ? item.category : fallbackCategory
   )
   const getCategoryAnchorId = (category: string) => `${anchorPrefix}-${encodeURIComponent(category)}`
-  const getItemPath = (item: ListEntry) => `${basePath}/${encodeRouteId(item.id)}`
+  const getItemPath = (item: ListEntry) => `${basePath}/${toSlug(item.id)}`
 
   const detailCategory = selected ? getCategory(selected) : fallbackCategory
   const siblingItems = selected
@@ -259,8 +260,13 @@ export default function ContentCollectionPage({
   const resultCount = grouped.reduce((sum, group) => sum + group.items.length, 0)
   const hasActiveFilters = query.trim().length > 0 || selectedCategory !== 'all' || selectedType !== 'all'
 
-  // An unknown id (e.g. an old link after a file rename) is a real 404, not the list.
-  if (selectedId && !selected) return <NotFoundPage />
+  // An unknown address (e.g. an old link after a file rename) is a real 404, not the list.
+  if (routeKey && !selected) return <NotFoundPage />
+
+  // An old address (the file name) moves to the readable one, keeping history and scroll state
+  if (selected && routeKey !== toSlug(selected.id)) {
+    return <Navigate to={getItemPath(selected)} replace state={location.state} />
+  }
 
   if (selected) {
     const entry = loadedEntry?.id === selected.id ? loadedEntry : null

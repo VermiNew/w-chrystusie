@@ -14,8 +14,8 @@ Tego dnia w samo południe, od **12:00 do 13:00**, wielu wiernych trwa na modlit
 
 ## Pomoc w modlitwie
 
-- [Litania Loretańska do Najświętszej Maryi Panny](/modlitwy/Litania%20Loreta%C5%84ska%20do%20Naj%C5%9Bwi%C4%99tszej%20Maryi%20Panny)
-- [Litania do Niepokalanego Serca Maryi](/modlitwy/Litania%20do%20Niepokalanego%20Serca%20Maryi)
+- [Litania Loretańska do Najświętszej Maryi Panny](/modlitwy/litania-loretanska-do-najswietszej-maryi-panny)
+- [Litania do Niepokalanego Serca Maryi](/modlitwy/litania-do-niepokalanego-serca-maryi)
 - [Różaniec](/rozaniec)
 
 O Maryjo bez grzechu poczęta, módl się za nami, którzy się do Ciebie uciekamy.

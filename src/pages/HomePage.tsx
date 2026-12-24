@@ -6,6 +6,7 @@ import { colorNames, getLiturgicalDay, getNextCelebration } from '../data/liturg
 import { mysterySets } from '../data/rosary'
 import { scriptureCatalog } from '../data/scriptureCatalog'
 import { useContentLibrary, type RecentContent } from '../hooks/useContentLibrary'
+import { prayerPath, songPath } from '../data/entryPaths'
 
 interface ContentTarget {
   path: string
@@ -13,7 +14,6 @@ interface ContentTarget {
   title: string
 }
 
-const prayerPath = (id: string) => `/modlitwy/${encodeURIComponent(id)}`
 const hourPath = (hour: HourId) => `/liturgia-godzin?godzina=${hour}`
 
 // Resolves a saved item (favourite, recent) from lightweight catalogs only, so the home
@@ -25,7 +25,7 @@ function getContentTarget({ kind, id }: RecentContent): ContentTarget | null {
   }
   if (kind === 'song') {
     const song = songIndex.find((entry) => entry.id === id)
-    return song ? { path: `/spiewnik/${encodeURIComponent(id)}`, label: 'Kontynuuj śpiew', title: song.title } : null
+    return song ? { path: songPath(id), label: 'Kontynuuj śpiew', title: song.title } : null
   }
   if (kind === 'psalm') {
     const number = Number(id)
