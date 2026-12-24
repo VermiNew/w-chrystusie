@@ -23,7 +23,7 @@ const { pluralPl } = pluralModule
 const distDirectory = path.join(projectRoot, 'dist')
 const siteName = 'W Chrystusie'
 // Describes what public/og-image.jpg shows (the same picture on every page)
-const OG_IMAGE_ALT = 'Logo W Chrystusie: biała gołębica na niebieskim tle i napis „Polska aplikacja katolicka”'
+const OG_IMAGE_ALT = 'Napis „W Chrystusie” z krzyżem, pod nim: modlitwy, Pismo Święte, brewiarz, śpiewnik, różaniec i koronka'
 const defaultDescription = 'Polska aplikacja katolicka: modlitwy, Pismo Święte w przekładzie ks. Jakuba Wujka, brewiarz, śpiewnik, różaniec i koronka. Bez reklam, działa też bez internetu.'
 const productionEnv = loadEnv('production', projectRoot, 'VITE_')
 const configuredSiteUrl = process.env.VITE_SITE_URL?.trim() || productionEnv.VITE_SITE_URL?.trim()
@@ -366,7 +366,7 @@ function renderSeoTags(page) {
     <meta name="twitter:title" content="${escapeHtml(page.title)}" />
     <meta name="twitter:description" content="${escapeHtml(page.description)}" />
     <meta name="twitter:image" content="${escapeHtml(imageUrl)}" />
-    <meta name="twitter:image:alt" content="${escapeHtml(`W Chrystusie — ${page.title}`)}" />
+    <meta name="twitter:image:alt" content="${escapeHtml(OG_IMAGE_ALT)}" />
     ${articleTags}
     <script type="application/ld+json" data-seo-structured-data>${structuredData}</script>
     ${renderStaticStructuredData(page)}
