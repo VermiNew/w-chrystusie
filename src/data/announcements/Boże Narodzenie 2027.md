@@ -6,13 +6,13 @@ pinned: false
 category: Święta i wspomnienia
 ---
 
-W piątek **24 grudnia** zasiądziemy do **wieczerzy wigilijnej**, a w sobotę **25 grudnia** będziemy świętować **Uroczystość Narodzenia Pańskiego** — dzień święty nakazany. 26 grudnia, w niedzielę, przypada **Święto Świętej Rodziny**.
+W piątek **24 grudnia** zasiądziemy do **wieczerzy wigilijnej**, a w sobotę **25 grudnia** będziemy świętować **Uroczystość Narodzenia Pańskiego**. To dzień święty nakazany. 26 grudnia, w niedzielę, przypada **Święto Świętej Rodziny**.
 
 ## W domu
 
-- przed wieczerzą przeczytajcie Ewangelię o narodzeniu Jezusa (Łk 2,1-14);
-- skorzystajcie z modlitwy [Wieczór wigilijny w rodzinie](/modlitwy/wieczor-wigilijny-w-rodzinie);
-- przełamcie się opłatkiem i przebaczcie sobie nawzajem.
+- przed wieczerzą przeczytaj z bliskimi Ewangelię o narodzeniu Jezusa (Łk 2,1-14);
+- pomódlcie się razem, na przykład modlitwą [Wieczór wigilijny w rodzinie](/modlitwy/wieczor-wigilijny-w-rodzinie);
+- przy opłatku przebacz to, co trzeba przebaczyć.
 
 ## Kolędy
 

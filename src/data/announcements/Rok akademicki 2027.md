@@ -6,7 +6,7 @@ pinned: false
 category: Inicjatywy
 ---
 
-**1 października** zaczyna się nowy **rok akademicki**. Dla jednych to pierwszy dzień studiów i nowe miasto, dla innych — kolejny etap drogi. Niech ten rok zacznie się od Boga.
+**1 października** zaczyna się nowy **rok akademicki**. Dla jednych to pierwszy dzień studiów i nowe miasto, dla innych kolejny etap drogi. Niech ten rok zacznie się od Boga.
 
 ## Duszpasterstwa akademickie
 

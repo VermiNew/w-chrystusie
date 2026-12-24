@@ -14,7 +14,7 @@ category: Święta i wspomnienia
 - [Akt oddania się Bożemu Miłosierdziu](/modlitwy/akt-oddania-sie-bozemu-milosierdziu)
 - [Litania do Miłosierdzia Bożego](/modlitwy/litania-do-milosierdzia-bozego)
 
-## Zwiastowanie Pańskie — 5 kwietnia
+## Zwiastowanie Pańskie, 5 kwietnia
 
 W poniedziałek obchodzimy przeniesioną **Uroczystość Zwiastowania Pańskiego**. Tradycyjnie w tę uroczystość wiele osób podejmuje [Duchową Adopcję Dziecka Poczętego](/ogloszenia/duchowa-adopcja-dziecka-poczetego).
 

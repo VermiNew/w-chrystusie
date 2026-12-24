@@ -6,7 +6,7 @@ pinned: false
 category: Okres liturgiczny
 ---
 
-**Niedzielą Palmową (21 marca)** rozpoczynamy **Wielki Tydzień** — najważniejsze dni roku liturgicznego.
+**Niedzielą Palmową (21 marca)** rozpoczynamy **Wielki Tydzień**, najważniejsze dni roku liturgicznego.
 
 ## Triduum Paschalne
 

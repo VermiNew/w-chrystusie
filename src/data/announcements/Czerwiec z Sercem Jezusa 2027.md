@@ -6,11 +6,11 @@ pinned: false
 category: Nabożeństwa
 ---
 
-Czerwiec to miesiąc **Najświętszego Serca Pana Jezusa**. Codziennie po Mszy Świętej lub wieczorem odmawiamy **Litanię do Najświętszego Serca Pana Jezusa** — nabożeństwa czerwcowe.
+Czerwiec to miesiąc **Najświętszego Serca Pana Jezusa**. Codziennie po Mszy Świętej lub wieczorem odmawiamy **Litanię do Najświętszego Serca Pana Jezusa**. Tak wyglądają nabożeństwa czerwcowe.
 
-## Uroczystość — 4 czerwca
+## Uroczystość 4 czerwca
 
-W tym roku **Uroczystość Najświętszego Serca Pana Jezusa** przypada w piątek **4 czerwca** — to jednocześnie **pierwszy piątek miesiąca**. Szczególna okazja do spowiedzi i Komunii wynagradzającej.
+W tym roku **Uroczystość Najświętszego Serca Pana Jezusa** przypada w piątek **4 czerwca**. To jednocześnie **pierwszy piątek miesiąca**. Szczególna okazja do spowiedzi i Komunii wynagradzającej.
 
 ## W aplikacji
 
