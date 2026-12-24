@@ -35,7 +35,7 @@
   padding: 0.75rem;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
 }
 
 .brev-day-info {
@@ -82,7 +82,7 @@
   color: var(--color-primary);
   background: var(--color-hover-bg);
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   cursor: pointer;
   transition: border-color 0.2s;
 }
@@ -115,7 +115,7 @@
   color: var(--color-text);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   cursor: pointer;
   transition: background 0.2s, border-color 0.2s, color 0.2s;
 }
@@ -165,11 +165,10 @@
 }
 
 .page .brev-section > h2 {
-  margin: 0 0 0.6rem;
-  font-size: 0.78em;
+  /* Like the rubrics of a printed breviary: a coloured heading, in ordinary case */
+  margin: 0 0 0.5rem;
+  font-size: 0.95em;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--color-primary);
   animation: none;
 }
@@ -182,14 +181,11 @@
 }
 
 .brev-note {
+  /* A plain note in the flow of the text, not a coloured box */
   margin: 0;
-  padding: 0.65rem 0.85rem;
-  font-size: 0.82em;
+  font-size: 0.85em;
   line-height: 1.55;
   color: var(--color-text-muted);
-  background: var(--color-surface);
-  border-left: 3px solid var(--color-border-strong);
-  border-radius: 0 8px 8px 0;
 }
 
 .brev-note a {
@@ -292,7 +288,7 @@
   color: var(--color-text-muted);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: 12px;
+  border-radius: var(--radius-md);
 }
 
 .page .brev-about h2 {

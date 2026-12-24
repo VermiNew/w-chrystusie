@@ -2,7 +2,7 @@
 
 .reminders-dialog {
   border: none;
-  border-radius: 16px;
+  border-radius: var(--radius-lg);
   padding: 0;
   max-width: 480px;
   width: calc(100vw - 2rem);
@@ -118,11 +118,9 @@
 
 .appearance-settings-title {
   margin: 0 0 0.6rem;
-  font-size: 0.8rem;
+  font-size: 0.95rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--color-text-muted);
+  color: var(--color-text);
 }
 
 .appearance-settings-row {
@@ -140,7 +138,7 @@
   color: var(--color-text);
   background: none;
   border: 1.5px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
   transition: border-color 0.2s, background-color 0.2s, color 0.2s;
 }
@@ -184,7 +182,7 @@
   color: var(--color-primary);
   background: none;
   border: 1.5px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
 }
 
@@ -267,7 +265,7 @@
   padding: 1rem 1.1rem;
   background: var(--color-bg);
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   cursor: pointer;
   transition: border-color 0.2s, background 0.2s;
 }
@@ -310,7 +308,7 @@
   width: 44px;
   height: 24px;
   background: var(--color-border-strong);
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   position: relative;
   transition: background 0.25s ease;
 }
@@ -327,7 +325,7 @@
   padding: 0.85rem 1.1rem;
   background: var(--color-bg);
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   cursor: pointer;
   margin-bottom: 1rem;
   transition: border-color 0.2s, background 0.2s;
@@ -378,15 +376,9 @@
 }
 
 .announcement-category {
-  display: inline-flex;
-  align-items: center;
-  min-height: 24px;
-  padding: 0.15rem 0.45rem;
-  color: var(--color-primary);
-  font-size: 0.75rem;
-  font-weight: 700;
-  background: var(--color-hover-bg);
-  border-radius: 4px;
+  /* Plain text, not a coloured badge: the filter above already sorts by category */
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
 }
 
 .announcement-date .announcement-category {
@@ -439,7 +431,7 @@
   margin: -0.4rem 0 1rem;
   background: var(--color-bg);
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: var(--radius-md);
 }
 
 .reminders-notif-status-grid {
@@ -508,7 +500,7 @@
   padding: 0.75rem 1rem;
   background: var(--color-bg);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   line-height: 1.6;
   display: flex;
   align-items: flex-start;
@@ -535,7 +527,7 @@
   font-family: inherit;
   font-weight: 600;
   border: 1.5px solid var(--color-primary);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   background: none;
   color: var(--color-primary);
   cursor: pointer;
@@ -633,7 +625,6 @@
   color: var(--color-primary);
   border-color: var(--color-primary);
 }
-
 
 /* ---- Time-based theme ---- */
 .theme-schedule {

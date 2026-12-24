@@ -24,7 +24,6 @@
   color: var(--color-on-primary);
 }
 
-
 /* The icon turns in when the theme changes (it is re-mounted, keyed by theme). */
 .nav-theme-icon {
   display: inline-flex;

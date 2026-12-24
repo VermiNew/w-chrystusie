@@ -17,8 +17,8 @@ export const themeLabels: Record<Theme, string> = {
 
 // Browser UI color (address bar on Android) — matches --color-bg of each theme.
 const themeColors: Record<Theme, string> = {
-  light: '#f6f5f2',
-  dark: '#121116',
+  light: '#f2f4f7',
+  dark: '#121418',
   sepia: '#f2e9d8',
   'sepia-dark': '#191713',
 }

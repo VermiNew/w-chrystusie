@@ -108,7 +108,7 @@
   color: var(--color-primary);
   background: var(--color-surface);
   border: 1px solid var(--color-border-strong);
-  border-radius: 9px;
+  border-radius: var(--radius-sm);
   min-width: 6.5rem;
   min-height: 48px;
   padding: 0.65rem 0.85rem;
@@ -152,7 +152,6 @@
   .rosary-nav-button:hover {
     background: var(--color-hover-bg);
     border-color: var(--color-primary);
-    box-shadow: 0 3px 12px rgba(var(--color-shadow-rgb), 0.1);
   }
 }
 
@@ -233,7 +232,7 @@
   background: var(--color-primary);
   color: var(--color-on-primary);
   border: none;
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   font-size: 1.05rem;
   font-family: inherit;
   font-weight: 600;
@@ -244,6 +243,5 @@
 
 .chaplet-intro-start:hover {
   background-color: color-mix(in srgb, var(--color-primary) 85%, var(--color-darken));
-  box-shadow: 0 4px 16px rgba(var(--color-primary-rgb), 0.3);
 }
 

@@ -111,7 +111,7 @@ test('strona główna pokazuje dzień liturgiczny', async ({ page }) => {
   await page.goto('/')
   const card = page.locator('.home')
   await expect(page.locator('.home-day')).toContainText('Wielki Piątek Męki Pańskiej')
-  await expect(page.locator('.home-day-meta')).toContainText('kolor szat czerwony')
+  await expect(page.locator('.home-day-meta')).toContainText('kolor szat: czerwony')
   await expect(card).toContainText('Niedziela Zmartwychwstania Pańskiego')
 
   // A solemnity transferred off a privileged day (25 March 2024 was in Holy Week)
