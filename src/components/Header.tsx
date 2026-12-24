@@ -30,7 +30,7 @@ const TABS = [
 ]
 
 // Paths that the "Więcej" tab stands for, so it shows as the current tab there.
-const MORE_PATHS = ['/liturgia-godzin', '/spiewnik', '/koronka', '/kalendarz', '/ogloszenia', '/nabozenstwo-majowe', '/szukaj', '/zrodla']
+const MORE_PATHS = ['/liturgia-godzin', '/spiewnik', '/koronka', '/kalendarz', '/ogloszenia', '/nabozenstwo-majowe', '/szukaj', '/zrodla', '/wesprzyj']
 
 export default function Header() {
   const [moreOpen, setMoreOpen] = useState(false)

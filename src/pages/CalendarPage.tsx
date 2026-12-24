@@ -128,11 +128,11 @@ export default function CalendarPage() {
           <span className={`liturgy-color liturgy-color--${selectedDay.color}`} aria-hidden="true" />
           {selectedDay.title}
         </h2>
+        {/* One sentence, like on the home page, instead of loose words in a row */}
         <p className="liturgy-today-meta">
-          <span>{rankLabels[selectedDay.rank]}</span>
-          <span>{selectedDay.season.name}</span>
-          <span>kolor szat: {colorNames[selectedDay.color]}</span>
-          {selectedDay.holyDayOfObligation && <span className="liturgy-today-obligation">dzień święty nakazany</span>}
+          {rankLabels[selectedDay.rank][0].toUpperCase() + rankLabels[selectedDay.rank].slice(1)},{' '}
+          {selectedDay.season.name}, kolor szat: {colorNames[selectedDay.color]}.
+          {selectedDay.holyDayOfObligation && <> <strong className="liturgy-today-obligation">Dzień święty nakazany.</strong></>}
         </p>
         {!isSameDay(selected, today) && (
           <button type="button" className="calendar-today-button" onClick={() => select(today)}>
