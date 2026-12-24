@@ -8,7 +8,7 @@ rightsStatus: attributed
 Pokornie proszę Cię, Panie, abyś ze względu na Twoją dobroć i miłosierdzie
 powstrzymał gromy Twego gniewu na nieszczęsnych grzeszników i udzielił im łaski nawrócenia i pokuty.
 
-Ty, Panie, przez Autora „Pieśni nad Pieśniami" powiedziałeś, że „jak śmierć potężna jest miłość" *(Pnp 8, 6)*,
+Ty, Panie, przez Autora „Pieśni nad Pieśniami” powiedziałeś, że „jak śmierć potężna jest miłość” *(Pnp 8, 6)*,
 dlatego z całym żarem proszę Cię: spojrzyj okiem niewypowiedzianej dobroci na tych braci i siostry,
 pociągnij ich ku sobie i złącz nierozerwalnymi więzami miłości.
 

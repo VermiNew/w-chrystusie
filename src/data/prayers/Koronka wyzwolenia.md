@@ -5,7 +5,7 @@ source: https://dolinamodlitwy.pl/koronka-wyzwolenia/
 rightsStatus: attributed
 ---
 
-*„Jeżeli więc Syn was wyzwoli, wówczas będziecie rzeczywiście wolni" (J 8,36).*
+*„Jeżeli więc Syn was wyzwoli, wówczas będziecie rzeczywiście wolni” (J 8,36).*
 
 *Koronkę można odmawiać jednorazowo tylko w jednej intencji: o nawrócenie, zdrowie, w intencji małżeństwa, rodziny, pracy, krewnych, przyjaciół itp. Jedna koronka odpowiada jednej intencji.*
 
@@ -15,7 +15,7 @@ Koronkę wyzwolenia rozpoczyna Skład Apostolski.
 
 Jeżeli więc Syn mnie wyzwoli, wówczas będę rzeczywiście wolny. *(J 8,36)*
 
-*Jeśli modlimy się za inną osobę lub rodzinę, wymawiamy jej imię: „Jeśli więc Jezus wyzwoli moją rodzinę, wówczas moja rodzina będzie rzeczywiście wolna."*
+*Jeśli modlimy się za inną osobę lub rodzinę, wymawiamy jej imię: „Jeśli więc Jezus wyzwoli moją rodzinę, wówczas moja rodzina będzie rzeczywiście wolna.”*
 
 **Na paciorkach Zdrowaś Mario** *(4 wezwania)*:
 

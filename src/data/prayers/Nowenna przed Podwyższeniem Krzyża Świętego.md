@@ -45,7 +45,7 @@ Ofiaruję pierwszy upadek za złość, którą Cię obraża się, drugi upadek z
 
 *Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.*
 
-„Moje Rany Najświętsze uświęcają dusze i zapewniają im postęp w dobrym. Z Moich Ran rodzą się owoce świętości. Ci, którzy czcić je będą, dojdą do prawdziwego poznania Mnie. W Moich Ranach zawsze oczyścić się możecie. Rany uleczą wasze grzechowe rany. Moje Rany pokryją wszystkie wasze przewinienia. Nabożeństwo do Moich ran jest lekarstwem na te czasy nieprawości."
+„Moje Rany Najświętsze uświęcają dusze i zapewniają im postęp w dobrym. Z Moich Ran rodzą się owoce świętości. Ci, którzy czcić je będą, dojdą do prawdziwego poznania Mnie. W Moich Ranach zawsze oczyścić się możecie. Rany uleczą wasze grzechowe rany. Moje Rany pokryją wszystkie wasze przewinienia. Nabożeństwo do Moich ran jest lekarstwem na te czasy nieprawości.”
 
 ## DZIEŃ TRZECI – 7 września
 
@@ -55,7 +55,7 @@ O zraniony Boski Języku, w godzinie śmierci mojej, dziś ze mną będziesz w r
 
 *Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.*
 
-„Wszystkie wasze sprawy, nawet najmniejsze, skoro zostaną zanurzone w Mojej Krwi, nabędą przez to nieskończonej zasługi i sprawią pociechę Mojemu Sercu. Zanurz więc sprawy twoje w Moich Ranach, a będą miały wielką wartość. Ofiaruj mi Rany Moje za grzeszników, bo ja pałam żądzą zbawienia dusz."
+„Wszystkie wasze sprawy, nawet najmniejsze, skoro zostaną zanurzone w Mojej Krwi, nabędą przez to nieskończonej zasługi i sprawią pociechę Mojemu Sercu. Zanurz więc sprawy twoje w Moich Ranach, a będą miały wielką wartość. Ofiaruj mi Rany Moje za grzeszników, bo ja pałam żądzą zbawienia dusz.”
 
 ## DZIEŃ CZWARTY – 8 września
 
@@ -63,7 +63,7 @@ O Maryjo, Łez gorzkich morze, przypominam Ci wszystkie męki i boleści, które
 
 *I Ty, któraś współcierpiała Matko Bolesna, przyczyń się za nami.*
 
-„Dusza, za życia swego śmiertelnego czciła Rany Pana naszego Jezusa Chrystusa, korzystała z ich zasług i ofiarowała je Ojcu Przedwiecznemu za dusze czyśćcowe, będzie miała przy sobie w chwili śmierci Najświętszą Maryję Pannę i Aniołów Pańskich, a Pan Jezus Ukrzyżowany w całym blasku Swej Chwały przyjmie je i ukoronuje wieńcem niebieskim jej czoło."
+„Dusza, za życia swego śmiertelnego czciła Rany Pana naszego Jezusa Chrystusa, korzystała z ich zasług i ofiarowała je Ojcu Przedwiecznemu za dusze czyśćcowe, będzie miała przy sobie w chwili śmierci Najświętszą Maryję Pannę i Aniołów Pańskich, a Pan Jezus Ukrzyżowany w całym blasku Swej Chwały przyjmie je i ukoronuje wieńcem niebieskim jej czoło.”
 
 ## Dzień piąty – 9 września
 
@@ -73,7 +73,7 @@ Uwielbiam Cię, oddaję cześć i pokłon z głębi serca. Dziękuję Ci za tę 
 
 *Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.*
 
-„Moc Moja jest w Moich Ranach. Posiadając je, potężnym się stajesz i możesz otrzymać wszystko. Masz nawet więcej mocy ode Mnie, bo możesz rozbrajać sprawiedliwość Moją. Moje Święte Rany podtrzymują świat."
+„Moc Moja jest w Moich Ranach. Posiadając je, potężnym się stajesz i możesz otrzymać wszystko. Masz nawet więcej mocy ode Mnie, bo możesz rozbrajać sprawiedliwość Moją. Moje Święte Rany podtrzymują świat.”
 
 ## Dzień szósty – 10 września
 
@@ -83,7 +83,7 @@ Panie Jezu cierpiący, przez Ranę Boku Twego udziel nam łaski, o którą Cię 
 
 *Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.*
 
-„Mając Moje Rany, macie wszystko. Przez nie dokonuje się gruntownych dzieł; nie przez kosztowanie pociech, ale przez cierpienia. Trzeba się modlić, ażeby znajomość Moich Świętych Ran rozszerzona była po całym świecie."
+„Mając Moje Rany, macie wszystko. Przez nie dokonuje się gruntownych dzieł; nie przez kosztowanie pociech, ale przez cierpienia. Trzeba się modlić, ażeby znajomość Moich Świętych Ran rozszerzona była po całym świecie.”
 
 ## Dzień siódmy – 11 września
 
@@ -93,7 +93,7 @@ Najukochańszy i Najświętszy Jezu, przebacz nam nasze grzechy, choć i my rzuc
 
 *Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.*
 
-„Gdy ofiarujesz Moje Święte Rany za grzeszników, nie zapominaj czynić tego i za dusze w czyśćcu, bo mało jest osób, które by myślały o przyniesieniu im ulgi. Najświętsze Rany są dla dusz czyśćcowych skarbem nad skarby. Ofiaruj twoje cierpienia w połączeniu z Moimi Boskimi Ranami za dusze czyśćcowe."
+„Gdy ofiarujesz Moje Święte Rany za grzeszników, nie zapominaj czynić tego i za dusze w czyśćcu, bo mało jest osób, które by myślały o przyniesieniu im ulgi. Najświętsze Rany są dla dusz czyśćcowych skarbem nad skarby. Ofiaruj twoje cierpienia w połączeniu z Moimi Boskimi Ranami za dusze czyśćcowe.”
 
 ## Dzień ósmy – 12 września
 
@@ -103,7 +103,7 @@ Przyjmij jako pokutę za te zniewagi, przeszytą cierniami Głowę Twego Boskieg
 
 *Któryś za nas cierpiał rany, Jezu Chryste, zmiłuj się nad nami.*
 
-„Gdy doznajecie przykrości lub cierpienie was przygniata, złóżcie to czym prędzej w Moje Rany, a ból się uciszy. Trzeba często przy chorych powtarzać: «O mój Jezu, przebaczenia i miłosierdzia przez zasługi Twoich Świętych Ran». Ta modlitwa ulży duszy i ciału chorego."
+„Gdy doznajecie przykrości lub cierpienie was przygniata, złóżcie to czym prędzej w Moje Rany, a ból się uciszy. Trzeba często przy chorych powtarzać: «O mój Jezu, przebaczenia i miłosierdzia przez zasługi Twoich Świętych Ran». Ta modlitwa ulży duszy i ciału chorego.”
 
 ## Dzień dziewiąty – 13 września
 

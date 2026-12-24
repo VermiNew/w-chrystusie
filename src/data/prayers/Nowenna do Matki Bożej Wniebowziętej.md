@@ -6,7 +6,7 @@ rightsStatus: attributed
 ---
 
 *Nowenna odmawiana 6–14 sierpnia, przed Uroczystością Wniebowzięcia NMP (15 sierpnia).*
-*Źródło: ks. Tarsycjusz Sinka CM, „Nowenny do Matki Bożej na Uroczystości i Święta", Kraków.*
+*Źródło: ks. Tarsycjusz Sinka CM, „Nowenny do Matki Bożej na Uroczystości i Święta”, Kraków.*
 
 *Nowenna jest nabożeństwem dziewięciodniowym, o charakterze błagalnym, odmawiana codziennie w okresie poprzedzającym święto. Za pośrednictwem Matki Bożej przedstawiamy Bogu nasze prośby.*
 

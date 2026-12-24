@@ -41,7 +41,7 @@ Panie, Boże Wszechmogący, przez wzgląd na Syna Twojego Jednorodzonego, który
 
 ## Dzień czwarty — 7 maja
 
-„Dla ratowania dusz Pan Bóg chce, aby na całym świecie zostało rozpowszechnione nabożeństwo do Mojego Niepokalanego Serca."
+„Dla ratowania dusz Pan Bóg chce, aby na całym świecie zostało rozpowszechnione nabożeństwo do Mojego Niepokalanego Serca.”
 
 W religii katolickiej Najświętsze Serce Pana Jezusa zawsze było łączone z Niepokalanym Sercem Maryi. W objawieniu fatimskim Maryja przypomina swoim dzieciom, jak ważne jest to ścisłe połączenie. Najczystsze Serce Maryi, bez grzechu poczętej, jest najbliższe Sercu Jezusa. Grzech jest przyczyną wszystkich wojen.
 
@@ -51,7 +51,7 @@ Panie, Boże Wszechmogący, przez wzgląd na Syna Twojego Jednorodzonego, który
 
 ## Dzień piąty — 8 maja
 
-„Jestem Matką Bożą Różańcową, przyszłam upomnieć ludzkość, aby zmieniła życie i nie zasmuciła Boga ciężkimi grzechami. Nie obrażajcie Boga, bo już i tak bardzo jest obrażany."
+„Jestem Matką Bożą Różańcową, przyszłam upomnieć ludzkość, aby zmieniła życie i nie zasmuciła Boga ciężkimi grzechami. Nie obrażajcie Boga, bo już i tak bardzo jest obrażany.”
 
 Zawsze jest tak, że w czasie szalejącej wojny ludzie w swojej rozpaczy zwracają się do Boga. Nawet zatwardziali grzesznicy wołają: Ratuj nas Panie! W tym samym czasie cynicy pytają: Jak Bóg mógł do tego dopuścić?
 

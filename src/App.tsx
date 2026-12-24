@@ -100,7 +100,7 @@ function AppRoutes() {
     // key forces a full remount on route change, resetting all page-level state
     <>
       <SeoMetadata />
-      <main className="main" key={location.pathname}>
+      <main className="main" id="tresc" tabIndex={-1} key={location.pathname}>
         <ErrorBoundary>
           <Suspense fallback={<div className="page-loading" aria-hidden="true" />}>
             <Routes location={location}>
@@ -138,9 +138,26 @@ function AppRoutes() {
   )
 }
 
+// Keyboard users can jump over the eight header links straight to the page
+function SkipLink() {
+  return (
+    <a
+      className="skip-link"
+      href="#tresc"
+      onClick={(event) => {
+        event.preventDefault()
+        document.getElementById('tresc')?.focus()
+      }}
+    >
+      Przejdź do treści
+    </a>
+  )
+}
+
 function App() {
   return (
     <BrowserRouter>
+      <SkipLink />
       <Header />
       <AppRoutes />
       <ReminderToast />

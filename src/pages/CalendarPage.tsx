@@ -200,7 +200,24 @@ export default function CalendarPage() {
         </p>
       </section>
 
-      {/* Below the month grid: the list arrives a moment later and must not push the grid down. */}
+      {celebrations.length > 0 && (
+        <section className="calendar-celebrations" aria-labelledby="calendar-celebrations-title">
+          <h2 id="calendar-celebrations-title">Uroczystości i święta w tym miesiącu</h2>
+          <ul>
+            {celebrations.map(({ date, day }) => (
+              <li key={toParam(date)}>
+                <button type="button" onClick={() => select(date)} aria-current={isSameDay(date, selected) ? 'true' : undefined}>
+                  <span className="calendar-celebration-date">{formatListDay(date)}</span>
+                  <span className={`liturgy-color liturgy-color--${day.color}`} aria-hidden="true" />
+                  <span className="calendar-celebration-title">{day.title}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* Last before the note: the list arrives a moment later, and here it pushes nothing that is already on screen. */}
       {dayTexts.length > 0 && (
         <section className="calendar-day-texts" aria-labelledby="calendar-day-texts-title">
           <h2 id="calendar-day-texts-title">Do modlitwy i śpiewu w tym dniu</h2>
@@ -214,23 +231,6 @@ export default function CalendarPage() {
                   <span className="calendar-day-text-title">{text.title}</span>
                   <span className="calendar-day-text-reason">{text.kind === 'prayer' ? 'Modlitwa' : 'Pieśń'}, {text.reason}</span>
                 </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {celebrations.length > 0 && (
-        <section className="calendar-celebrations" aria-labelledby="calendar-celebrations-title">
-          <h2 id="calendar-celebrations-title">Uroczystości i święta w tym miesiącu</h2>
-          <ul>
-            {celebrations.map(({ date, day }) => (
-              <li key={toParam(date)}>
-                <button type="button" onClick={() => select(date)} aria-current={isSameDay(date, selected) ? 'true' : undefined}>
-                  <span className="calendar-celebration-date">{formatListDay(date)}</span>
-                  <span className={`liturgy-color liturgy-color--${day.color}`} aria-hidden="true" />
-                  <span className="calendar-celebration-title">{day.title}</span>
-                </button>
               </li>
             ))}
           </ul>

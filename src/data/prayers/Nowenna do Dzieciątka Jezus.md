@@ -80,7 +80,7 @@ abyśmy żyjąc, pracując i cierpiąc jedynie dla Ciebie, z Twoich rąk mogli k
 
 Boskie usta Dzieciątka Jezus zamykają w sobie słowa życia, prawdy i mądrości przedwiecznej,
 oddają doskonałą chwałę Bogu Ojcu i miłosiernie ogłaszają przebaczenie grzesznikom.
-Boże Dziecię zwiastuje przez aniołów „pokój ludziom dobrej woli",
+Boże Dziecię zwiastuje przez aniołów „pokój ludziom dobrej woli”,
 a naszym ustom jakże nieraz trudno wymówić słowa przebaczenia.
 
 O Najświętsze Dzieciątko, oczyść nasze usta ogniem Twej miłości.
@@ -133,7 +133,7 @@ Jezu, Boskie Dziecię, Ty jesteś dla nas najjaśniejszym słońcem oświecając
 Prowadź nas i chroń od wszelkiego zła, a zwłaszcza od wiecznej zguby.
 Pomóż nam żyć święcie, a przez to pomnażać świętość Kościoła — Ciała Mistycznego, którego jesteś Głową.
 Spraw, abyśmy wiernie naśladując Ciebie, wypełnili Twój nakaz:
-„Świętymi bądźcie, bo Ja jestem Święty" i doszli do szczęśliwej wieczności. Amen.
+„Świętymi bądźcie, bo Ja jestem Święty” i doszli do szczęśliwej wieczności. Amen.
 
 ---
 
@@ -150,7 +150,7 @@ która w Twej duszy złożyła wszystkie skarby doskonałości i łaski.
 Najsłodsze Dziecię Jezu, błagamy, abyś przyjął naszą grzeszną duszę,
 oczyścił ją i ubogacił nadprzyrodzonymi darami.
 Niech jej władze, odnowione Twą łaską, napełnią się Twoim życiem,
-abyśmy mogli wołać z Apostołem: „Żyję już nie ja, ale żyje we mnie Chrystus".
+abyśmy mogli wołać z Apostołem: „Żyję już nie ja, ale żyje we mnie Chrystus”.
 O Jezu, życie nasze na ziemi, stań się naszym życiem wiekuistym w niebie. Amen.
 
 ---

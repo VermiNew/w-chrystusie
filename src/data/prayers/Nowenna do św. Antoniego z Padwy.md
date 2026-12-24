@@ -71,7 +71,7 @@ Módlmy się: Prosimy Cię, Panie, niech pomoże ludowi Twemu, nabożna i ustawi
 
 Każdy z nas otrzymał od Boga swoje powołanie. Przez chrzest zostaliśmy powołani do wiary. Jesteśmy powołani do swego stanu, do życia zakonnego, do życia rodzinnego, do określonego zawodu. Święty Antoni został powołany do służby Bożej w zakonie i do nauki. Wiernie wypełniał swoje powołanie. A moje powołanie? A moja wierność? O życie z wiary, o wierność w swoich zadaniach życiowych, prosimy Cię, Panie.
 
-Módlmy się: Boże w Trójcy Jedyny, któryś przez Jezusa Chrystusa rzekł: „Jeżeli będziecie mieć wiarę jak ziarno gorczyczne", prosimy Cię przez wiarę sługi Twego świętego Antoniego, daj nam wiarę mocną i stałą, powszechną i żywą, abyśmy wierząc, w Tobie całą ufność pokładali za życia, a po śmierci mogli oglądać Ciebie twarzą w twarz. Przez Chrystusa, Pana naszego. Amen.
+Módlmy się: Boże w Trójcy Jedyny, któryś przez Jezusa Chrystusa rzekł: „Jeżeli będziecie mieć wiarę jak ziarno gorczyczne”, prosimy Cię przez wiarę sługi Twego świętego Antoniego, daj nam wiarę mocną i stałą, powszechną i żywą, abyśmy wierząc, w Tobie całą ufność pokładali za życia, a po śmierci mogli oglądać Ciebie twarzą w twarz. Przez Chrystusa, Pana naszego. Amen.
 
 ## Drugi dzień Nowenny – 5 czerwca: Poddanie się woli Bożej
 
@@ -110,7 +110,7 @@ Uświęć nas, Panie, umiejętnością przebaczania.
 Uświęć nas, Panie, trudnościami współżycia.
 Uświęć nas, Panie, świadomością, że my sami swymi wadami doświadczamy naszych bliźnich.
 
-Módlmy się: Boże, który wlałeś w nasze serca pragnienie miłości, daj nam przez miłość świętego Antoniego ku Tobie tę łaskę, byśmy wyzbyli się miłości ziemskiej, która nas od Ciebie oddala, a zapal nasze grzeszne serca takim ogniem miłości, byśmy mogli mówić ze świętym Franciszkiem: „Bóg mój i wszystko". Przez Chrystusa, Pana naszego. Amen.
+Módlmy się: Boże, który wlałeś w nasze serca pragnienie miłości, daj nam przez miłość świętego Antoniego ku Tobie tę łaskę, byśmy wyzbyli się miłości ziemskiej, która nas od Ciebie oddala, a zapal nasze grzeszne serca takim ogniem miłości, byśmy mogli mówić ze świętym Franciszkiem: „Bóg mój i wszystko”. Przez Chrystusa, Pana naszego. Amen.
 
 ## Szósty dzień Nowenny – 9 czerwca: Stała łączność z Bogiem
 
@@ -130,7 +130,7 @@ Naucz nas, Panie, prawdziwej miłości w naszym postępowaniu.
 Naucz nas, Panie, miłości krzyża Twojego Syna.
 Naucz nas, Panie, bezinteresownej miłości.
 
-Módlmy się: Boże, rozkazałeś nam: „Będziesz miłował bliźniego swego jak siebie samego", prosimy Cię przez zasługi wielkiego Twego sługi i przyjaciela ludzi świętego Antoniego, racz łaską swą sprawić, abyśmy z miłości ku Tobie stali się jedną rodziną, której Ty jesteś Ojcem, a my, Twoje dzieci, abyśmy byli między sobą prawdziwymi braćmi. Przez Chrystusa, Pana naszego. Amen.
+Módlmy się: Boże, rozkazałeś nam: „Będziesz miłował bliźniego swego jak siebie samego”, prosimy Cię przez zasługi wielkiego Twego sługi i przyjaciela ludzi świętego Antoniego, racz łaską swą sprawić, abyśmy z miłości ku Tobie stali się jedną rodziną, której Ty jesteś Ojcem, a my, Twoje dzieci, abyśmy byli między sobą prawdziwymi braćmi. Przez Chrystusa, Pana naszego. Amen.
 
 ## Ósmy dzień Nowenny – 11 czerwca: Trudy i cierpienia wzbogacają naszą osobowość
 

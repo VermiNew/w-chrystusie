@@ -6,7 +6,7 @@ rightsStatus: attributed
 ---
 
 *Słowa Pana Jezusa skierowane do bł. Anny Katarzyny Emmerich*
-*(fragmenty z książeczki „Droga Krzyżowa według widzeń świątobliwej Anny Katarzyny Emmerich")*
+*(fragmenty z książeczki „Droga Krzyżowa według widzeń świątobliwej Anny Katarzyny Emmerich”)*
 
 ---
 
@@ -14,7 +14,7 @@ rightsStatus: attributed
 
 Wydałem się w ręce ludzi, którzy postąpili ze Mną wedle swej woli. Uczyniłem to z miłości. Teraz wydaję się w Eucharystii i znowu ludzie postępują ze Mną jak chcą. Czynię to z miłości, aż do końca, aż do końca czasów. Macie swobodny wybór chcieć lub nie chcieć Mnie.
 
-A Ja trwam w postawie „stojącej", to znaczy, że liczę się z tym, że zostanę przepędzony. Czekam na waszą decyzję. Serce Moje niespokojne czeka, pragnąc waszego wyboru. Nieraz ludzie nie chcą nawet żebym czekał. Mówią Mi: „Nigdy do mnie nie wejdziesz" — jak gdybym był złoczyńcą. Skazany na śmierć, na taką śmierć! Wiesz co to jest? Będziecie sądzeni z miłości. Jak bardzo potrzeba Mi pocieszenia... Pocieszaj Mnie. Zapomnę o niewdzięcznych. Macie nade Mną władzę, która zadziwiłaby was, gdybyście ją znali. Jakże wy nie znacie potęgi Waszego Boga.
+A Ja trwam w postawie „stojącej”, to znaczy, że liczę się z tym, że zostanę przepędzony. Czekam na waszą decyzję. Serce Moje niespokojne czeka, pragnąc waszego wyboru. Nieraz ludzie nie chcą nawet żebym czekał. Mówią Mi: „Nigdy do mnie nie wejdziesz” — jak gdybym był złoczyńcą. Skazany na śmierć, na taką śmierć! Wiesz co to jest? Będziecie sądzeni z miłości. Jak bardzo potrzeba Mi pocieszenia... Pocieszaj Mnie. Zapomnę o niewdzięcznych. Macie nade Mną władzę, która zadziwiłaby was, gdybyście ją znali. Jakże wy nie znacie potęgi Waszego Boga.
 
 ---
 
@@ -100,9 +100,9 @@ Wołaj Mnie, znam dobrze twoje wołanie. Pomóż Mi ratować grzeszników. Jeste
 
 Szedłem Drogą Kalwaryjską i mimo tylu trudów doszedłem. Nie pojmujesz tego, dziecko, co to znaczy samotność, opuszczenie przez tyle dusz, i jak bardzo potrzebuję wszelkich rodzajów i przejawów waszej miłości i czułości. Czy serce twoje może być zamknięte na widok Moich otwartych Ran? Czy nie wierzysz, że dzieje się coś w niebie i na ziemi, gdy Mnie skrwawionego ofiarujesz z sobą Ojcu?
 
-Na cóż służyłyby Moje boleści? Każda modlitwa ma swój odzew, którego ty nie słyszysz. Proś... Proś... W każdej minucie możesz ocalić tysiące dusz. Pomyśl. Proś. Kochaj. Proś usilnie. „Przyjdź Królestwo Twoje." Nadejście godziny królowania Ojca może być przyspieszone, jeżeli Jego dzieci będą błagać o to usilnie.
+Na cóż służyłyby Moje boleści? Każda modlitwa ma swój odzew, którego ty nie słyszysz. Proś... Proś... W każdej minucie możesz ocalić tysiące dusz. Pomyśl. Proś. Kochaj. Proś usilnie. „Przyjdź Królestwo Twoje.” Nadejście godziny królowania Ojca może być przyspieszone, jeżeli Jego dzieci będą błagać o to usilnie.
 
-Bądź Moją łaską dla każdego — abyś w obliczu Moich męczenników mogła powiedzieć: „I ja tam byłam" — choćby tylko pragnieniem.
+Bądź Moją łaską dla każdego — abyś w obliczu Moich męczenników mogła powiedzieć: „I ja tam byłam” — choćby tylko pragnieniem.
 
 ---
 
@@ -124,7 +124,7 @@ Dusze Moje umiłowane, wiedzcie, że wielu spośród was śmierć zaskoczy wśr�
 
 ## Stacja XIII: Pan Jezus z Krzyża zdjęty i na łonie Swojej Najświętszej Matki złożony
 
-Spamiętaj to — każdy dochodzi do cierpienia, które jest ostatnie. Oddałem wszystko. Czy zauważyliście, że nawet mieszkanie, w którym wypełniłem najdroższy Swój ślub — Eucharystię — użyczono Mi na słowa: „Mistrz je potrzebuje"? Oddałem wszystko, aż do tuniki utkanej przez Moją Matkę. Pamiętaj o Moim ubóstwie. Bądź ukrzyżowana ze Mną. To znaczy: przeciwstawiaj się swojej naturze, swoim pragnieniom, swojej miłości własnej, w posłuszeństwie Ojcu. Przypomnij sobie, że ukrzyżowanie poprzedza zmartwychwstanie, to znaczy wielkie radości.
+Spamiętaj to — każdy dochodzi do cierpienia, które jest ostatnie. Oddałem wszystko. Czy zauważyliście, że nawet mieszkanie, w którym wypełniłem najdroższy Swój ślub — Eucharystię — użyczono Mi na słowa: „Mistrz je potrzebuje”? Oddałem wszystko, aż do tuniki utkanej przez Moją Matkę. Pamiętaj o Moim ubóstwie. Bądź ukrzyżowana ze Mną. To znaczy: przeciwstawiaj się swojej naturze, swoim pragnieniom, swojej miłości własnej, w posłuszeństwie Ojcu. Przypomnij sobie, że ukrzyżowanie poprzedza zmartwychwstanie, to znaczy wielkie radości.
 
 Życie na ziemi krótko trwa, a potem ujrzycie Moje Oblicze, Moje ukochane dusze. Tak samo, jak wyzwoliłem i uratowałem dusze z otchłani, tak samo przyjdę uroczyście wyzwolić was i uratować.
 

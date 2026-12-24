@@ -13,7 +13,7 @@ Pan Jezus skierował swoje życzenie do s. Faustyny: *„Pragnę, abyś przez te
 
 ## Dzień pierwszy – Wielki Piątek: Dusze grzeszników i cała ludzkość
 
-*„Dziś sprowadź mi ludzkość całą, i zanurzaj ją w morzu miłosierdzia Mojego. A tym pocieszysz mnie w gorzkim smutku, w jaki mnie pogrąża utrata dusz."*
+*„Dziś sprowadź mi ludzkość całą, i zanurzaj ją w morzu miłosierdzia Mojego. A tym pocieszysz mnie w gorzkim smutku, w jaki mnie pogrąża utrata dusz.”*
 
 Jezu najmiłosierniejszy, którego właściwością jest litować się nad nami i przebaczać nam, nie patrz na grzechy nasze, ale na ufność naszą, jaką mamy w nieskończoną dobroć Twoją, i przyjmij nas do mieszkania najlitościwszego Serca swego, i nie wypuszczaj nas z niego na wieki. Błagamy Cię przez miłość Twoją, która Cię łączy z Ojcem i Duchem Świętym.
 
@@ -26,7 +26,7 @@ Ojcze Przedwieczny, spójrz okiem miłosierdzia na ludzkość całą – a szcze
 
 ## Dzień drugi – Wielka Sobota: Dusze kapłańskie i zakonne
 
-*„Dziś sprowadź mi dusze kapłańskie i dusze zakonne, i zanurz je w niezgłębionym miłosierdziu Moim. One dały mi moc przetrwania gorzkiej męki, przez nich jak przez kanały spływa na ludzkość miłosierdzie moje."*
+*„Dziś sprowadź mi dusze kapłańskie i dusze zakonne, i zanurz je w niezgłębionym miłosierdziu Moim. One dały mi moc przetrwania gorzkiej męki, przez nich jak przez kanały spływa na ludzkość miłosierdzie moje.”*
 
 Jezu najmiłosierniejszy, od którego wszystko co dobre pochodzi, pomnóż w nas łaskę, abyśmy godne uczynki miłosierdzia spełniali, aby ci, co na nas patrzą, chwalili Ojca miłosierdzia, który jest w niebie.
 
@@ -39,7 +39,7 @@ Ojcze Przedwieczny, spójrz okiem miłosierdzia swego na grono wybrane w winnicy
 
 ## Dzień trzeci – Wielka Niedziela: Dusze pobożne i wierne
 
-*„Dziś sprowadź mi wszystkie dusze pobożne i wierne, i zanurz je w morzu miłosierdzia Mojego; dusze te pocieszyły mnie w drodze krzyżowej, były tą kroplą pociech wśród goryczy morza."*
+*„Dziś sprowadź mi wszystkie dusze pobożne i wierne, i zanurz je w morzu miłosierdzia Mojego; dusze te pocieszyły mnie w drodze krzyżowej, były tą kroplą pociech wśród goryczy morza.”*
 
 Jezu najmiłosierniejszy, który wszystkim udzielasz łask swych nadobficie ze skarbca swego, przyjmij do mieszkania najlitościwszego Serca swego i nie wypuszczaj nas z niego na wieki. Błagamy Cię o to przez niepojętą miłość Twoją, jaką pała Twe Serce ku Ojcu niebieskiemu.
 
@@ -52,7 +52,7 @@ Ojcze Przedwieczny, spójrz okiem miłosierdzia na dusze wierne jak na dziedzict
 
 ## Dzień czwarty – Poniedziałek Wielkanocny: Dusze pogan i nie znających jeszcze Jezusa
 
-*„Dziś sprowadź mi dusze pogan i tych którzy mnie jeszcze nie znają, i o nich myślałem w gorzkiej swej męce, a przyszła ich gorliwość pocieszyła Serce Moje. Zanurz ich w morzu miłosierdzia Mojego."*
+*„Dziś sprowadź mi dusze pogan i tych którzy mnie jeszcze nie znają, i o nich myślałem w gorzkiej swej męce, a przyszła ich gorliwość pocieszyła Serce Moje. Zanurz ich w morzu miłosierdzia Mojego.”*
 
 Jezu najlitościwszy, który jesteś światłością świata całego, przyjmij do mieszkania najlitościwszego Serca swego dusze pogan, które Cię nie znają; niechaj promienie Twej łaski oświecają ich, aby oni wraz z nami wysławiali dziwy miłosierdzia Twego, i nie wypuszczaj ich z mieszkania najlitościwszego Serca swego.
 
@@ -65,7 +65,7 @@ Ojcze Przedwieczny, spójrz okiem miłosierdzia na dusze pogan i tych, co Cię j
 
 ## Dzień piąty – Wtorek Wielkanocny: Dusze heretyków i odszczepieńców
 
-*„Dziś sprowadź mi dusze heretyków i odszczepieńców, i zanurz ich w morzu miłosierdzia Mojego; w gorzkiej męce rozdzierali mi ciało i serce, to jest Kościół mój. Kiedy wracają do jedności z Kościołem, goją się rany Moje i tym sposobem ulżą mi męki."*
+*„Dziś sprowadź mi dusze heretyków i odszczepieńców, i zanurz ich w morzu miłosierdzia Mojego; w gorzkiej męce rozdzierali mi ciało i serce, to jest Kościół mój. Kiedy wracają do jedności z Kościołem, goją się rany Moje i tym sposobem ulżą mi męki.”*
 
 Jezu najmiłosierniejszy, który jesteś dobrocią samą, Ty nie odmawiasz światła proszącym Ciebie, przyjm do mieszkania najlitościwszego Serca swego dusze heretyków i dusze odszczepieńców, i pociągnij ich swym światłem do jedności z Kościołem, i nie wypuszczaj ich z mieszkania najlitościwszego Serca swego, ale spraw, aby i oni uwielbili hojność miłosierdzia Twego.
 
@@ -78,7 +78,7 @@ Ojcze Przedwieczny, spójrz okiem miłosierdzia na dusze heretyków i odszczepie
 
 ## Dzień szósty – Środa Wielkanocna: Dusze ciche i pokorne i dusze małych dzieci
 
-*„Dziś sprowadź mi dusze ciche i pokorne, i dusze małych dzieci, i zanurz je w miłosierdziu moim. Dusze te są najwięcej podobne do serca mojego, one krzepiły mnie w gorzkiej konania męce; widziałem je jako ziemskich aniołów, które będą czuwać u moich ołtarzy, na nie zlewam całymi strumieniami łaski."*
+*„Dziś sprowadź mi dusze ciche i pokorne, i dusze małych dzieci, i zanurz je w miłosierdziu moim. Dusze te są najwięcej podobne do serca mojego, one krzepiły mnie w gorzkiej konania męce; widziałem je jako ziemskich aniołów, które będą czuwać u moich ołtarzy, na nie zlewam całymi strumieniami łaski.”*
 
 Jezu najmiłosierniejszy, któryś sam powiedział: uczcie się ode mnie, żem cichy i pokornego serca – przyjm do mieszkania najlitościwszego Serca swego dusze ciche i pokorne, i dusze małych dzieci. Dusze te wprowadzają w zachwyt niebo całe i są szczególnym upodobaniem Ojca niebieskiego, są bukietem przed tronem Bożym, którego zapachem sam Bóg się napawa.
 
@@ -91,7 +91,7 @@ Ojcze Przedwieczny, spójrz okiem miłosierdzia, na dusze ciche, pokorne i dusze
 
 ## Dzień siódmy – Czwartek Wielkanocny: Dusze szczególnie czczące Miłosierdzie Boże
 
-*„Dziś sprowadź mi dusze, które szczególnie czczą i wysławiają miłosierdzie Moje, i zanurz je w miłosierdziu Moim. Te dusze najwięcej bolały nad moją męką i najgłębiej wniknęły w ducha Mojego. One są żywym odbiciem Mojego litościwego Serca. Żadna nie dostanie się do ognia piekielnego, każdej szczególnie bronić będę w jej śmierci godzinie."*
+*„Dziś sprowadź mi dusze, które szczególnie czczą i wysławiają miłosierdzie Moje, i zanurz je w miłosierdziu Moim. Te dusze najwięcej bolały nad moją męką i najgłębiej wniknęły w ducha Mojego. One są żywym odbiciem Mojego litościwego Serca. Żadna nie dostanie się do ognia piekielnego, każdej szczególnie bronić będę w jej śmierci godzinie.”*
 
 Jezu najmiłosierniejszy, którego Serce jest miłością samą, przyjmij do mieszkania najlitościwszego Serca swego dusze, które szczególnie czczą i wysławiają wielkość miłosierdzia Twego. Dusze te są mocarne siłą Boga samego; wśród wszelkich udręczeń i przeciwności idą naprzód ufne w miłosierdzie Twoje, dusze te są zjednoczone z Jezusem i dźwigają ludzkość całą na barkach swoich.
 
@@ -104,7 +104,7 @@ Ojcze Przedwieczny, spójrz okiem miłosierdzia na dusze, które wysławiają i 
 
 ## Dzień ósmy – Piątek Wielkanocny: Dusze czyśćcowe
 
-*„Dziś sprowadź mi dusze, które są w więzieniu czyśćcowym i zanurz je w przepaści miłosierdzia mojego, niechaj strumienie krwi mojej ochłodzą ich upalenie. Wszystkie te dusze są bardzo przeze mnie umiłowane, odpłacają się mojej sprawiedliwości; w twojej mocy jest im przynieść ulgę. Bierz ze skarbca mojego Kościoła wszystkie odpusty i ofiaruj za nie."*
+*„Dziś sprowadź mi dusze, które są w więzieniu czyśćcowym i zanurz je w przepaści miłosierdzia mojego, niechaj strumienie krwi mojej ochłodzą ich upalenie. Wszystkie te dusze są bardzo przeze mnie umiłowane, odpłacają się mojej sprawiedliwości; w twojej mocy jest im przynieść ulgę. Bierz ze skarbca mojego Kościoła wszystkie odpusty i ofiaruj za nie.”*
 
 Jezu najmiłosierniejszy, któryś sam powiedział, że miłosierdzia chcesz, otóż wprowadzam do mieszkania Twego najlitościwszego Serca dusze czyśćcowe – dusze, które Ci są bardzo miłe, a które jednak wypłacać się muszą Twej sprawiedliwości – niech strumienie krwi i wody, które wyszły z Serca Twego, ugaszą płomienie ognia czyśćcowego, aby się i tam stawiła moc miłosierdzia Twego.
 
@@ -117,7 +117,7 @@ Ojcze Przedwieczny, spójrz okiem miłosierdzia na dusze w czyśćcu cierpiące,
 
 ## Dzień dziewiąty – Sobota przed Świętem Miłosierdzia: Dusze oziębłe
 
-*„Dziś sprowadź mi dusze oziębłe i zanurz je w przepaści miłosierdzia Mojego. Dusze te najboleśniej ranią Serce Moje. Największej obrazy doznała dusza Moja w Ogrójcu od duszy oziębłej. Dla nich jest ostateczna deska ratunku uciec się do miłosierdzia Mojego."*
+*„Dziś sprowadź mi dusze oziębłe i zanurz je w przepaści miłosierdzia Mojego. Dusze te najboleśniej ranią Serce Moje. Największej obrazy doznała dusza Moja w Ogrójcu od duszy oziębłej. Dla nich jest ostateczna deska ratunku uciec się do miłosierdzia Mojego.”*
 
 Jezu najlitościwszy, któryś jest litością samą, wprowadzam do mieszkania najlitościwszego serca Twego dusze oziębłe, niechaj w tym ogniu czystej miłości Twojej rozgrzeją się te zlodowaciałe dusze, które podobne są do trupów i takim Cię wstrętem napawają. O Jezu najlitościwszy, użyj wszechmocy miłosierdzia swego i pociągnij je w sam żar miłości swojej, i obdarz je miłością świętą, bo Ty wszystko możesz.
 

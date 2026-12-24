@@ -26,7 +26,7 @@ obiecuję Ci dochować czystości przed ślubem.
 
 Święty Józefie,
 obiecuję dać pierwszemu mojemu dziecku
-przynajmniej jako drugie imię „Józef".
+przynajmniej jako drugie imię „Józef”.
 
 Święty Józefie,
 obiecuję innym mówić,

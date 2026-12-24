@@ -13,7 +13,7 @@ Panie Jezu w przeddzień swojej męki zgromadziłeś Apostołów na uczcie Eucha
 
 Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Ciebie, żeś przez krzyż i mękę Twoją świat odkupić raczył.
 
-Już za Tobą fałszywy pocałunek Judasza, obrończy zryw Piotra, poniżające traktowanie przez żołdaków. Obity i związany zostałeś Panie zawleczony przed sąd Piłata. „Piłat kazał Jezusa ukrzyżować" (Mk 15,15).
+Już za Tobą fałszywy pocałunek Judasza, obrończy zryw Piotra, poniżające traktowanie przez żołdaków. Obity i związany zostałeś Panie zawleczony przed sąd Piłata. „Piłat kazał Jezusa ukrzyżować” (Mk 15,15).
 
 Twój Anioł stał cicho przy Tobie, Panie Jezu, wspomagając Twoją ludzką naturę i ciało. Dzięki temu przemówiłeś językiem najbardziej przekonywującym i przemawiającym do ludzi — milczącym cierpieniem. Chciałeś nas nauczyć głębi milczenia. Milczysz i w sercu najświętszym ofiarowujesz swoje życie za zbawienie ludzi. Najbliżsi jesteśmy Ciebie, jeśli w cierpieniu potrafimy milczeć i ofiarowywać je Tobie za grzechy nasze i innych.
 
@@ -87,7 +87,7 @@ Któryś za nas cierpiał rany, Panie Jezu Chryste, zmiłuj się nad nami!
 
 Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Ciebie, żeś przez krzyż i mękę Twoją świat odkupić raczył.
 
-Upadłeś w pył i brud ulicy. Bezsilny, złamany bólem, poddany swoim oprawcom. Przecież mogłeś ich wszystkich powalić na kolana, bo jesteś Synem Bożym, ale Ty byłeś uległy, poddany woli Ojca. Spełniają się słowa proroka: „jest robak, a nie człowiek, pośmiewisko ludzi i wzgarda pospólstwa." To już drugi raz przez ból i zmęczenie, wycieńczony upadłeś. Powstajesz, by iść dalej, ale przez to jak Ciebie — Boga Człowieka — traktowano, zwracasz nam uwagę na naszą pychę, chęć wywyższania się, na czynione przez nas niesprawiedliwości i niepotrzebne słowa, które potrafią zranić jak rzucony kamień.
+Upadłeś w pył i brud ulicy. Bezsilny, złamany bólem, poddany swoim oprawcom. Przecież mogłeś ich wszystkich powalić na kolana, bo jesteś Synem Bożym, ale Ty byłeś uległy, poddany woli Ojca. Spełniają się słowa proroka: „jest robak, a nie człowiek, pośmiewisko ludzi i wzgarda pospólstwa.” To już drugi raz przez ból i zmęczenie, wycieńczony upadłeś. Powstajesz, by iść dalej, ale przez to jak Ciebie — Boga Człowieka — traktowano, zwracasz nam uwagę na naszą pychę, chęć wywyższania się, na czynione przez nas niesprawiedliwości i niepotrzebne słowa, które potrafią zranić jak rzucony kamień.
 
 Panie, spraw, abyśmy byli otwarci na **Anioła Pokory**, którego posyłasz nam w chwilach próby.
 
@@ -99,7 +99,7 @@ Któryś za nas cierpiał rany, Panie Jezu Chryste, zmiłuj się nad nami!
 
 Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Ciebie, żeś przez krzyż i mękę Twoją świat odkupić raczył.
 
-Stały wśród tłumu, przy drodze na Golgotę. Pobożne niewiasty czułego serca, które na widok Twojego cierpienia i poniżenia zalały się łzami. Litowały się nad umęczonym skazańcem. Zobaczyłeś je, Panie. Zapominasz o swoim bólu, by udzielić im rady — pozornie twardej i ostrej: „Nad sobą płaczcie i nad swoimi dziećmi, a nie nade Mną." Dziś rozumiemy, że chciałeś, by nie trwoniły swoich sił na litość nad Tobą — cóż dają łzy i puste słowa. Potrzeba świadomego włączenia się w cierpienie, choćby takiego jak Weroniki czy Szymona Cyrenejczyka. Tym jednym zdaniem zwracasz uwagę na potrzebę dobrego wypełniania obowiązków naszego stanu.
+Stały wśród tłumu, przy drodze na Golgotę. Pobożne niewiasty czułego serca, które na widok Twojego cierpienia i poniżenia zalały się łzami. Litowały się nad umęczonym skazańcem. Zobaczyłeś je, Panie. Zapominasz o swoim bólu, by udzielić im rady — pozornie twardej i ostrej: „Nad sobą płaczcie i nad swoimi dziećmi, a nie nade Mną.” Dziś rozumiemy, że chciałeś, by nie trwoniły swoich sił na litość nad Tobą — cóż dają łzy i puste słowa. Potrzeba świadomego włączenia się w cierpienie, choćby takiego jak Weroniki czy Szymona Cyrenejczyka. Tym jednym zdaniem zwracasz uwagę na potrzebę dobrego wypełniania obowiązków naszego stanu.
 
 **Aniele Mądrości**, bądź przy nas i wspomagaj w rozpoznaniu i wypełnianiu naszego życiowego powołania.
 
@@ -133,7 +133,7 @@ Któryś za nas cierpiał rany, Panie Jezu Chryste, zmiłuj się nad nami!
 
 Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Ciebie, żeś przez krzyż i mękę Twoją świat odkupić raczył.
 
-„To nie gwoździe Cię przybiły, lecz moje grzechy." Rozciągnięty na drzewie krzyża, zostajesz przybity i zawieszony pomiędzy niebem a ziemią. Unieruchomiony na drzewie hańby, jak nazywano krzyż, nie możesz już działać jak kiedyś. Walczysz o każdy oddech, Twoja święta krew spływa cicho na ziemię. Przy Twoim wielkim bólu maleją nasze cierpienia. Nie zapominasz jednak o nas, słabych ludziach — nawracasz jednego z łotrów, dając nam świadectwo tego, że dopóki serce bije w człowieku, nigdy nie jest za późno na zmianę. Nasza szara codzienność nabiera wartości — przeżywając życie, staramy się wypełniać wolę Ojca.
+„To nie gwoździe Cię przybiły, lecz moje grzechy.” Rozciągnięty na drzewie krzyża, zostajesz przybity i zawieszony pomiędzy niebem a ziemią. Unieruchomiony na drzewie hańby, jak nazywano krzyż, nie możesz już działać jak kiedyś. Walczysz o każdy oddech, Twoja święta krew spływa cicho na ziemię. Przy Twoim wielkim bólu maleją nasze cierpienia. Nie zapominasz jednak o nas, słabych ludziach — nawracasz jednego z łotrów, dając nam świadectwo tego, że dopóki serce bije w człowieku, nigdy nie jest za późno na zmianę. Nasza szara codzienność nabiera wartości — przeżywając życie, staramy się wypełniać wolę Ojca.
 
 **Aniele Zrozumienia Woli Pana**, otaczaj nas swoją opieką, byśmy nie sprzeciwiali się trudnej i niezrozumiałej woli Bożej i byli zawsze gotowi się nawrócić.
 
@@ -145,7 +145,7 @@ Któryś za nas cierpiał rany, Panie Jezu Chryste, zmiłuj się nad nami!
 
 Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Ciebie, żeś przez krzyż i mękę Twoją świat odkupić raczył.
 
-Umierasz, ale jeszcze myślisz o nas. Z krzyża szepczesz po ludzku, w cierpieniu konania: „Boże, mój Boże, czemuś mnie opuścił?"... A potem z synowską miłością i oddaniem: „Ojcze, w Twoje ręce oddaję ducha mego." Nie zapominasz o ludziach — tych wszystkich, którzy Cię nie rozumieli, a ostatecznie zdradzili i zamęczyli. Współczujesz nawet swoim oprawcom, prosząc Boga Ojca: „Panie, nie poczytuj im tego grzechu." Zostawiasz nam swoją ukochaną Matkę, aby opiekowała się po matczynemu niedoskonałym rodzajem ludzkim. Umierasz, aby odrodzić nas do życia. To najważniejsza chwila w dziejach ludzkości. Aby odrodzić się dla Jezusa, trzeba nam umrzeć dla grzechu.
+Umierasz, ale jeszcze myślisz o nas. Z krzyża szepczesz po ludzku, w cierpieniu konania: „Boże, mój Boże, czemuś mnie opuścił?”... A potem z synowską miłością i oddaniem: „Ojcze, w Twoje ręce oddaję ducha mego.” Nie zapominasz o ludziach — tych wszystkich, którzy Cię nie rozumieli, a ostatecznie zdradzili i zamęczyli. Współczujesz nawet swoim oprawcom, prosząc Boga Ojca: „Panie, nie poczytuj im tego grzechu.” Zostawiasz nam swoją ukochaną Matkę, aby opiekowała się po matczynemu niedoskonałym rodzajem ludzkim. Umierasz, aby odrodzić nas do życia. To najważniejsza chwila w dziejach ludzkości. Aby odrodzić się dla Jezusa, trzeba nam umrzeć dla grzechu.
 
 Daj nam Panie łaskę wsłuchiwania się w głos **Anioła Ożywiającego Umierania**, byśmy mogli wzrastać w wierze, dążąc do świętości.
 
@@ -157,7 +157,7 @@ Któryś za nas cierpiał rany, Panie Jezu Chryste, zmiłuj się nad nami!
 
 Kłaniamy Ci się, Panie Jezu Chryste, i błogosławimy Ciebie, żeś przez krzyż i mękę Twoją świat odkupić raczył.
 
-Krzyż już pusty: „Wykonało się." Zbawiłeś świat, wykonując wolę Ojca: „Nie ma większej miłości jak życie oddać za bliźniego." Odkupiłeś nas Swoją Krwią. Kiedyś każdy z nas doniesie swój krzyż do końca. Twoje umęczone ciało spoczęło na łonie Twojej bolejącej Matki. Mario, stojąc pod krzyżem umierałaś razem z Jezusem. Twoje serce przeszył dawno zapowiedziany miecz. Teraz trzymasz w ramionach martwe ciało swego Syna. O Pani nasza, Matko nasza, łącząc się z Twoim bólem, opłakujemy ciężkie grzechy nasze, przez które Syn Twój umierał na krzyżu.
+Krzyż już pusty: „Wykonało się.” Zbawiłeś świat, wykonując wolę Ojca: „Nie ma większej miłości jak życie oddać za bliźniego.” Odkupiłeś nas Swoją Krwią. Kiedyś każdy z nas doniesie swój krzyż do końca. Twoje umęczone ciało spoczęło na łonie Twojej bolejącej Matki. Mario, stojąc pod krzyżem umierałaś razem z Jezusem. Twoje serce przeszył dawno zapowiedziany miecz. Teraz trzymasz w ramionach martwe ciało swego Syna. O Pani nasza, Matko nasza, łącząc się z Twoim bólem, opłakujemy ciężkie grzechy nasze, przez które Syn Twój umierał na krzyżu.
 
 Ty jesteś Królową Aniołów — posyłaj więc nam w potrzebie **Anioła Posłuszeństwa**, abyśmy, tak jak Ty, do końca, z pokorą wypełniali Boży Plan.
 
