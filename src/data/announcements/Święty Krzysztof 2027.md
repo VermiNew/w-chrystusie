@@ -16,7 +16,7 @@ Legenda mówi, że Krzysztof przenosił ludzi przez rzekę. Pewnego dnia przeni�
 - jedź tak, jakby w aucie siedziała Twoja mama;
 - przed dłuższą trasą powierz drogę Bogu.
 
-Przy błogosławieństwie pojazdów można włączyć się w akcję **„1 grosz za 1 kilometr”**, z której kupuje się samochody dla misjonarzy.
+Przy błogosławieństwie pojazdów zbiera się też ofiary na **Akcję św. Krzysztof**, prowadzoną przez MIVA Polska: **1 grosz za każdy bezpiecznie przejechany kilometr**. Wystarczy spojrzeć na licznik. Z tych pieniędzy misjonarze dostają samochody, motocykle, rowery, łodzie i ambulanse.
 
 ## Modlitwy
 
