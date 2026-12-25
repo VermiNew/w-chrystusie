@@ -12,7 +12,7 @@ Różaniec to modlitwa prosta i głęboka zarazem: przesuwając paciorki, rozwa�
 
 ## W aplikacji
 
-- [Różaniec — przewodnik krok po kroku](/rozaniec)
+- [Różaniec krok po kroku](/rozaniec)
 - [Jak prawdziwie z sercem odmówić różaniec](/modlitwy/jak-prawdziwie-z-sercem-odmowic-rozaniec)
 - [Litania Loretańska do Najświętszej Maryi Panny](/modlitwy/litania-loretanska-do-najswietszej-maryi-panny)
 

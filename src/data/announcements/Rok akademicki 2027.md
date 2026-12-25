@@ -10,7 +10,7 @@ category: Inicjatywy
 
 ## Duszpasterstwa akademickie
 
-Na początku roku duszpasterstwa akademickie zapraszają na **Msze inauguracyjne**, spotkania i wyjazdy. To miejsce, gdzie można znaleźć przyjaciół, rozmawiać o wierze i razem się modlić. Zajrzyj do duszpasterstwa przy swojej uczelni — w Rzeszowie m.in. do **Duszpasterstwa Akademickiego „Rotunda”** prowadzonego przez Misjonarzy Saletynów.
+Na początku roku duszpasterstwa akademickie zapraszają na **Msze inauguracyjne**, spotkania i wyjazdy. To miejsce, gdzie można znaleźć przyjaciół, rozmawiać o wierze i razem się modlić. Zajrzyj do duszpasterstwa przy swojej uczelni. W Rzeszowie jest to na przykład **Duszpasterstwo Akademickie „Rotunda”**, prowadzone przez Misjonarzy Saletynów.
 
 ## Na dobry początek
 
