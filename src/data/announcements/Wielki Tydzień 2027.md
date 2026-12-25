@@ -10,9 +10,9 @@ category: Okres liturgiczny
 
 ## Triduum Paschalne
 
-- **Wielki Czwartek, 25 marca** — Msza Wieczerzy Pańskiej: ustanowienie Eucharystii i kapłaństwa;
-- **Wielki Piątek, 26 marca** — Liturgia Męki Pańskiej; obowiązuje **post ścisły**;
-- **Wielka Sobota, 27 marca** — cisza przy grobie Pańskim, święcenie pokarmów, wieczorem **Wigilia Paschalna**.
+- **Wielki Czwartek, 25 marca**: Msza Wieczerzy Pańskiej, w której wspominamy ustanowienie Eucharystii i kapłaństwa;
+- **Wielki Piątek, 26 marca**: Liturgia Męki Pańskiej; obowiązuje **post ścisły**;
+- **Wielka Sobota, 27 marca**: cisza przy grobie Pańskim, święcenie pokarmów, wieczorem **Wigilia Paschalna**.
 
 ## Nowenna do Bożego Miłosierdzia
 
