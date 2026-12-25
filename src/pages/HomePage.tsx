@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { LuChevronRight } from 'react-icons/lu'
-import { getIndexPrayerOfDay, prayerIndex, songIndex } from '../data/contentIndex'
+import { prayerIndex, songIndex } from '../data/contentIndex'
+import { prayerForDay } from '../data/dayTexts'
 import { getHourForTime, hourNames, type HourId } from '../data/breviaryHours'
 import { colorNames, getLiturgicalDay, getNextCelebration } from '../data/liturgicalCalendar'
 import { mysterySets } from '../data/rosary'
@@ -108,7 +109,7 @@ export default function HomePage() {
     ? readSavedPosition(`reading-position:${latestRecent.kind}:${latestRecent.id}`)
     : Number.NaN
   const showContinue = continueTarget && Number.isFinite(savedPosition) && savedPosition >= 40
-  const prayerOfDay = getIndexPrayerOfDay()
+  const prayerOfDay = prayerForDay(prayerIndex, now)
   const day = getLiturgicalDay(now)
   const next = getNextCelebration(now)
   const rosarySet = mysterySets.find((set) => set.days.includes(now.getDay())) ?? mysterySets[0]
@@ -120,7 +121,11 @@ export default function HomePage() {
     .slice(0, 8)
 
   const today: ContentTarget[] = [
-    { path: prayerPath(prayerOfDay.id), label: 'Modlitwa', title: prayerOfDay.title },
+    {
+      path: prayerPath(prayerOfDay.entry.id),
+      label: prayerOfDay.reason ? `Modlitwa, ${prayerOfDay.reason}` : 'Modlitwa',
+      title: prayerOfDay.entry.title,
+    },
   ]
   // The "Teraz" card may already point to this hour of the breviary
   if (suggestion.to !== hourPath(currentHour)) {

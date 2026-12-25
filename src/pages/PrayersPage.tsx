@@ -1,6 +1,7 @@
 import { LuCalendarDays, LuHandHeart, LuList } from 'react-icons/lu'
 import { Link } from 'react-router-dom'
-import { getCatalogPrayerOfDay, prayerCatalog, type ContentCatalogEntry } from '../data/contentCatalog'
+import { prayerCatalog, type ContentCatalogEntry } from '../data/contentCatalog'
+import { prayerForDay } from '../data/dayTexts'
 import { loadAllPrayers, loadPrayerEntry } from '../data/contentLoaders'
 import ContentCollectionPage from '../components/ContentCollectionPage'
 import { prayerPath } from '../data/entryPaths'
@@ -53,7 +54,7 @@ const labels = {
 }
 
 export default function PrayersPage() {
-  const prayerOfDay = getCatalogPrayerOfDay()
+  const prayerOfDay = prayerForDay(prayerCatalog).entry
 
   return (
     <ContentCollectionPage
